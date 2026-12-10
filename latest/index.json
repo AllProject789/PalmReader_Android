@@ -2,7 +2,7 @@
   "schema_version": 3,
   "date": "2026-12-10",
   "system": "vedic-moon-sign",
-  "generated_at": "2026-12-10T10:47:18Z",
+  "generated_at": "2026-12-10T11:54:39Z",
   "base_language": "en",
   "rashis": [
     {
@@ -85,7 +85,7 @@
       "rtl": false,
       "file": "en.json",
       "current": true,
-      "updated": false
+      "updated": true
     },
     {
       "code": "hi",
@@ -100,96 +100,96 @@
       "name": "Hausa",
       "rtl": false,
       "file": "ha.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "fr",
       "name": "French",
       "rtl": false,
       "file": "fr.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "pt",
       "name": "Portuguese",
       "rtl": false,
       "file": "pt.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "it",
       "name": "Italian",
       "rtl": false,
       "file": "it.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "fil",
       "name": "Filipino",
       "rtl": false,
       "file": "fil.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "ru",
       "name": "Russian",
       "rtl": false,
       "file": "ru.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "ko",
       "name": "Korean",
       "rtl": false,
       "file": "ko.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "zh",
       "name": "Chinese",
       "rtl": false,
       "file": "zh.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "ar",
       "name": "Arabic",
       "rtl": true,
       "file": "ar.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "ja",
       "name": "Japanese",
       "rtl": false,
       "file": "ja.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "da",
       "name": "Danish",
       "rtl": false,
       "file": "da.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "es",
       "name": "Spanish",
       "rtl": false,
       "file": "es.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "af",

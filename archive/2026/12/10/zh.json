@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-10",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "zh",
+  "language_name": "Chinese",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-10T11:30:27Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "白羊座",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "今天事业迎来强有力支持，工作状态稳定。木星助力子女、学业与创意追求，水星则有助于顺利应对突发转变。不过，请格外关注家庭事务、合伙关系、出行计划及开支，以冷静的心态面对意料之外的延误。"
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "金牛座",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "今天处理家庭事务和商业合伙时需要耐心。保持沟通稳健，并依靠个人的勇气来进行短途出行。虽然可能会出现一些延误或轻微的健康不适，但针对收入和收益的坚定努力将为全天带来稳定的支持。专注于稳定的日常事务，避免仓促决定。"
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "双子座",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "在有利的星象支持下，合作关系与日常工作在今天带来了积极的势头。创意追求和简短的交流进展顺利。然而，请谨言慎行并留意财务状况。以耐心处理事业上的事务和突如其来的障碍，避免仓促决定，同时专注于稳步努力。"
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "巨蟹座",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "今天是福祸参半的一天，需要稳妥处理家庭与日常事务。木星有利于家庭事务和储蓄，金星则为居住环境带来平静。日常工作进展顺利，但对合作关系和创意任务要保持耐心。今天应避免对小事做出仓促决定，从而照顾好健康和情绪。"
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "狮子座",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "今天将你的勇气投入到沟通和短途旅行中，金星会给予很好的支持。清晰的思考有利于家庭和房产事务，日常工作也稳步推进。不过，在个人精力、家庭和谐以及突发延误方面要掌握好节奏，保持决策审慎直接。"
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "处女座",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "在家人支持与清晰表达下，你的财务与储蓄保持稳定。尽管勇气和沟通带来一些积极进展，但需密切关注家庭和睦与不断增加的开支。今天合作与创意追求需要耐心，但只要你把握好节奏，来自朋友的收益依然触手可及。"
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "天秤座",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "你今天的个人情绪和魅力闪耀，并得到强劲收益与收入的支持。日常工作和职业地位进展顺利，勇气助你良好沟通。然而，请密切留意财务、家庭言论以及家庭生活相关事务，这些领域需要额外的耐心与关注。"
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "天蝎座",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "今天请保持平稳的节奏并注意言辞，因为家庭和个人事务需要温柔的关怀。工作和学业需要耐心，不可强求结果。幸运的是，你在短途出行和沟通方面勇气十足，而适度的休息或妥善管理开销将助你顺利应对繁忙的日程。"
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "射手座",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "今天你的情绪和个人魅力依然光彩照人，有利的能量也支持着高等学习和远行。不过，要注意你的言辞，小心处理家务事，并留意开支。朋友和收入会带来稳步的增长，但在家庭和储蓄方面则需要一些耐心。"
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "摩羯座",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "今天需要保持沉稳的节奏。财务收益和友善的人际关系会带来愉快时刻，你自身的稳健努力也能让短期任务顺利推进。不过，要密切关注开支以及职场上的突发延误。在合作关系中注意把握好节奏，并留出安静休息的时间来调整心情。"
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "水瓶座",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "稳步收益和职场进展使你的一天充满活力，这得益于有益的合作伙伴关系和良好的职业地位。由于财务问题需要小心处理，请密切注意言谈和储蓄。在以耐心处理合资企业的同时，明智地管理开支。"
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "双鱼座",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "今天事业和日常工作带来积极的势头，稳定的收益为收入提供支持。不过，在情绪起伏中要注意把握节奏并照顾好健康。创意追求和长期计划需要耐心，而职场常规则受益于务实、脚踏实地的态度。"
+    }
+  ]
+}

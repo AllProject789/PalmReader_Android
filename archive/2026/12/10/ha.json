@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-10",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "ha",
+  "language_name": "Hausa",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-10T11:22:14Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Aries",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Sana'a za ta kawo cikakken goyon baya da daidaiton aiki a yau. Jupiter na taimaka wa 'ya'ya, karatu, da abubuwan kirkire-kirkire, yayin da Mercury ke taimakawa wajen shawo kan sauye-sauye cikin sauki. Duk da haka, ka kula sosai da al'amuran gida, kawance, shirye-shiryen tafiye-tafiye, da kashe kudi, tare da natsuwa wajen fuskantar jinkirin da ba a zata ba."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Taurus",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "Yau tana buƙatar haƙuri da lamuran gida da hulɗar kasuwanci. Riƙe sadarwa yadda ya kamata kuma dogara ga ƙarfin zuciyarka don gajerun tafiye-tafiye. Duk da cewa wasu jinkiri ko ƙananan matsalolin lafiya na iya tasowa, ƙoƙari sosai kan kuɗi da riba zai kawo taimako a duk tsawon yaran. Mayar da hankali kan abubuwan yau da kullum kuma guji yanke shawara cikin gaggawa."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "Gemini",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Haɗin gwiwa da aikin yau da kullum suna kawo ci gaba mai kyau a yau, tare da goyon bayan taurari. Harkokin fasaha da gajerun sadarwa suna tafiya da kyau. Duk da haka, yi hankali da magana da kuɗi. Kula da lamuran aiki da matsaloli da haƙuri, ka guji yanke shawara cikin sauri tare da mai da hankali kan ƙoƙari na gaskiya."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Cancer",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "Wannan rana mai cakuda tana buƙatar nutsuwa wajen tafiyar da al'amuran gida. Jupiter yana tallafa wa lamuran iyali da tanadi, yayin da Venus ke kawo zaman lafiya a wurin zama. Aikin yau da kullum yana tafiya da kyau, amma a yi haƙuri da abokan hulɗa da ayyukan fasaha. Kula da lafiya da yanayin rai ta hanyar guje wa yanke shawara cikin gaggawa kan ƙananan al'amurra yau."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Leo",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "Ka yi amfani da jarumtakarka wajen sadarwa da kuma gajerun tafiye-tafiye a yau, inda Venus ke ba da kyakkyawan goyon baya. Al'amuran gida da dukiya suna samun riba daga tunani mai zurfi, yayin da aikin yau da kullum ke samun ci gaba mai kyau. Sai dai kuma, ka kiyaye karfin jikinka, da zaman lafiyar dangi, da kuma jinkiri mara tabbas, tare da daukar matakai da suka dace."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Virgo",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Kuɗaɗenka da tanadinka suna nan daram, tare da goyon bayan dangi da kuma bayyananniyar magana. Yayin da gaba ga gani da sadarwa ke kawo ci gaba, kiyaye zaman lafiyar gida da karuwar kashe-kashe. Hulɗar kasuwanci da abubuwan fasaha na buƙatar haƙuri a yau, amma samun riba daga abokai na nan kusa idan ka yi tafiyar hankali."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Libra",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "Yanayin rayuwarka da fara'arka za su yi haske yau, tare da samun babban riba da kudaden shiga. Ayyukan yau da kullum da matsayin sana'a suna ci gaba sosai, kuma jaruntaka tana taimaka maka wajen yin hulɗa mai kyau. Duk da haka, ka kula da kuɗade, maganar iyali, da al'amuran gida, domin waɗannan bangarorin suna buƙatar ƙarin haƙuri da kulawa."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Scorpio",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "Ka yi tafiya a hankali a yau kuma ka kula da maganarka, domin al'amuran iyali da na kanka na bukatar kulawa ta musamman. Aikin da karatu na bukatar hakuri ba tare da tilasta nasara ba. Abin farin ciki, karfin zuciyarka yana da yawa don gajerun tafiye-tafiye da sadarwa, kuma lokutan hutawa ko sarrafa kashe kudi za su taimake ka ka gudanar da harkokinka cikin sauki."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Sagittarius",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "Yanayin rayuwarka da kasancewarka suna da haske a yau, tare da goyon bayan alheri da ke taimaka wa manyan karatu da tafiye-tafiye masu nisa. Duk da haka, kiyaye maganarka kuma ka kula da al'amuran gida sosai yayin da kake lura da kashe kuɗi. Abokai da kuɗin shiga suna kawo riba, amma ana buƙatar haƙuri a gida da kuma kan tanadi."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Capricorn",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "Yau tana buƙatar nutsuwa a cikin komai. Samun kuɗi da zumunci suna kawo farin ciki, kuma ƙoƙarin ku na fitar da ayyuka yana tafiya daidai. Amma dai, ku kula da yadda kuke kashe kuɗi da kuma jinkiri a wurin aiki. Ku yi a hankali a harkokin haɗin gwiwa, kuma ku ba wa kanku lokacin hutu don samun nishaɗi."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Aquarius",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "Samun riba mai dorewa da ci gaba a wurin aiki na daga maku hankali yau, tare da goyon baya daga abokan huldar kirki da kuma matsayin aiki mai kyau. Yi kyakkyawan bincike kan magana da tanadi domin lamuran kudi na buƙatar kulawa ta musamman. Gudanar da kashe-kudi cikin hikima yayin da kuke gudanar da hadin gwiwa da hakuri."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Pisces",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "Aiki da harkokin yau da kullum za su kawo nasara a yau, tare da samun ribar da za ta tallafa wa kudin shigarka. Sai dai ka daidaita tafiyarka kuma ka kula da lafiyarka duk da sauyin yanayin tunani. Harkokin fasaha da shirye-tsere na lokaci mai tsawo na bukatar hakuri, yayin da ka'idojin wurin aiki ke amfana da ingantacciyar hanya mai amfani."
+    }
+  ]
+}
