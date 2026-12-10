@@ -22,6 +22,14 @@ on:
     # date, which is why the date is computed explicitly below rather than
     # left to default to the runner's today.
     - cron: "0 23 * * *"
+    # Two retries of the SAME IST day. A language already built for the date
+    # is reused with no calls, so a retry only fills in what failed (usually a
+    # provider rate limit) and costs nothing when the night was clean.
+    #   01:00 UTC = 06:30 IST: a per-minute limit has long cleared.
+    #   08:30 UTC = 14:00 IST: after Gemini's free daily quota resets at
+    #   midnight US Pacific (13:30 IST in winter, 12:30 IST in summer).
+    - cron: "0 1 * * *"
+    - cron: "30 8 * * *"
   # Lets anyone with write access run it by hand from the Actions tab —
   # needed to seed the first files and to recover from a failed night.
   workflow_dispatch:
@@ -31,7 +39,7 @@ on:
         required: false
         default: ""
       date:
-        description: "Rashifal date YYYY-MM-DD, or blank for the next IST day"
+        description: "Rashifal date YYYY-MM-DD, or blank for the current IST date"
         required: false
         default: ""
       force:
@@ -71,8 +79,10 @@ jobs:
           if [ -n "${{ inputs.date }}" ]; then
             echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
           else
-            # The IST date at 06:00 IST after this run starts. Scheduled at
-            # 23:00 UTC, that is tomorrow's UTC date and today's IST date + 1.
+            # The current IST date. For the 23:00 UTC run that is already the
+            # next day (04:30 IST), the day about to begin in India; the
+            # 06:30 and 14:00 IST retries land on that same date. A manual
+            # run in the daytime therefore builds today, not tomorrow.
             echo "date=$(date -u -d '+5 hours 30 minutes' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
           fi
 

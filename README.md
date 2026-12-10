@@ -20,7 +20,8 @@ Rashifal is generated.
 ## How it works
 
 ```
-  GitHub Actions (23:00 UTC = 04:30 IST daily)
+  GitHub Actions (04:30 IST daily; retries at 06:30 and 14:00 IST
+                 fill in any language that failed)
         │
         ├─ Swiss Ephemeris: where the nine grahas actually are
         ├─ classical rules: what that means from each of the 12 rashis
