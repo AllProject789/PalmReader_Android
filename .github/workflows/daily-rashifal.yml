@@ -102,6 +102,7 @@ jobs:
           LANGUAGES: ${{ inputs.languages }}
           TARGET_DATE: ${{ steps.target.outputs.date }}
           FORCE: ${{ inputs.force }}
+          PYTHONUNBUFFERED: "1"
         run: |
           args=(--date "$TARGET_DATE" --pace 4.5)
           [ -n "$LANGUAGES" ] && args+=(--languages "$LANGUAGES")
