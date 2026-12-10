@@ -251,6 +251,8 @@ async function showLanguage(code) {
 }
 
 function renderGrid() {
+  const prev = document.getElementById("stale-banner");
+  if (prev) prev.remove();
   const payload = DATA[CURRENT];
   const lang = STATE.languages.find(l => l.code === CURRENT);
   const dir = lang?.rtl ? "rtl" : "ltr";
@@ -281,7 +283,7 @@ function renderGrid() {
   }).join("");
 
   if (stale) $("#banners").insertAdjacentHTML("afterbegin",
-    `<div class="banner bad">This language's file is dated <b>${esc(payload.date)}</b>,
+    `<div id="stale-banner" class="banner bad">This language's file is dated <b>${esc(payload.date)}</b>,
      not ${esc(STATE.date)}. It was not regenerated — the text below is from the older day.</div>`);
 }
 
