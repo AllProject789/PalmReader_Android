@@ -145,14 +145,26 @@ const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 
 let STATE = null, CURRENT = "en", DATA = {}, POLLING = null;
+let STATIC_INITIAL_DATE = null;  // the date state.json was built for
 
-// Built by panel/build_site.py for GitHub Pages: read-only, latest day only,
-// reading the published files instead of the local server's API.
+// Built by panel/build_site.py for GitHub Pages: read-only, no Generate
+// buttons, but the date picker browses past days from the archive.
 const STATIC = document.documentElement.dataset.mode === "static";
 
 function staticPath(path) {
-  if (path.startsWith("/api/state")) return "state.json";
+  if (path.startsWith("/api/state")) {
+    const d = new URLSearchParams(path.split("?")[1] ?? "").get("date");
+    if (d && STATIC_INITIAL_DATE && d !== STATIC_INITIAL_DATE) {
+      const [y, m, day] = d.split("-");
+      return `../archive/${y}/${m}/${day}/state.json`;
+    }
+    return "state.json";
+  }
   const lang = new URLSearchParams(path.split("?")[1] ?? "").get("lang");
+  if (STATE?.date && STATIC_INITIAL_DATE && STATE.date !== STATIC_INITIAL_DATE) {
+    const [y, m, day] = STATE.date.split("-");
+    return `../archive/${y}/${m}/${day}/${encodeURIComponent(lang)}.json`;
+  }
   return `../latest/${encodeURIComponent(lang)}.json`;
 }
 
@@ -164,6 +176,7 @@ async function api(path, options) {
 async function loadState() {
   const { body } = await api("/api/state");
   STATE = body;
+  if (STATIC && !STATIC_INITIAL_DATE) STATIC_INITIAL_DATE = STATE.date;
   renderHeader(); renderLangs(); await showLanguage(CURRENT);
 }
 
@@ -329,7 +342,15 @@ async function generate(codes) {
 }
 
 $("#date").addEventListener("change", async () => {
-  const { body } = await api(`/api/state?date=${encodeURIComponent($("#date").value)}`);
+  const d = $("#date").value;
+  DATA = {};  // clear cached language data for the previous date
+  const { ok, body } = await api(`/api/state?date=${encodeURIComponent(d)}`);
+  if (!ok || !body.date) {
+    // No archive for this date — show empty state
+    STATE = { ...STATE, date: d, calculations: null,
+              languages: STATE.languages.map(l => ({ ...l, built: false })) };
+    renderHeader(); renderLangs(); $("#grid").innerHTML = ""; return;
+  }
   STATE = body; renderHeader(); renderLangs(); await showLanguage(CURRENT);
 });
 $("#gen").addEventListener("click", () => generate([CURRENT]));
@@ -338,9 +359,8 @@ $("#genall").addEventListener("click", () => generate(["*"]));
 if (STATIC) {
   document.title = "Daily Rashifal — published (read-only)";
   $("h1").textContent = "Daily Rashifal — published (read-only)";
-  $("#date").parentElement.classList.add("hidden");
   $(".actions").classList.add("hidden");
-  $(".bar h2").textContent = "Language";
+  $(".bar h2").textContent = "Date and language";
 }
 loadState();
 </script>
