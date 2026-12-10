@@ -1,0 +1,14 @@
+# The generator's only dependency. The OpenAI SDK speaks the chat-completions
+# protocol that Gemini, NVIDIA NIM, Groq, Mistral and OpenRouter all expose,
+# so one client covers every provider we might switch to. httpx arrives with
+# it; nothing else is needed.
+openai==3.11.0
+
+# Swiss Ephemeris, for the Vedic Rashifal calculations (generate/vedic/).
+# Pinned to the same version the astro-chat-backend engine uses, so a
+# position computed here and there agrees to the digit. No ephemeris data
+# files are bundled: pyswisseph falls back to its built-in Moshier
+# ephemeris, accurate to well under an arcsecond for modern dates — several
+# orders of magnitude finer than the 30-degree rashi and 13-degree-20-minute
+# nakshatra divisions anything here works at.
+pyswisseph==2.10.3.2

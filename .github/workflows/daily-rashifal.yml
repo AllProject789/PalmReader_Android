@@ -1,0 +1,119 @@
+# Generates the day's Vedic Rashifal (all twelve moon signs, eighteen
+# languages) and commits it back to this repo.
+#
+# This is the only scheduled job in the repository. An earlier Western
+# sun-sign horoscope job lived beside it and has been removed.
+#
+# The API key is a repository secret, never a file on the runner:
+#   Settings -> Secrets and variables -> Actions -> New repository secret
+#
+# Secrets are masked in logs, but on a PUBLIC repository the logs themselves
+# are world-readable, so the generator prints only a masked key.
+
+name: Daily Rashifal
+
+on:
+  schedule:
+    # 23:00 UTC = 04:30 IST. The Rashifal is calculated for 06:00 IST, so the
+    # build runs shortly BEFORE the day it describes begins in India and the
+    # file is already in place when the first readers there open the app.
+    #
+    # Note this means the UTC date of the run is the day BEFORE the Rashifal
+    # date, which is why the date is computed explicitly below rather than
+    # left to default to the runner's today.
+    - cron: "0 23 * * *"
+  # Lets anyone with write access run it by hand from the Actions tab —
+  # needed to seed the first files and to recover from a failed night.
+  workflow_dispatch:
+    inputs:
+      languages:
+        description: "Comma-separated codes, or blank for all 18"
+        required: false
+        default: ""
+      date:
+        description: "Rashifal date YYYY-MM-DD, or blank for the next IST day"
+        required: false
+        default: ""
+      force:
+        description: "Rebuild languages already built for that date"
+        type: boolean
+        required: false
+        default: false
+
+# Never two builds at once: both would push to the same branch and the second
+# would fail on a stale ref, or worse, overwrite the first.
+concurrency:
+  group: daily-rashifal
+  cancel-in-progress: false
+
+permissions:
+  contents: write # the job commits its output back to this repo
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90 # 216 calls, paced to stay inside a free tier
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Work out which date to build
+        id: target
+        run: |
+          if [ -n "${{ inputs.date }}" ]; then
+            echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
+          else
+            # The IST date at 06:00 IST after this run starts. Scheduled at
+            # 23:00 UTC, that is tomorrow's UTC date and today's IST date + 1.
+            echo "date=$(date -u -d '+5 hours 30 minutes' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Generate the day's Rashifal
+        env:
+          # CI supplies ONE provider through these three plain names, which
+          # win over the named blocks in config/.env (there is no .env on a
+          # runner anyway). Which provider they point at is decided by what
+          # you put in the secrets, not by anything in the repository.
+          HOROSCOPE_API_KEY: ${{ secrets.HOROSCOPE_API_KEY }}
+          HOROSCOPE_BASE_URL: ${{ secrets.HOROSCOPE_BASE_URL }}
+          HOROSCOPE_MODEL: ${{ secrets.HOROSCOPE_MODEL }}
+          # Optional. Not needed for Nemotron — the generator applies its
+          # thinking:false flag itself when HOROSCOPE_PROVIDER is nvidia.
+          HOROSCOPE_EXTRA_BODY: ${{ secrets.HOROSCOPE_EXTRA_BODY }}
+          HOROSCOPE_PROVIDER: ${{ secrets.HOROSCOPE_PROVIDER }}
+          LANGUAGES: ${{ inputs.languages }}
+          TARGET_DATE: ${{ steps.target.outputs.date }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=(--date "$TARGET_DATE" --pace 4.5)
+          [ -n "$LANGUAGES" ] && args+=(--languages "$LANGUAGES")
+          [ "$FORCE" = "true" ] && args+=(--force)
+          python -m generate.build_rashifal "${args[@]}"
+
+      - name: Commit and push
+        # `always()` on purpose: a partial run still produced good files for
+        # the languages that succeeded, and those should reach the app. A
+        # failed language keeps its previous file, so nothing half-written
+        # can be committed.
+        if: always()
+        run: |
+          git config user.name  "horoscope-bot"
+          git config user.email "horoscope-bot@users.noreply.github.com"
+          git add latest archive
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "rashifal: ${{ steps.target.outputs.date }}"
+          # The schedule is the only writer, but a hand-triggered run could
+          # overlap a push; rebase rather than fail the night's build.
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

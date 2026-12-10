@@ -1,0 +1,227 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-11",
+  "system": "vedic-moon-sign",
+  "generated_at": "2026-12-10T09:41:52Z",
+  "base_language": "en",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name_en": "Mesh",
+      "western_equivalent": "Aries"
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus"
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini"
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name_en": "Kark",
+      "western_equivalent": "Cancer"
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name_en": "Simha",
+      "western_equivalent": "Leo"
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo"
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name_en": "Tula",
+      "western_equivalent": "Libra"
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio"
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius"
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn"
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius"
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name_en": "Meen",
+      "western_equivalent": "Pisces"
+    }
+  ],
+  "languages": [
+    {
+      "code": "en",
+      "name": "English",
+      "rtl": false,
+      "file": "en.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "hi",
+      "name": "Hindi",
+      "rtl": false,
+      "file": "hi.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "ha",
+      "name": "Hausa",
+      "rtl": false,
+      "file": "ha.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "fr",
+      "name": "French",
+      "rtl": false,
+      "file": "fr.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "pt",
+      "name": "Portuguese",
+      "rtl": false,
+      "file": "pt.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "it",
+      "name": "Italian",
+      "rtl": false,
+      "file": "it.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "fil",
+      "name": "Filipino",
+      "rtl": false,
+      "file": "fil.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "ru",
+      "name": "Russian",
+      "rtl": false,
+      "file": "ru.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "ko",
+      "name": "Korean",
+      "rtl": false,
+      "file": "ko.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "zh",
+      "name": "Chinese",
+      "rtl": false,
+      "file": "zh.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "ar",
+      "name": "Arabic",
+      "rtl": true,
+      "file": "ar.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "ja",
+      "name": "Japanese",
+      "rtl": false,
+      "file": "ja.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "da",
+      "name": "Danish",
+      "rtl": false,
+      "file": "da.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "es",
+      "name": "Spanish",
+      "rtl": false,
+      "file": "es.json",
+      "current": true,
+      "updated": false
+    },
+    {
+      "code": "af",
+      "name": "Afrikaans",
+      "rtl": false,
+      "file": "af.json",
+      "current": true,
+      "updated": true
+    },
+    {
+      "code": "th",
+      "name": "Thai",
+      "rtl": false,
+      "file": "th.json",
+      "current": true,
+      "updated": true
+    },
+    {
+      "code": "ur",
+      "name": "Urdu",
+      "rtl": true,
+      "file": "ur.json",
+      "current": true,
+      "updated": true
+    },
+    {
+      "code": "tr",
+      "name": "Turkish",
+      "rtl": false,
+      "file": "tr.json",
+      "current": true,
+      "updated": true
+    }
+  ]
+}

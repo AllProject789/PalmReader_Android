@@ -1,0 +1,14 @@
+Write today's Rashifal entry for one rashi.
+
+DATE: {date}
+RASHI: {rashi_name} (rashi {rashi_number} of 12, ruled by {rashi_lord})
+OUTPUT LANGUAGE: {language_name}{language_note}
+
+TODAY'S SKY (calculated, sidereal / Lahiri):
+{panchang_block}
+
+WHAT THIS MEANS FOR {rashi_name_upper} (classical Gochara Phala, counted from this rashi):
+{evidence_block}
+
+Write the entry for this one rashi only, as the single JSON object described
+in your instructions. Both values must be written in {language_name}.

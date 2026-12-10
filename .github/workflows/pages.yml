@@ -1,0 +1,66 @@
+# Publishes the read-only review panel to GitHub Pages:
+#   https://allproject789.github.io/PalmReader_Android/
+#
+# It shows the latest published day in all eighteen languages, read from the
+# same latest/*.json files the app fetches. No Generate buttons: a public
+# page must never be able to spend the API quota.
+#
+# One-time setup: Settings -> Pages -> Build and deployment -> Source:
+# "GitHub Actions".
+#
+# Why workflow_run: the nightly job pushes its commit with GITHUB_TOKEN, and
+# GitHub does not start `push` workflows for those. Finishing the nightly
+# workflow does trigger this, so the page refreshes right after every run.
+
+name: Publish review panel
+
+on:
+  workflow_run:
+    workflows: ["Daily Rashifal"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths: ["panel/**", "generate/**", "latest/**", ".github/workflows/pages.yml"]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      # The nightly run may have pushed after this workflow was queued, so
+      # always build from the branch tip, not the triggering commit.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Build the static panel
+        run: python panel/build_site.py _site
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

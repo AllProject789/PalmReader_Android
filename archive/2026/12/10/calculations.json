@@ -1,0 +1,2106 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-10",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "ayanamsa_degrees": 24.233424,
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "ephemeris": "Swiss Ephemeris (pyswisseph), built-in Moshier",
+  "method": "Chandra Gochar — each graha judged by the house it occupies counted from the moon sign, against the classical Gochara Phala table in Brihat Samhita / Phaladeepika",
+  "generated_at": "2026-12-10T10:47:17Z",
+  "panchang": {
+    "weekday": "Thursday",
+    "weekday_lord": "Jupiter",
+    "moon_nakshatra": "Mula",
+    "moon_nakshatra_pada": 2,
+    "tithi_number": 1,
+    "tithi_name": "Pratipada",
+    "paksha": "Shukla (waxing)",
+    "sun_moon_elongation": 10.74
+  },
+  "sky": {
+    "planets": [
+      {
+        "planet": "Sun",
+        "sign": "Vrishchik",
+        "sign_number": 8,
+        "degree": 23.71,
+        "nakshatra": "Jyeshtha",
+        "nakshatra_pada": 3,
+        "retrograde": false,
+        "stationary": false
+      },
+      {
+        "planet": "Moon",
+        "sign": "Dhanu",
+        "sign_number": 9,
+        "degree": 4.46,
+        "nakshatra": "Mula",
+        "nakshatra_pada": 2,
+        "retrograde": false,
+        "stationary": false
+      },
+      {
+        "planet": "Mars",
+        "sign": "Simha",
+        "sign_number": 5,
+        "degree": 10.79,
+        "nakshatra": "Magha",
+        "nakshatra_pada": 4,
+        "retrograde": false,
+        "stationary": false
+      },
+      {
+        "planet": "Mercury",
+        "sign": "Vrishchik",
+        "sign_number": 8,
+        "degree": 11.34,
+        "nakshatra": "Anuradha",
+        "nakshatra_pada": 3,
+        "retrograde": false,
+        "stationary": false
+      },
+      {
+        "planet": "Jupiter",
+        "sign": "Simha",
+        "sign_number": 5,
+        "degree": 2.77,
+        "nakshatra": "Magha",
+        "nakshatra_pada": 1,
+        "retrograde": false,
+        "stationary": true
+      },
+      {
+        "planet": "Venus",
+        "sign": "Tula",
+        "sign_number": 7,
+        "degree": 9.7,
+        "nakshatra": "Swati",
+        "nakshatra_pada": 1,
+        "retrograde": false,
+        "stationary": false
+      },
+      {
+        "planet": "Saturn",
+        "sign": "Meen",
+        "sign_number": 12,
+        "degree": 13.7,
+        "nakshatra": "Uttara Bhadrapada",
+        "nakshatra_pada": 4,
+        "retrograde": true,
+        "stationary": true
+      },
+      {
+        "planet": "Rahu",
+        "sign": "Makar",
+        "sign_number": 10,
+        "degree": 29.77,
+        "nakshatra": "Dhanishta",
+        "nakshatra_pada": 2,
+        "retrograde": true,
+        "stationary": false
+      },
+      {
+        "planet": "Ketu",
+        "sign": "Kark",
+        "sign_number": 4,
+        "degree": 29.77,
+        "nakshatra": "Ashlesha",
+        "nakshatra_pada": 4,
+        "retrograde": true,
+        "stationary": false
+      }
+    ],
+    "conjunctions": [
+      {
+        "sign": "Simha",
+        "sign_index": 4,
+        "planets": [
+          "Mars",
+          "Jupiter"
+        ]
+      },
+      {
+        "sign": "Vrishchik",
+        "sign_index": 7,
+        "planets": [
+          "Sun",
+          "Mercury"
+        ]
+      }
+    ]
+  },
+  "moon_sign_changes_today": [],
+  "rashis": [
+    {
+      "rashi_id": "mesh",
+      "rashi_number": 1,
+      "rashi_name": "Mesh",
+      "western_equivalent": "Aries",
+      "rashi_lord": "Mars",
+      "lord_placement": {
+        "planet": "Mars",
+        "house_from_rashi": 5,
+        "house_theme": "children, studies, creativity, romance",
+        "sign": "Simha",
+        "degree": 10.79,
+        "nakshatra": "Magha",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "unfavourable",
+        "rule": "Mars transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Jupiter transiting the 5th from the moon sign is favourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Venus transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mercury transiting the 8th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Rahu transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Jupiter",
+          "from_house": 5,
+          "nature": "benefic",
+          "rule": "Jupiter in the 5th casts its 9th aspect onto Mesh itself"
+        },
+        {
+          "planet": "Venus",
+          "from_house": 7,
+          "nature": "benefic",
+          "rule": "Venus in the 7th casts its 7th aspect onto Mesh itself"
+        }
+      ],
+      "special_conditions": [
+        "Sade Sati, first phase (rising) — Saturn in the 12th from this rashi",
+        "Guru Bal — Jupiter favourably placed in the 5th from this rashi",
+        "Chandra Bal is weak — the Moon is in the 9th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "children, studies, creativity, romance (Jupiter in the 5th)",
+          "sudden turns, obstacles, delays, hidden matters (Mercury in the 8th)",
+          "career, work status, reputation, authority (Rahu in the 10th)"
+        ],
+        "caution": [
+          "home, mother, property, vehicles, peace of mind (Ketu in the 4th)",
+          "children, studies, creativity, romance (Mars in the 5th)",
+          "partnership, marriage, business dealings, the public (Venus in the 7th)",
+          "sudden turns, obstacles, delays, hidden matters (Sun in the 8th)",
+          "luck, father, long journeys, faith, higher learning (Moon in the 9th)",
+          "expenses, loss, travel abroad, rest, letting go (Saturn in the 12th)"
+        ]
+      },
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
+      "overall_tone": "mixed",
+      "day_rank": 5,
+      "day_rank_note": "5 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "vrishabh",
+      "rashi_number": 2,
+      "rashi_name": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "rashi_lord": "Venus",
+      "lord_placement": {
+        "planet": "Venus",
+        "house_from_rashi": 6,
+        "house_theme": "competition, debts, health niggles, daily work, rivals",
+        "sign": "Tula",
+        "degree": 9.7,
+        "nakshatra": "Swati",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "unfavourable",
+        "rule": "Venus transiting the 6th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+      },
+      "placements": [
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Ketu transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Venus transiting the 6th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mercury transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Saturn transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Sun",
+          "from_house": 7,
+          "nature": "malefic",
+          "rule": "Sun in the 7th casts its 7th aspect onto Vrishabh itself"
+        },
+        {
+          "planet": "Mercury",
+          "from_house": 7,
+          "nature": "benefic",
+          "rule": "Mercury in the 7th casts its 7th aspect onto Vrishabh itself"
+        },
+        {
+          "planet": "Saturn",
+          "from_house": 11,
+          "nature": "malefic",
+          "rule": "Saturn in the 11th casts its 3th aspect onto Vrishabh itself"
+        },
+        {
+          "planet": "Rahu",
+          "from_house": 9,
+          "nature": "malefic",
+          "rule": "Rahu in the 9th casts its 5th aspect onto Vrishabh itself"
+        }
+      ],
+      "special_conditions": [
+        "Chandra Bal is weak — the Moon is in the 8th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "courage, effort, siblings, short trips, communication (Ketu in the 3th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Saturn in the 11th)"
+        ],
+        "caution": [
+          "home, mother, property, vehicles, peace of mind (Mars in the 4th)",
+          "home, mother, property, vehicles, peace of mind (Jupiter in the 4th)",
+          "competition, debts, health niggles, daily work, rivals (Venus in the 6th)",
+          "partnership, marriage, business dealings, the public (Sun in the 7th)",
+          "partnership, marriage, business dealings, the public (Mercury in the 7th)",
+          "sudden turns, obstacles, delays, hidden matters (Moon in the 8th)",
+          "luck, father, long journeys, faith, higher learning (Rahu in the 9th)"
+        ]
+      },
+      "favourable_planets": 2,
+      "unfavourable_planets": 7,
+      "overall_tone": "needs care",
+      "day_rank": 11,
+      "day_rank_note": "11 of 12 by favourable placements today (2 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "mithun",
+      "rashi_number": 3,
+      "rashi_name": "Mithun",
+      "western_equivalent": "Gemini",
+      "rashi_lord": "Mercury",
+      "lord_placement": {
+        "planet": "Mercury",
+        "house_from_rashi": 6,
+        "house_theme": "competition, debts, health niggles, daily work, rivals",
+        "sign": "Vrishchik",
+        "degree": 11.34,
+        "nakshatra": "Anuradha",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "favourable",
+        "rule": "Mercury transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mars transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 3th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 5th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Sun transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mercury transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 7th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 10th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Moon",
+          "from_house": 7,
+          "nature": "benefic",
+          "rule": "Moon in the 7th casts its 7th aspect onto Mithun itself"
+        }
+      ],
+      "special_conditions": [
+        "Chandra Bal — the Moon is in the 7th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "courage, effort, siblings, short trips, communication (Mars in the 3th)",
+          "children, studies, creativity, romance (Venus in the 5th)",
+          "competition, debts, health niggles, daily work, rivals (Sun in the 6th)",
+          "competition, debts, health niggles, daily work, rivals (Mercury in the 6th)",
+          "partnership, marriage, business dealings, the public (Moon in the 7th)"
+        ],
+        "caution": [
+          "money in hand, savings, family, speech (Ketu in the 2th)",
+          "courage, effort, siblings, short trips, communication (Jupiter in the 3th)",
+          "sudden turns, obstacles, delays, hidden matters (Rahu in the 8th)",
+          "career, work status, reputation, authority (Saturn in the 10th)"
+        ]
+      },
+      "favourable_planets": 5,
+      "unfavourable_planets": 4,
+      "overall_tone": "mostly supportive",
+      "day_rank": 3,
+      "day_rank_note": "3 of 12 by favourable placements today (5 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "kark",
+      "rashi_number": 4,
+      "rashi_name": "Kark",
+      "western_equivalent": "Cancer",
+      "rashi_lord": "Moon",
+      "lord_placement": {
+        "planet": "Moon",
+        "house_from_rashi": 6,
+        "house_theme": "competition, debts, health niggles, daily work, rivals",
+        "sign": "Dhanu",
+        "degree": 4.46,
+        "nakshatra": "Mula",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "favourable",
+        "rule": "Moon transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Jupiter transiting the 2th from the moon sign is favourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 4th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mercury transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Rahu",
+          "from_house": 7,
+          "nature": "malefic",
+          "rule": "Rahu in the 7th casts its 7th aspect onto Kark itself"
+        }
+      ],
+      "special_conditions": [
+        "Guru Bal — Jupiter favourably placed in the 2th from this rashi",
+        "Chandra Bal — the Moon is in the 6th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "money in hand, savings, family, speech (Jupiter in the 2th)",
+          "home, mother, property, vehicles, peace of mind (Venus in the 4th)",
+          "competition, debts, health niggles, daily work, rivals (Moon in the 6th)"
+        ],
+        "caution": [
+          "yourself, health, mood, how you come across (Ketu in the 1th)",
+          "money in hand, savings, family, speech (Mars in the 2th)",
+          "children, studies, creativity, romance (Sun in the 5th)",
+          "children, studies, creativity, romance (Mercury in the 5th)",
+          "partnership, marriage, business dealings, the public (Rahu in the 7th)",
+          "luck, father, long journeys, faith, higher learning (Saturn in the 9th)"
+        ]
+      },
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
+      "overall_tone": "mixed",
+      "day_rank": 6,
+      "day_rank_note": "6 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "simha",
+      "rashi_number": 5,
+      "rashi_name": "Simha",
+      "western_equivalent": "Leo",
+      "rashi_lord": "Sun",
+      "lord_placement": {
+        "planet": "Sun",
+        "house_from_rashi": 4,
+        "house_theme": "home, mother, property, vehicles, peace of mind",
+        "sign": "Vrishchik",
+        "degree": 23.71,
+        "nakshatra": "Jyeshtha",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "unfavourable",
+        "rule": "Sun transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Mars",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mercury transiting the 4th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Rahu transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        }
+      ],
+      "aspects_on_rashi": [],
+      "special_conditions": [
+        "Ashtama Shani — Saturn in the 8th from this rashi",
+        "Chandra Bal is weak — the Moon is in the 5th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "courage, effort, siblings, short trips, communication (Venus in the 3th)",
+          "home, mother, property, vehicles, peace of mind (Mercury in the 4th)",
+          "competition, debts, health niggles, daily work, rivals (Rahu in the 6th)"
+        ],
+        "caution": [
+          "yourself, health, mood, how you come across (Mars in the 1th)",
+          "yourself, health, mood, how you come across (Jupiter in the 1th)",
+          "home, mother, property, vehicles, peace of mind (Sun in the 4th)",
+          "children, studies, creativity, romance (Moon in the 5th)",
+          "sudden turns, obstacles, delays, hidden matters (Saturn in the 8th)",
+          "expenses, loss, travel abroad, rest, letting go (Ketu in the 12th)"
+        ]
+      },
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
+      "overall_tone": "mixed",
+      "day_rank": 7,
+      "day_rank_note": "7 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "kanya",
+      "rashi_number": 6,
+      "rashi_name": "Kanya",
+      "western_equivalent": "Virgo",
+      "rashi_lord": "Mercury",
+      "lord_placement": {
+        "planet": "Mercury",
+        "house_from_rashi": 3,
+        "house_theme": "courage, effort, siblings, short trips, communication",
+        "sign": "Vrishchik",
+        "degree": 11.34,
+        "nakshatra": "Anuradha",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "unfavourable",
+        "rule": "Mercury transiting the 3th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Venus",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 2th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Sun transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mercury transiting the 3th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Ketu transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Saturn",
+          "from_house": 7,
+          "nature": "malefic",
+          "rule": "Saturn in the 7th casts its 7th aspect onto Kanya itself"
+        },
+        {
+          "planet": "Rahu",
+          "from_house": 5,
+          "nature": "malefic",
+          "rule": "Rahu in the 5th casts its 9th aspect onto Kanya itself"
+        }
+      ],
+      "special_conditions": [
+        "Chandra Bal is weak — the Moon is in the 4th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "money in hand, savings, family, speech (Venus in the 2th)",
+          "courage, effort, siblings, short trips, communication (Sun in the 3th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Ketu in the 11th)"
+        ],
+        "caution": [
+          "courage, effort, siblings, short trips, communication (Mercury in the 3th)",
+          "home, mother, property, vehicles, peace of mind (Moon in the 4th)",
+          "children, studies, creativity, romance (Rahu in the 5th)",
+          "partnership, marriage, business dealings, the public (Saturn in the 7th)",
+          "expenses, loss, travel abroad, rest, letting go (Mars in the 12th)",
+          "expenses, loss, travel abroad, rest, letting go (Jupiter in the 12th)"
+        ]
+      },
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
+      "overall_tone": "mixed",
+      "day_rank": 8,
+      "day_rank_note": "8 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "tula",
+      "rashi_number": 7,
+      "rashi_name": "Tula",
+      "western_equivalent": "Libra",
+      "rashi_lord": "Venus",
+      "lord_placement": {
+        "planet": "Venus",
+        "house_from_rashi": 1,
+        "house_theme": "yourself, health, mood, how you come across",
+        "sign": "Tula",
+        "degree": 9.7,
+        "nakshatra": "Swati",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "favourable",
+        "rule": "Venus transiting the 1th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+      },
+      "placements": [
+        {
+          "planet": "Venus",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 1th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mercury transiting the 2th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Saturn transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Ketu transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mars transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Jupiter transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        }
+      ],
+      "aspects_on_rashi": [],
+      "special_conditions": [
+        "Guru Bal — Jupiter favourably placed in the 11th from this rashi",
+        "Chandra Bal — the Moon is in the 3th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "yourself, health, mood, how you come across (Venus in the 1th)",
+          "money in hand, savings, family, speech (Mercury in the 2th)",
+          "courage, effort, siblings, short trips, communication (Moon in the 3th)",
+          "competition, debts, health niggles, daily work, rivals (Saturn in the 6th)",
+          "career, work status, reputation, authority (Ketu in the 10th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Mars in the 11th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Jupiter in the 11th)"
+        ],
+        "caution": [
+          "money in hand, savings, family, speech (Sun in the 2th)",
+          "home, mother, property, vehicles, peace of mind (Rahu in the 4th)"
+        ]
+      },
+      "favourable_planets": 7,
+      "unfavourable_planets": 2,
+      "overall_tone": "mostly supportive",
+      "day_rank": 1,
+      "day_rank_note": "1 of 12 by favourable placements today (7 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "vrishchik",
+      "rashi_number": 8,
+      "rashi_name": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "rashi_lord": "Mars",
+      "lord_placement": {
+        "planet": "Mars",
+        "house_from_rashi": 10,
+        "house_theme": "career, work status, reputation, authority",
+        "sign": "Simha",
+        "degree": 10.79,
+        "nakshatra": "Magha",
+        "retrograde": false,
+        "stationary": false,
+        "verdict": "unfavourable",
+        "rule": "Mars transiting the 10th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Sun",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mercury transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Rahu transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 10th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 10th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 12th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Mars",
+          "from_house": 10,
+          "nature": "malefic",
+          "rule": "Mars in the 10th casts its 4th aspect onto Vrishchik itself"
+        },
+        {
+          "planet": "Ketu",
+          "from_house": 9,
+          "nature": "malefic",
+          "rule": "Ketu in the 9th casts its 5th aspect onto Vrishchik itself"
+        }
+      ],
+      "special_conditions": [
+        "Chandra Bal is weak — the Moon is in the 2th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "courage, effort, siblings, short trips, communication (Rahu in the 3th)",
+          "expenses, loss, travel abroad, rest, letting go (Venus in the 12th)"
+        ],
+        "caution": [
+          "yourself, health, mood, how you come across (Sun in the 1th)",
+          "yourself, health, mood, how you come across (Mercury in the 1th)",
+          "money in hand, savings, family, speech (Moon in the 2th)",
+          "children, studies, creativity, romance (Saturn in the 5th)",
+          "luck, father, long journeys, faith, higher learning (Ketu in the 9th)",
+          "career, work status, reputation, authority (Mars in the 10th)",
+          "career, work status, reputation, authority (Jupiter in the 10th)"
+        ]
+      },
+      "favourable_planets": 2,
+      "unfavourable_planets": 7,
+      "overall_tone": "needs care",
+      "day_rank": 12,
+      "day_rank_note": "12 of 12 by favourable placements today (2 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "dhanu",
+      "rashi_number": 9,
+      "rashi_name": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "rashi_lord": "Jupiter",
+      "lord_placement": {
+        "planet": "Jupiter",
+        "house_from_rashi": 9,
+        "house_theme": "luck, father, long journeys, faith, higher learning",
+        "sign": "Simha",
+        "degree": 2.77,
+        "nakshatra": "Magha",
+        "retrograde": false,
+        "stationary": true,
+        "verdict": "favourable",
+        "rule": "Jupiter transiting the 9th from the moon sign is favourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Moon",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 1th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Jupiter transiting the 9th from the moon sign is favourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mercury transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Jupiter",
+          "from_house": 9,
+          "nature": "benefic",
+          "rule": "Jupiter in the 9th casts its 5th aspect onto Dhanu itself"
+        },
+        {
+          "planet": "Saturn",
+          "from_house": 4,
+          "nature": "malefic",
+          "rule": "Saturn in the 4th casts its 10th aspect onto Dhanu itself"
+        }
+      ],
+      "special_conditions": [
+        "Kantaka Shani — Saturn in the 4th from this rashi",
+        "Guru Bal — Jupiter favourably placed in the 9th from this rashi",
+        "Chandra Bal — the Moon is in the 1th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "yourself, health, mood, how you come across (Moon in the 1th)",
+          "luck, father, long journeys, faith, higher learning (Jupiter in the 9th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Venus in the 11th)"
+        ],
+        "caution": [
+          "money in hand, savings, family, speech (Rahu in the 2th)",
+          "home, mother, property, vehicles, peace of mind (Saturn in the 4th)",
+          "sudden turns, obstacles, delays, hidden matters (Ketu in the 8th)",
+          "luck, father, long journeys, faith, higher learning (Mars in the 9th)",
+          "expenses, loss, travel abroad, rest, letting go (Sun in the 12th)",
+          "expenses, loss, travel abroad, rest, letting go (Mercury in the 12th)"
+        ]
+      },
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
+      "overall_tone": "needs care",
+      "day_rank": 9,
+      "day_rank_note": "9 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "makar",
+      "rashi_number": 10,
+      "rashi_name": "Makar",
+      "western_equivalent": "Capricorn",
+      "rashi_lord": "Saturn",
+      "lord_placement": {
+        "planet": "Saturn",
+        "house_from_rashi": 3,
+        "house_theme": "courage, effort, siblings, short trips, communication",
+        "sign": "Meen",
+        "degree": 13.7,
+        "nakshatra": "Uttara Bhadrapada",
+        "retrograde": true,
+        "stationary": true,
+        "verdict": "favourable",
+        "rule": "Saturn transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Saturn transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Venus transiting the 10th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Sun transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mercury transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Ketu",
+          "from_house": 7,
+          "nature": "malefic",
+          "rule": "Ketu in the 7th casts its 7th aspect onto Makar itself"
+        }
+      ],
+      "special_conditions": [
+        "Chandra Bal is weak — the Moon is in the 12th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "courage, effort, siblings, short trips, communication (Saturn in the 3th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Sun in the 11th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Mercury in the 11th)"
+        ],
+        "caution": [
+          "yourself, health, mood, how you come across (Rahu in the 1th)",
+          "partnership, marriage, business dealings, the public (Ketu in the 7th)",
+          "sudden turns, obstacles, delays, hidden matters (Mars in the 8th)",
+          "sudden turns, obstacles, delays, hidden matters (Jupiter in the 8th)",
+          "career, work status, reputation, authority (Venus in the 10th)",
+          "expenses, loss, travel abroad, rest, letting go (Moon in the 12th)"
+        ]
+      },
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
+      "overall_tone": "needs care",
+      "day_rank": 10,
+      "day_rank_note": "10 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "kumbh",
+      "rashi_number": 11,
+      "rashi_name": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "rashi_lord": "Saturn",
+      "lord_placement": {
+        "planet": "Saturn",
+        "house_from_rashi": 2,
+        "house_theme": "money in hand, savings, family, speech",
+        "sign": "Meen",
+        "degree": 13.7,
+        "nakshatra": "Uttara Bhadrapada",
+        "retrograde": true,
+        "stationary": true,
+        "verdict": "unfavourable",
+        "rule": "Saturn transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Ketu transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mars transiting the 7th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "favourable",
+          "rule": "Jupiter transiting the 7th from the moon sign is favourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 9th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Sun transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mercury transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Rahu transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Mars",
+          "from_house": 7,
+          "nature": "malefic",
+          "rule": "Mars in the 7th casts its 7th aspect onto Kumbh itself"
+        },
+        {
+          "planet": "Jupiter",
+          "from_house": 7,
+          "nature": "benefic",
+          "rule": "Jupiter in the 7th casts its 7th aspect onto Kumbh itself"
+        }
+      ],
+      "special_conditions": [
+        "Sade Sati, final phase (setting) — Saturn in the 2nd from this rashi",
+        "Guru Bal — Jupiter favourably placed in the 7th from this rashi",
+        "Chandra Bal — the Moon is in the 11th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "competition, debts, health niggles, daily work, rivals (Ketu in the 6th)",
+          "partnership, marriage, business dealings, the public (Jupiter in the 7th)",
+          "luck, father, long journeys, faith, higher learning (Venus in the 9th)",
+          "career, work status, reputation, authority (Sun in the 10th)",
+          "career, work status, reputation, authority (Mercury in the 10th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Moon in the 11th)"
+        ],
+        "caution": [
+          "money in hand, savings, family, speech (Saturn in the 2th)",
+          "partnership, marriage, business dealings, the public (Mars in the 7th)",
+          "expenses, loss, travel abroad, rest, letting go (Rahu in the 12th)"
+        ]
+      },
+      "favourable_planets": 6,
+      "unfavourable_planets": 3,
+      "overall_tone": "mostly supportive",
+      "day_rank": 2,
+      "day_rank_note": "2 of 12 by favourable placements today (6 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    },
+    {
+      "rashi_id": "meen",
+      "rashi_number": 12,
+      "rashi_name": "Meen",
+      "western_equivalent": "Pisces",
+      "rashi_lord": "Jupiter",
+      "lord_placement": {
+        "planet": "Jupiter",
+        "house_from_rashi": 6,
+        "house_theme": "competition, debts, health niggles, daily work, rivals",
+        "sign": "Simha",
+        "degree": 2.77,
+        "nakshatra": "Magha",
+        "retrograde": false,
+        "stationary": true,
+        "verdict": "unfavourable",
+        "rule": "Jupiter transiting the 6th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+      },
+      "placements": [
+        {
+          "planet": "Saturn",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Meen",
+          "degree": 13.7,
+          "nakshatra": "Uttara Bhadrapada",
+          "retrograde": true,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Saturn transiting the 1th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
+        },
+        {
+          "planet": "Ketu",
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Kark",
+          "degree": 29.77,
+          "nakshatra": "Ashlesha",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Ketu transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Ketu: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mars",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Simha",
+          "degree": 10.79,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Mars transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mars: 3, 6, 11)"
+        },
+        {
+          "planet": "Jupiter",
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Simha",
+          "degree": 2.77,
+          "nakshatra": "Magha",
+          "retrograde": false,
+          "stationary": true,
+          "verdict": "unfavourable",
+          "rule": "Jupiter transiting the 6th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Jupiter: 2, 5, 7, 9, 11)"
+        },
+        {
+          "planet": "Venus",
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Tula",
+          "degree": 9.7,
+          "nakshatra": "Swati",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Venus transiting the 8th from the moon sign is favourable by classical Gochara Phala (favourable houses for Venus: 1, 2, 3, 4, 5, 8, 9, 11, 12)"
+        },
+        {
+          "planet": "Sun",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Vrishchik",
+          "degree": 23.71,
+          "nakshatra": "Jyeshtha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Sun transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Sun: 3, 6, 10, 11)"
+        },
+        {
+          "planet": "Mercury",
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Vrishchik",
+          "degree": 11.34,
+          "nakshatra": "Anuradha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "unfavourable",
+          "rule": "Mercury transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
+        },
+        {
+          "planet": "Moon",
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Dhanu",
+          "degree": 4.46,
+          "nakshatra": "Mula",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
+          "planet": "Rahu",
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Makar",
+          "degree": 29.77,
+          "nakshatra": "Dhanishta",
+          "retrograde": true,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Rahu transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Rahu: 3, 6, 10, 11)"
+        }
+      ],
+      "aspects_on_rashi": [
+        {
+          "planet": "Mars",
+          "from_house": 6,
+          "nature": "malefic",
+          "rule": "Mars in the 6th casts its 8th aspect onto Meen itself"
+        },
+        {
+          "planet": "Ketu",
+          "from_house": 5,
+          "nature": "malefic",
+          "rule": "Ketu in the 5th casts its 9th aspect onto Meen itself"
+        }
+      ],
+      "special_conditions": [
+        "Sade Sati, peak phase — Saturn over this rashi itself",
+        "Chandra Bal — the Moon is in the 10th from this rashi today"
+      ],
+      "themes": {
+        "supported": [
+          "competition, debts, health niggles, daily work, rivals (Mars in the 6th)",
+          "sudden turns, obstacles, delays, hidden matters (Venus in the 8th)",
+          "career, work status, reputation, authority (Moon in the 10th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Rahu in the 11th)"
+        ],
+        "caution": [
+          "yourself, health, mood, how you come across (Saturn in the 1th)",
+          "children, studies, creativity, romance (Ketu in the 5th)",
+          "competition, debts, health niggles, daily work, rivals (Jupiter in the 6th)",
+          "luck, father, long journeys, faith, higher learning (Sun in the 9th)",
+          "luck, father, long journeys, faith, higher learning (Mercury in the 9th)"
+        ]
+      },
+      "favourable_planets": 4,
+      "unfavourable_planets": 5,
+      "overall_tone": "mostly supportive",
+      "day_rank": 4,
+      "day_rank_note": "4 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+    }
+  ]
+}

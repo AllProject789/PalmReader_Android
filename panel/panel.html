@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Rashifal — review panel</title>
+<style>
+  :root {
+    --bg:#f6f7f9; --card:#fff; --ink:#11161d; --muted:#5c6977; --line:#dfe4ea;
+    --accent:#7a4bd0; --accent-soft:#efe7fb;
+    --ok-bg:#e4f6ec; --ok-ink:#11633a;
+    --bad-bg:#fdeaea; --bad-ink:#9d1f1f;
+    --warn-bg:#fdf3e0; --warn-ink:#8a5a08;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:#11151a; --card:#181d24; --ink:#e8edf3; --muted:#93a1b0; --line:#2a323c;
+      --accent:#b998f5; --accent-soft:#2a2040;
+      --ok-bg:#11301f; --ok-ink:#7fd6a3;
+      --bad-bg:#351a1a; --bad-ink:#f09898;
+      --warn-bg:#332714; --warn-ink:#e8c07a;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:1240px;margin:0 auto;padding:22px 20px 70px}
+  h1{font-size:22px;margin:0 0 3px;letter-spacing:-.01em}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:16px}
+  .sub code{font-family:var(--mono);font-size:12px}
+
+  .panchang{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:18px}
+  .fact{background:var(--card);border:1px solid var(--line);border-radius:8px;
+    padding:7px 12px;font-size:12.5px}
+  .fact b{display:block;font-size:10px;text-transform:uppercase;letter-spacing:.07em;
+    color:var(--muted);font-weight:700;margin-bottom:1px}
+
+  .bar{background:var(--card);border:1px solid var(--line);border-radius:10px;
+    padding:14px 16px;margin-bottom:18px}
+  .bar h2{font-size:12px;text-transform:uppercase;letter-spacing:.07em;
+    color:var(--muted);margin:0 0 10px}
+  .langs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+  .lang{appearance:none;font:inherit;font-size:13px;cursor:pointer;
+    background:var(--bg);border:1px solid var(--line);color:var(--ink);
+    border-radius:7px;padding:6px 11px;display:flex;align-items:center;gap:6px}
+  .lang:hover{border-color:var(--accent)}
+  .lang[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);
+    color:var(--accent);font-weight:650}
+  .dot{width:7px;height:7px;border-radius:50%;flex:none;background:var(--line)}
+  .lang.built .dot{background:#2aa968}
+  .actions{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
+  button.go{appearance:none;font:inherit;font-weight:600;font-size:13.5px;cursor:pointer;
+    background:var(--accent);color:#fff;border:0;border-radius:8px;padding:9px 16px}
+  button.go:disabled{opacity:.5;cursor:not-allowed}
+  button.ghost{background:transparent;border:1px solid var(--line);color:var(--ink)}
+  .hint{font-size:12.5px;color:var(--muted)}
+
+  .log{background:#0d1117;color:#c9d5e3;border-radius:8px;padding:12px 14px;
+    font-family:var(--mono);font-size:11.5px;line-height:1.55;max-height:240px;
+    overflow:auto;white-space:pre-wrap;margin-top:12px}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px}
+  .rashi{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  .rashi > header{padding:11px 15px;border-bottom:1px solid var(--line);
+    display:flex;align-items:baseline;gap:9px;flex-wrap:wrap}
+  .num{width:22px;height:22px;border-radius:50%;background:var(--accent-soft);
+    color:var(--accent);font-size:11px;font-weight:700;display:grid;place-items:center;flex:none}
+  .rname{font-weight:650;font-size:16px}
+  .tone{margin-left:auto;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;
+    text-transform:uppercase;letter-spacing:.05em}
+  .tone.good{background:var(--ok-bg);color:var(--ok-ink)}
+  .tone.mixed{background:var(--warn-bg);color:var(--warn-ink)}
+  .tone.care{background:var(--bad-bg);color:var(--bad-ink)}
+
+  .pred{padding:14px 15px;font-size:15px;line-height:1.75;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",
+      "Kohinoor Devanagari","Noto Sans Devanagari","Thonburi","Noto Sans Thai",
+      "Geeza Pro","Noto Naskh Arabic","PingFang SC","Hiragino Sans GB","Noto Sans SC",
+      "Hiragino Sans","Noto Sans JP","Apple SD Gothic Neo","Noto Sans KR",Roboto,sans-serif}
+  .pred[lang="ur"]{font-family:"Noto Nastaliq Urdu","Jameel Noori Nastaleeq","Geeza Pro",serif;
+    line-height:2.5}
+  .pred[dir="rtl"]{text-align:right}
+  .pred.empty{color:var(--muted);font-style:italic;font-size:13.5px}
+
+  .syl{padding:0 15px 12px;font-size:11.5px;color:var(--muted)}
+  .syl b{text-transform:uppercase;letter-spacing:.06em;font-size:10px}
+
+  details.ev{border-top:1px solid var(--line)}
+  details.ev > summary{cursor:pointer;padding:9px 15px;font-size:12px;color:var(--accent);
+    font-weight:600;list-style:none}
+  details.ev > summary::-webkit-details-marker{display:none}
+  details.ev > summary::before{content:"▸ ";}
+  details.ev[open] > summary::before{content:"▾ ";}
+  .evbody{padding:4px 15px 15px}
+  .special{background:var(--warn-bg);color:var(--warn-ink);border-radius:6px;
+    padding:7px 10px;font-size:12px;margin-bottom:8px}
+  table.pl{width:100%;border-collapse:collapse;font-size:12px}
+  table.pl th{text-align:left;font-size:9.5px;text-transform:uppercase;letter-spacing:.06em;
+    color:var(--muted);padding:4px 6px;border-bottom:1px solid var(--line)}
+  table.pl td{padding:4px 6px;border-bottom:1px solid var(--line)}
+  table.pl tr:last-child td{border-bottom:0}
+  td.v-ok{color:var(--ok-ink);font-weight:600}
+  td.v-no{color:var(--bad-ink);font-weight:600}
+  td.hs{font-family:var(--mono);text-align:right;width:34px}
+  .flag{font-size:9.5px;background:var(--bg);border:1px solid var(--line);
+    border-radius:4px;padding:0 4px;margin-left:4px;color:var(--muted)}
+  .aspects{margin-top:9px;font-size:12px;color:var(--muted)}
+  .aspects b{color:var(--ink)}
+  .banner{border-radius:8px;padding:10px 14px;margin-bottom:14px;font-size:13px;
+    background:var(--warn-bg);color:var(--warn-ink);border:1px solid currentColor}
+  .banner.bad{background:var(--bad-bg);color:var(--bad-ink)}
+  .hidden{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Daily Rashifal — review panel</h1>
+  <div class="sub" id="sub">Loading…</div>
+  <div id="banners"></div>
+  <div class="panchang" id="panchang"></div>
+
+  <div class="bar">
+    <h2>Date and language</h2>
+    <div style="margin-bottom:11px;display:flex;align-items:center;gap:9px;flex-wrap:wrap">
+      <input type="date" id="date" style="font:inherit;padding:6px 9px;border-radius:7px;
+        border:1px solid var(--line);background:var(--bg);color:var(--ink)">
+      <span class="hint">Any date can be calculated. Generating a past or future
+        date costs the same 12 calls per language.</span>
+    </div>
+    <div class="langs" id="langs"></div>
+    <div class="actions">
+      <button class="go" id="gen">Generate Rashifal</button>
+      <button class="go ghost" id="genall">Generate all 18 languages</button>
+      <span class="hint" id="hint"></span>
+    </div>
+    <div class="log hidden" id="log"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+let STATE = null, CURRENT = "en", DATA = {}, POLLING = null;
+
+// Built by panel/build_site.py for GitHub Pages: read-only, latest day only,
+// reading the published files instead of the local server's API.
+const STATIC = document.documentElement.dataset.mode === "static";
+
+function staticPath(path) {
+  if (path.startsWith("/api/state")) return "state.json";
+  const lang = new URLSearchParams(path.split("?")[1] ?? "").get("lang");
+  return `../latest/${encodeURIComponent(lang)}.json`;
+}
+
+async function api(path, options) {
+  const r = await fetch(STATIC ? staticPath(path) : path, { cache: "no-store", ...options });
+  return { ok: r.ok, body: await r.json().catch(() => ({})) };
+}
+
+async function loadState() {
+  const { body } = await api("/api/state");
+  STATE = body;
+  renderHeader(); renderLangs(); await showLanguage(CURRENT);
+}
+
+function renderHeader() {
+  $("#date").value = STATE.date;
+  const c = STATE.calculations;
+  $("#sub").innerHTML = c
+    ? `Rashifal for <b>${esc(STATE.date)}</b> · ${esc(c.zodiac)} zodiac, ${esc(c.ayanamsa)}
+       (${c.ayanamsa_degrees.toFixed(4)}°) · read at ${esc(c.reference_time)}`
+    : `Rashifal for <b>${esc(STATE.date)}</b> — nothing calculated for this date yet`;
+
+  const banners = [];
+  if (!c) banners.push(`<div class="banner">No data for ${esc(STATE.date)} yet.
+    ${STATIC ? "Nothing has been published yet." : "Pick a language and press <b>Generate Rashifal</b>."}</div>`);
+  if (STATIC) {
+    const missing = STATE.languages.filter(l => !l.built).map(l => l.name);
+    if (missing.length) banners.push(`<div class="banner bad"><b>${missing.length} of 18
+      languages were not generated for ${esc(STATE.date)}:</b> ${esc(missing.join(", "))}.
+      They still show an older day. Re-run them from the GitHub Actions tab.</div>`);
+  }
+  if (STATE.unverifiable?.length) banners.push(`<div class="banner">
+    <b>${STATE.unverifiable.length} Latin-script languages cannot be script-checked</b>
+    (${STATE.unverifiable.join(", ")}). A model that silently answered in English would
+    pass every automated check. These need a native reviewer.</div>`);
+  $("#banners").innerHTML = banners.join("");
+
+  $("#panchang").innerHTML = !c ? "" : [
+    ["Weekday", `${c.panchang.weekday} (${c.panchang.weekday_lord})`],
+    ["Tithi", `${c.panchang.tithi_name} · ${c.panchang.paksha}`],
+    ["Moon nakshatra", `${c.panchang.moon_nakshatra} pada ${c.panchang.moon_nakshatra_pada}`],
+    ...(c.sky.conjunctions || []).map(x => ["Together in " + x.sign, x.planets.join(" + ")]),
+    ...(c.moon_sign_changes_today || []).map(x => ["Moon changes sign", x.at.slice(11,16) + " IST"]),
+  ].map(([k, v]) => `<div class="fact"><b>${esc(k)}</b>${esc(v)}</div>`).join("");
+}
+
+function renderLangs() {
+  $("#langs").innerHTML = STATE.languages.map(l => `
+    <button class="lang${l.built ? " built" : ""}" data-code="${l.code}"
+            aria-pressed="${l.code === CURRENT}"
+            title="${l.built ? "Already generated for this date" : "Not generated yet"}">
+      <span class="dot"></span>${esc(l.name)}
+      <span style="color:var(--muted);font-size:11px">${l.code}</span>
+    </button>`).join("");
+  document.querySelectorAll(".lang").forEach(b =>
+    b.addEventListener("click", () => showLanguage(b.dataset.code)));
+  updateHint();
+}
+
+function updateHint() {
+  if (STATIC) return;
+  const l = STATE.languages.find(x => x.code === CURRENT);
+  const built = l?.built;
+  $("#gen").textContent = built ? "Already generated ✓" : `Generate ${l?.name ?? ""}`;
+  $("#gen").disabled = !!built;
+  const remaining = STATE.languages.filter(x => !x.built).length;
+  $("#genall").disabled = remaining === 0;
+  $("#genall").textContent = remaining === 0
+    ? "All 18 generated ✓" : `Generate remaining ${remaining}`;
+  $("#hint").textContent = built
+    ? "Stored data is shown. It is never regenerated — the day's text stays stable."
+    : `${remaining} of 18 still to generate. 12 calls per language, paced for a free tier.`;
+}
+
+async function showLanguage(code) {
+  CURRENT = code;
+  document.querySelectorAll(".lang").forEach(b =>
+    b.setAttribute("aria-pressed", String(b.dataset.code === code)));
+  updateHint();
+  const { ok, body } = await api(`/api/rashifal?lang=${encodeURIComponent(code)}`);
+  DATA[code] = ok ? body : null;
+  renderGrid();
+}
+
+function renderGrid() {
+  const payload = DATA[CURRENT];
+  const lang = STATE.languages.find(l => l.code === CURRENT);
+  const dir = lang?.rtl ? "rtl" : "ltr";
+  const evidence = Object.fromEntries(
+    (STATE.calculations?.rashis ?? []).map(e => [e.rashi_id, e]));
+  const entries = Object.fromEntries((payload?.rashis ?? []).map(r => [r.id, r]));
+  const stale = payload && payload.date !== STATE.date;
+
+  $("#grid").innerHTML = STATE.rashis.map(r => {
+    const entry = entries[r.id], ev = evidence[r.id];
+    const tone = ev?.overall_tone ?? "";
+    const toneClass = tone.startsWith("mostly") ? "good" : tone === "mixed" ? "mixed" : "care";
+
+    const prediction = entry
+      ? `<div class="pred" lang="${CURRENT}" dir="${dir}">${esc(entry.prediction)}</div>`
+      : `<div class="pred empty">Not generated for this language yet.</div>`;
+
+    return `<article class="rashi">
+      <header>
+        <span class="num">${r.number}</span>
+        <span class="rname" lang="${CURRENT}" dir="${dir}">${esc(entry?.name ?? r.names[CURRENT])}</span>
+        ${tone ? `<span class="tone ${toneClass}">${esc(tone)}</span>` : ""}
+      </header>
+      ${prediction}
+      <div class="syl"><b>Find your rashi:</b> <span lang="${CURRENT}">${esc((entry?.letters ?? r.letters[CURRENT]).join(", "))}</span></div>
+      ${ev ? evidenceBlock(ev) : ""}
+    </article>`;
+  }).join("");
+
+  if (stale) $("#banners").insertAdjacentHTML("afterbegin",
+    `<div class="banner bad">This language's file is dated <b>${esc(payload.date)}</b>,
+     not ${esc(STATE.date)}. It was not regenerated — the text below is from the older day.</div>`);
+}
+
+function evidenceBlock(ev) {
+  const rows = ev.placements.map(p => {
+    const flags = [p.retrograde ? "R" : "", p.stationary ? "stationary" : ""]
+      .filter(Boolean).map(f => `<span class="flag">${f}</span>`).join("");
+    return `<tr>
+      <td>${esc(p.planet)}${flags}</td>
+      <td class="hs">${p.house_from_rashi}</td>
+      <td style="color:var(--muted)">${esc(p.house_theme)}</td>
+      <td class="${p.verdict === "favourable" ? "v-ok" : "v-no"}">
+        ${p.verdict === "favourable" ? "good" : "difficult"}</td>
+    </tr>`;
+  }).join("");
+
+  const aspects = ev.aspects_on_rashi.length
+    ? `<div class="aspects"><b>Aspects on this rashi:</b> ` +
+      ev.aspects_on_rashi.map(a => `${esc(a.planet)} (from the ${a.from_house}th, ${esc(a.nature)})`).join(", ")
+      + `</div>` : "";
+
+  return `<details class="ev"><summary>Why this says what it says</summary>
+    <div class="evbody">
+      ${ev.special_conditions.map(c => `<div class="special">${esc(c)}</div>`).join("")}
+      <table class="pl">
+        <thead><tr><th>Graha</th><th class="hs">Hs</th><th>Governs</th><th>Verdict</th></tr></thead>
+        <tbody>${rows}</tbody>
+      </table>
+      ${aspects}
+      <div class="aspects"><b>Rank today:</b> ${esc(ev.day_rank_note)}</div>
+    </div></details>`;
+}
+
+// ---- generation ----------------------------------------------------------
+
+async function generate(codes) {
+  $("#gen").disabled = true; $("#genall").disabled = true;
+  const log = $("#log"); log.classList.remove("hidden"); log.textContent = "Starting…\n";
+
+  const { ok, body } = await api("/api/generate", {
+    method: "POST", headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ languages: codes, date: STATE.date }),
+  });
+  if (!ok) { log.textContent += `\nCould not start: ${body.error ?? "unknown error"}\n`; return; }
+
+  clearInterval(POLLING);
+  POLLING = setInterval(async () => {
+    const { body: job } = await api(`/api/job?id=${body.job}`);
+    log.textContent = (job.lines ?? []).join("\n");
+    log.scrollTop = log.scrollHeight;
+    if (job.state === "running") return;
+    clearInterval(POLLING);
+    log.textContent += job.state === "done"
+      ? "\n\nFinished. Reloading…"
+      : `\n\nFailed (exit ${job.returncode}). Nothing was published for the failed languages.`;
+    await loadState();
+  }, 1200);
+}
+
+$("#date").addEventListener("change", async () => {
+  const { body } = await api(`/api/state?date=${encodeURIComponent($("#date").value)}`);
+  STATE = body; renderHeader(); renderLangs(); await showLanguage(CURRENT);
+});
+$("#gen").addEventListener("click", () => generate([CURRENT]));
+$("#genall").addEventListener("click", () => generate(["*"]));
+
+if (STATIC) {
+  document.title = "Daily Rashifal — published (read-only)";
+  $("h1").textContent = "Daily Rashifal — published (read-only)";
+  $("#date").parentElement.classList.add("hidden");
+  $(".actions").classList.add("hidden");
+  $(".bar h2").textContent = "Language";
+}
+loadState();
+</script>
+</body>
+</html>

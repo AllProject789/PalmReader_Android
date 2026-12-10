@@ -1,0 +1,27 @@
+# THIS REPOSITORY IS PUBLIC. Anything committed here is visible to everyone,
+# and git history keeps it even after a later deletion. The API key must
+# never reach a commit — it belongs in config/.env locally, and in GitHub
+# Actions repository secrets for the scheduled job.
+.env
+.env.*
+!.env.example
+config/.env
+config/.env.*
+!config/.env.example
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.DS_Store
+.vscode/
+.idea/
+
+# Provider comparison scratch work. Local only, never committed: it holds
+# raw model output, timings and token counts from ad-hoc runs, and it exists
+# to inform a decision, not to be part of the published data.
+compare/
+
+# Static review panel, built by panel/build_site.py in CI. Never committed.
+_site/

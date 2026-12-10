@@ -1,0 +1,10 @@
+Translate this Rashifal entry into {language_name}.{language_note}
+
+DATE: {date}
+RASHI: {rashi_name} (rashi {rashi_number} of 12)
+
+ENGLISH ENTRY TO TRANSLATE:
+{source_prediction}
+
+Return the single JSON object described in your instructions, with both
+values written in {language_name}. Add nothing that is not in the entry above.
