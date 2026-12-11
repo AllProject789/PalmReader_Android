@@ -14,22 +14,18 @@ name: Daily Rashifal
 
 on:
   schedule:
-    # 23:00 UTC = 04:30 IST. The Rashifal is calculated for 06:00 IST, so the
-    # build runs shortly BEFORE the day it describes begins in India and the
-    # file is already in place when the first readers there open the app.
-    #
-    # Note this means the UTC date of the run is the day BEFORE the Rashifal
-    # date, which is why the date is computed explicitly below rather than
-    # left to default to the runner's today.
-    - cron: "0 23 * * *"
-    # Two retries of the SAME IST day. A language already built for the date
-    # is reused with no calls, so a retry only fills in what failed (usually a
-    # provider rate limit) and costs nothing when the night was clean.
-    #   01:00 UTC = 06:30 IST: a per-minute limit has long cleared.
-    #   08:30 UTC = 14:00 IST: after Gemini's free daily quota resets at
+    # 18:30 UTC = 00:00 IST — main run at midnight IST so the full day is
+    # available for retries before users open the app in the morning.
+    - cron: "30 18 * * *"
+    # Three retries of the SAME IST day. A language already built for the
+    # date is reused with no calls, so a retry only fills gaps.
+    #   23:00 UTC = 04:30 IST: after the per-minute rate limit clears.
+    #   00:30 UTC = 06:00 IST: second early-morning retry.
+    #   09:00 UTC = 14:30 IST: after Gemini's free daily quota resets at
     #   midnight US Pacific (13:30 IST in winter, 12:30 IST in summer).
-    - cron: "0 1 * * *"
-    - cron: "30 8 * * *"
+    - cron: "0 23 * * *"
+    - cron: "30 0 * * *"
+    - cron: "0 9 * * *"
   # Lets anyone with write access run it by hand from the Actions tab —
   # needed to seed the first files and to recover from a failed night.
   workflow_dispatch:
