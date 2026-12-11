@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "system": "vedic-moon-sign",
-  "generated_at": "2026-12-10T11:54:39Z",
+  "generated_at": "2026-12-11T12:12:22Z",
   "base_language": "en",
   "rashis": [
     {
@@ -196,32 +196,32 @@
       "name": "Afrikaans",
       "rtl": false,
       "file": "af.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "th",
       "name": "Thai",
       "rtl": false,
       "file": "th.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "ur",
       "name": "Urdu",
       "rtl": true,
       "file": "ur.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     },
     {
       "code": "tr",
       "name": "Turkish",
       "rtl": false,
       "file": "tr.json",
-      "current": false,
-      "updated": false
+      "current": true,
+      "updated": true
     }
   ]
 }
