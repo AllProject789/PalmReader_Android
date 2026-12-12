@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-12",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "ko",
+  "language_name": "Korean",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-12T02:18:11Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "양자리",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "경력은 강한 추진력과 안정적인 업무 상태를 가져옵니다. 창의적인 프로젝트와 학업은 오늘 좋은 지원을 받습니다. 그러나 가정의 평화, 파트너십, 여행 계획에는 각별한 인내가 필요합니다. 예상치 못한 지출을 주시하고 공동의 결정을 서두르지 말며, 꾸준한 계획에 의존하여 하루를 원만하게 보내십시오."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "황소자리",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "가정사와 파트너십에 인내가 필요하므로 오늘 꾸준한 속도를 유지하세요. 사업 거래나 가족 결정은 서두르지 마세요. 케투는 개인적인 노력과 단기 여행을 지원하며, 토성은 수입을 안정시키는 데 도움을 줍니다. 차분한 마음으로 일상적인 업무에 집중하고 억지력보다는 꾸준한 끈기에 의지하세요."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "쌍둥이자리",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "당신의 에너지와 소통 능력이 뛰어나 일상적인 업무와 경쟁자들을 쉽게 상대할 수 있습니다. 창의적인 활동과 파트너십은 좋은 결과를 가져다줍니다. 하지만 말과 재정에 주의를 기울이고, 직장 문제에 대해서는 인내심을 가지며, 오늘 중요한 직장 내 결정을 서두르지 마세요."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "게자리",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "목성은 가정 재정과 말에 반가운 지원을 가져다주고, 금성은 가정의 평화와 안락함을 확보해 줍니다. 일상적인 업무는 꾸준한 진전을 이루지만, 기분과 개인 건강은 부드럽게 잘 관리하세요. 오늘은 차분한 인내심을 가지고 동업 관계, 자녀의 학업, 그리고 장기적인 계획들을 다루어 나가세요."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "사자자리",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "오늘은 차분한 페이스를 유지해야 하는 다소 복합적인 날입니다. 소통과 단기적인 노력은 좋은 지원을 받고 직장 업무는 원활하게 진행됩니다. 하지만 개인적인 기분을 잘 다스리고 가정사는 인내심으로 대처하세요. 갑작스러운 지연이 발생할 수 있으므로 여유 시간을 갖고 서두르지 말고 꾸준한 진전에 집중하세요."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "처녀자리",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "금성과 태양의 지원으로 저축과 금전적 소통은 안정세를 유지합니다. 그러나 오늘 가정의 평화, 동업 관계, 지출은 세심한 관리가 필요합니다. 계획은 단순하게 유지하고, 안정적인 가족 소통에 집중하며, 일상적인 일을 처리하는 동안 불필요한 지출을 주의하세요."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "천칭자리",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "강한 하루가 이익과 꾸준한 경력 진전, 일상 업무에 대한 새로운 활력을 가져다줍니다. 가정의 화목을 지키기 위해 대화는 절제하고 가정사에 조금 더 인내심을 가지세요. 개인적 매력이 높아져 직장 내 경쟁을 다루고 재정적 목표를 진전시키기에 좋은 때입니다."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "전갈자리",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "오늘 기분과 말조심을 하고, 가정사와 개인 재정에 신경 쓰세요. 과도한 요구가 일상을 시험하므로 일과 학업에는 인내심이 필요합니다. 짧은 소통에는 타고난 용기를 발휘하고, 가계 지출의 균형을 맞추기 위해 충분한 휴식을 취하세요."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "사수자리",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "유리한 행성의 영향으로 오늘의 개인적 기분과 신체 에너지는 안정적으로 유지됩니다. 저축을 안전하게 지키는 데 집중하고 가정사와 관련해서는 인내심을 가지세요. 우정으로 인한 이익이 예상되지만, 하루가 진행됨에 따라 늘어나는 지출을 주의 깊게 주시해야 할 것입니다."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "염소자리",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "오늘 꾸준한 노력은 인맥과 친구들을 통한 큰 이익의 뒷받침으로 결실을 맺습니다. 지출을 잘 관리하고 달이 이동함에 따라 휴식을 취할 시간을 가지세요. 파트너십과 직장 내 소통은 사소한 지연을 피하기 위해 인내심과 신중한 접근이 필요합니다."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "물병자리",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "대체로 우호적인 하루가 찾아와 강력한 이익을 가져다주며 직업과 일상 업무가 순조롭게 진전됩니다. 동업 관계의 목성과 여행 중인 금성의 유리한 지원이 따릅니다. 하지만 말조심을 하고 지출을 신중하게 관리하세요. 저축을 안정적으로 유지하고 차분한 인내심으로 대인 관계를 조율하세요."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "물고기자리",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "안정된 업무의 날로 집중력이 좋아지며 직업적 위상이 올라갑니다. 수입은 유망해 보이고 직장 내 과제들은 잘 처리되지만, 오늘 기분은 무거울 수 있습니다. 개인적인 일과는 단순하게 유지하고, 창의적인 프로젝트에는 시간을 더 투자하며, 당장 처리해야 할 일에 집중하는 동안 장기 계획은 잠시 미뤄두세요."
+    }
+  ]
+}
