@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "system": "vedic-moon-sign",
   "zodiac": "sidereal",
   "ayanamsa": "Lahiri (Chitrapaksha)",
@@ -9,7 +9,7 @@
   "language_name": "Turkish",
   "rtl": false,
   "translated_from": "en",
-  "generated_at": "2026-12-12T02:27:38Z",
+  "generated_at": "2026-12-13T01:12:43Z",
   "rashis": [
     {
       "id": "mesh",
@@ -22,7 +22,7 @@
         "L",
         "E"
       ],
-      "prediction": "Kariyer güçlü bir ivme ve istikrarlı bir çalışma durumu getiriyor. Yaratıcı projeler ve çalışmalar bugün iyi destek buluyor. Ancak ev huzuru, ortaklıklar ve seyahat planları ekstra sabır gerektiriyor. Beklenmedik masraflara dikkat edin ve acele ortak kararlar almaktan kaçının, günü sorunsuz atlatmak için istikrarlı planlamaya güvenin."
+      "prediction": "Kariyer bugün güçlü bir ivme ve olumlu takdir getiriyor. Eğitim, yaratıcılık ve çocuklar destekleyici gezegen diziliminden fayda görüyor. Harcamalara ve gizli gecikmelere dikkat ederken, ev işlerini ve ortaklıkları dengede tutun. Olumlu bir açı genel odaklanmanıza yardımcı olarak profesyonel görevleri sorunsuzca yönetmenizi ve istikrarlı ilerlemenizi sağlıyor."
     },
     {
       "id": "vrishabh",
@@ -35,7 +35,7 @@
         "V",
         "U"
       ],
-      "prediction": "Ev içi meseleler ve ortaklıklar sabır gerektirdiğinden bugün istikrarlı bir tempoyu koruyun. İş anlaşmalarını veya aile kararlarını aceleye getirmemekten kaçının. Ketu kişisel çabalarınızı ve kısa seyahatlerinizi desteklerken, Satürn gelirinizi dengelemeye yardımcı oluyor. Sakin bir özenle günlük görevlere odaklanın ve güç kullanmak yerine istikrarlı bir azme güvenin."
+      "prediction": "Çevrenizden gelecek gelir ve kazançlar için istikrarlı bir gün; kısa seyahatler ve iletişimde cesaretiniz yüksek. Ancak ev meseleleri, ortaklıklar ve günlük işler ekstra özen gerektiriyor; çünkü ev ve iş cepheleri baskı altında. Uzun vadeli planları esnek tutun ve iş zorluklarını aşmak için arkadaşlarınıza güvenin."
     },
     {
       "id": "mithun",
@@ -48,7 +48,7 @@
         "Chh",
         "Gh"
       ],
-      "prediction": "Enerjiniz ve iletişiminiz güçlü; bu sayede günlük işlerinizi ve rakiplerinizi kolayca idare ediyorsunuz. Yaratıcı çalışmalar ve ortaklıklar iyi sonuçlar getiriyor. Ancak bugün konuşmanıza ve mali durumunuza dikkat edin, kariyer konularında sabırlı olun ve önemli iş yeri kararlarında acele etmekten kaçının."
+      "prediction": "Bugün enerjiniz ve iletişiminiz güçlü; bu sayede günlük işlerinizi ve yaratıcı görevlerinizi iyi yöneteceksiniz. Ancak birikimlerinize ve sözlerinize dikkat edin. İş yeri meseleleri ve ani gecikmeler sabır gerektiriyor; bu yüzden her şeyi yavaş alın ve önemli kararlarda acele etmekten kaçının."
     },
     {
       "id": "kark",
@@ -60,7 +60,7 @@
         "D",
         "H"
       ],
-      "prediction": "Jüpiter aile maliyesine ve konuşmanıza hoş bir destek sağlarken, Venüs evde huzuru ve konforu güvence altına alıyor. Günlük işler istikrarlı bir ilerleme kaydediyor, ancak ruh halinizi ve kişisel sağlığınızı nazikçe kontrol altında tutun. Bugün ortaklıkları, çocukların eğitimini ve uzun vadeli planları sakin bir sabırla ele alın."
+      "prediction": "Karışık bir gün kişisel sağlığınıza ve ruh halinize nazik bir özen göstermenizi gerektiriyor. Maddi konular ve aile içi konuşmalar destekleyici koşullardan fayda görürken, evde huzurlu anlar yaşanabilir. Ortaklıklar ve kamu işleri iyi gidiyor, ancak çocukları veya eğitimi içeren kararlar ekstra sabır ve istikrarlı bir yaklaşım gerektiriyor."
     },
     {
       "id": "simha",
@@ -72,7 +72,7 @@
         "M",
         "T"
       ],
-      "prediction": "Önünüzde tempoyu dengeli tutmanızı gerektiren karışık bir gün var. İletişim ve kısa çabalar iyi destek görüyor, iş yerindeki rutinler sorunsuzca ilerliyor. Ancak kişisel ruh hallerinizi kontrol altında tutun ve evle ilgili konuları sabırla ele alın. Ani gecikmeler yaşanabilir, bu yüzden kendinize ekstra zaman tanıyın ve acele etmeden istikrarlı bir ilerlemeye odaklanın."
+      "prediction": "Kişisel enerjiniz ve ruh haliniz dikkatli yönetim gerektirdiğinden bugün istikrarlı bir tempoyu koruyun. Evle ilgili konular ve gizli gecikmeler sabır ister. Neyse ki iletişim ve kısa seyahatler iyi gidiyor. İş yeri görevleri ve günlük rekabet sağlam destek bulur, harcamaları kontrol altında tutarken rutinleri etkili şekilde yönetmenize yardımcı olur."
     },
     {
       "id": "kanya",
@@ -85,7 +85,7 @@
         "Th",
         "N"
       ],
-      "prediction": "Venüs ve Güneş'in desteğiyle birikimleriniz ve finansal iletişiminiz istikrarlı seyrediyor. Ancak bugün ev içindeki huzur, ortaklıklar ve masraflar dikkatli bir yönetim gerektiriyor. Planlarınızı basit tutun, sakin aile iletişimine odaklanın ve rutin işlerinizi yürütürken gereksiz harcamalara karşı dikkatli olun."
+      "prediction": "Maddi konular ve aile içi diyaloglar iyi bir destekle istikrarlı seyrediyor, arkadaşlar yoluyla kazançlar umut vadediyor. Ancak bugün ortaklıklarda, eğitimde ve kişisel kararlarda sabırlı olun. Ekstra masraflara dikkat edin ve yeni taahhütler için acele etmeyin; günün farklı talepleri karşısında sakin bir tempo izleyin."
     },
     {
       "id": "tula",
@@ -97,7 +97,7 @@
         "R",
         "T"
       ],
-      "prediction": "Güçlü bir gün kazançlar, istikrarlı kariyer ilerlemesi ve günlük işler için yenilenmiş enerji getiriyor. Aile uyumunu korumak için sohbetlerinizi ölçülü tutun ve ev meselelerine biraz daha fazla sabır gösterin. Kişisel çekiciliğiniz yüksek; bu da iş yeri rekabetini yönetmek ve finansal hedefleri ilerletmek için iyi bir zaman."
+      "prediction": "Jüpiter ve Mars kazançlar getirirken Ketu mesleki konumunuzu sağlamlaştırdığı için gelir ve kariyer ilerlemesi açısından güçlü bir gün. Kişisel sunumunuz parlıyor. Ancak ev işleri ve aile maliyesi bugün ekstra özen gerektiriyor; evde sakin bir tempoda kalmak huzurunuzu korumanıza yardımcı olacaktır."
     },
     {
       "id": "vrishchik",
@@ -109,7 +109,7 @@
         "N",
         "Y"
       ],
-      "prediction": "Bugün ruh halinize ve konuşmanıza dikkat edin; aile ve kişisel finans konularında özen gösterin. Yoğun talepler rutinlerinizi zorlayacağından iş ve eğitim sabır gerektirir. Kısa iletişimler için doğal cesaretinize güvenin ve ev masraflarını dengelemek için kendinize uygun bir dinlenme alanı yaratın."
+      "prediction": "İletişim ve kısa seyahatler için istikrarlı bir gün, iyi bir gayretle destekleniyor. Kariyer konuları ve kişisel zindelik dikkatli bir yaklaşım gerektiriyor, harcamaların ise bilinçli yönetilmesi şart. Acele kararlar almadan sabırlı bir şekilde işlerinize odaklanın."
     },
     {
       "id": "dhanu",
@@ -122,7 +122,7 @@
         "Dh",
         "F"
       ],
-      "prediction": "Bugün kişisel ruh haliniz ve fiziksel enerjiniz olumlu gezegen etkileriyle istikrarlı kalıyor. Birikimlerinizi güvende tutmaya odaklanın ve evdeki ailevi konularda sabırlı olun. Gün ilerledikçe artan masraflara yakın bir göz atmak isteyecek olsanız da, arkadaşlıklardan kazançlar elde etmeniz muhtemeldir."
+      "prediction": "Bugün ev işleri ve masraflar nazikçe ele alınması gerektiğinden, konuşmanıza dikkat edin ve birikimlerinizi sıkı tutun. Neyse ki Jüpiter öğrenim ve uzun vadeli inanç için güçlü bir destek sağlarken, Venüs gelirinize ve arkadaşlıklarınıza yardımcı oluyor. Daha yavaş geçen anları dengelemek için bu parlak noktalara odaklanın."
     },
     {
       "id": "makar",
@@ -134,7 +134,7 @@
         "Kh",
         "J"
       ],
-      "prediction": "İstikrarlı çaba, çevre ve dostlarınızdan gelen güçlü kazançların desteğiyle bugün sonuç veriyor. Ay ilerledikçe harcamalarınızı yakın takibe alın ve dinlenmeye zaman tanıyın. Ortaklıklar ve iş yeri ilişkileri, ufak aksaklıkları önlemek için sabır ve dikkatli bir yaklaşım gerektiriyor."
+      "prediction": "Karışık bir gün, 11. ev aracılığıyla çabalarınıza, iletişiminize ve maddi kazançlarınıza istikrarlı bir destek getiriyor. Bununla birlikte, ortaklıklar ve kariyer konularında sabırlı olunması gerekiyor. Odak noktanızı sabit tutun ve beklenmedik dönemeçlerde temkinli bir şekilde ilerleyin."
     },
     {
       "id": "kumbh",
@@ -147,7 +147,7 @@
         "S",
         "Sh"
       ],
-      "prediction": "Çoğunlukla destekleyici bir gün, kariyerde ve günlük işlerde güçlü kazançlar ile sorunsuz ilerleme sağlarken, ortaklıklarda Jüpiter'den ve seyahatte Venüs'ten olumlu destek alıyor. Ancak dilinize dikkat edin ve masrafları dikkatli yönetin. Finansal birikimleri sabit tutun ve halkla ilişkileri sakin bir sabırla dengeleyin."
+      "prediction": "Güçlü profesyonel destekle desteklenen kariyer gelişimi, günlük işler ve yüksek öğrenim için verimli bir gün. Ancak ev finansı, kişisel konuşmalar ve ani masraflar konusunda dikkatli olun. Dengeli tavsiyeler küçük profesyonel sürtüşmeleri atlatmaya yardımcı olduğundan, ortaklı girişimler veya ortaklıklar bugün sabır gerektiriyor."
     },
     {
       "id": "meen",
@@ -161,7 +161,7 @@
         "Z",
         "Th"
       ],
-      "prediction": "İstikrarlı bir iş günü, mesleki konumunuz yükselirken iyi bir odaklanma sağlar. Gelir umut verici görünüyor ve iş yeri zorluklarının üstesinden iyi gelinebiliyor, ancak bugün ruh haliniz ağır hissedebilir. Kişisel rutinleri basit tutun, yaratıcı projelere biraz daha fazla zaman tanıyın ve acil görevlerle ilgilenirken uzun vadeli planları bekletin."
+      "prediction": "Gelir ve sosyal kazançlar bugün istikrarlı bir destek sağlıyor. Günlük işlerinizde ve mesleki rekabette faydalı ilerlemeler kaydediyor, beklenmedik konuların lehinize döndüğünü görüyorsunuz. Bununla birlikte; kişisel ruh haliniz, yaratıcı veya akademik çalışmalarınız ve uzun vadeli planlarınız konusunda temkinli hareket edin. Beklentilerinizi gerçekçi tutun ve istikrarlı, pratik rutinlere odaklanın."
     }
   ]
 }

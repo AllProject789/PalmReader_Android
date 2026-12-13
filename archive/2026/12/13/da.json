@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-13",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "da",
+  "language_name": "Danish",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-13T01:07:15Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Vædderen",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Karrieren bringer stærkt momentum og positiv anerkendelse i dag. Studier, kreativitet og børn drager fordel af støttende planetariske indflydelser. Hold huslige anliggender og partnerskaber stabile, mens du holder øje med udgifter og skjulte forsinkelser. Et gunstigt aspekt hjælper dit generelle fokus og sikrer jævn fremgang."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Tyren",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "En stabil dag for indkomst og gevinster gennem dit netværk, bakket op af mod til korte rejser og kommunikation. Dog kræver huslige anliggender, partnerskaber og det daglige arbejde ekstra opmærksomhed, da der er pres på hjemme- og erhvervsfronten. Hold langsigtede planer fleksible og stol på venner til at navigere i arbejdsudfordringer."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "Tvillingerne",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Din energi og kommunikation er stærk i dag og hjælper dig med at håndtere det daglige arbejde og kreative opgaver godt. Hold dog et vågent øje med din opsparing og tale. Arbejdsplassens anliggender og pludselige forsinkelser kræver tålmodighed, så tag tingene langsomt og undgå at forhaste vigtige beslutninger."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Krebsen",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "En blandet dag indbyder til mild opmærksomhed på dit personlige helbred og humør. Økonomiske anliggender og familiedialog nyder godt af støttende forhold, side om side med fredfyldte stunder derhjemme. Partnerskaber og offentlige aftaler går godt, selvom beslutninger vedrørende børn eller studier kræver ekstra tålmodighed og fast håndtering."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Løven",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "Hold et jævnt tempo i dag, da din personlige energi og dit humør kræver omhyggelig håndtering. Huslige anliggender og skjulte forsinkelser tålmodighed. Heldigvis går kommunikation og korte rejser godt. Arbejdsopgaver og daglig konkurrence finder solid støtte, hvilket hjælper dig med at styre rutiner effektivt og holde udgifterne i skak."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Jomfruen",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Økonomi og familietale forbliver stabile med god støtte, og gevinster gennem venner ser lovende ud. Udvis dog tålmodighed i partnerskaber, studier og personlige beslutninger i dag. Hold øje med ekstra udgifter og undgå at forhaste dig ind i nye forpligtelser, så du bevarer et roligere tempo."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Vægten",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "En stærk dag for indkomst og karrierefremgang, da Jupiter og Mars bringer gevinster, mens Ketu stabiliserer din professionelle position. Din personlige udstråling lyser op. Dog kræver huslige anliggender og familieøkonomi ekstra opmærksomhed i dag, og et roligt tempo derhjemme vil hjælpe med at bevare din ro i sindet."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Skorpionen",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "En stabil dag for kommunikation og korte rejser, bakket op af en god indsats. Karrierespørgsmål og personligt velbefindende kræver en forsigtig tilgang, og udgifter kræver omhyggelig håndtering. Fokusér tålmodigt på dine opgaver uden at forhaste beslutninger."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Skytten",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "Pas på din talemåde og hold godt fast i opsparingen i dag, da hjemlige anliggender og udgifter kræver nænsom håndtering. Heldigvis bringer Jupiter solid støtte til læring og langvarig tro, mens Venus hjælper din indkomst og venskaber. Læn dig op ad de lyse punkter for at balancere de langsommere øjeblikke."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Stenbukken",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "En blandet dag bringer stabil støtte til dine bestræbelser, kommunikation og økonomiske gevinster. Tålmodighed er dog påkrævet med hensyn til partnerskaber og karriereforhold. Hold dit fokus stabilt og tag tingene i et roligt tempo gennem uventede vendinger."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Vandbæreren",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "En produktiv dag for karriereudvikling, dagligt arbejde og højere læring, bakket op af stærk professionel støtte. Udvis dog forsigtighed med husstandens økonomi, personlige tale og pludselige udgifter. Fælles forretningsforetagender eller partnerskaber kræver tålmodighed i dag, dabalanceret rådgivning hjælper med at navigere i mindre professionelle uenigheder."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Fiskene",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "Indkomst og sociale gevinster giver stabil støtte i dag. Det daglige arbejde og den professionelle konkurrencedygtighed oplever nyttige fremskridt, og uventede sager vender til din fordel. Sæt dog tempoet omhyggeligt ned hvad angår personligt humør, kreative eller studiemæssige gøremål samt langsigtede planer. Hold forventningerne jordnære og fokuser på faste, praktiske rutiner."
+    }
+  ]
+}

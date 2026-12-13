@@ -1,22 +1,22 @@
 {
   "schema_version": 3,
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "zodiac": "sidereal",
   "ayanamsa": "Lahiri (Chitrapaksha)",
-  "ayanamsa_degrees": 24.233501,
+  "ayanamsa_degrees": 24.233539,
   "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
   "ephemeris": "Swiss Ephemeris (pyswisseph), built-in Moshier",
   "method": "Chandra Gochar — each graha judged by the house it occupies counted from the moon sign, against the classical Gochara Phala table in Brihat Samhita / Phaladeepika",
-  "generated_at": "2026-12-12T14:58:09Z",
+  "generated_at": "2026-12-13T01:12:43Z",
   "panchang": {
-    "weekday": "Saturday",
-    "weekday_lord": "Saturn",
+    "weekday": "Sunday",
+    "weekday_lord": "Sun",
     "moon_nakshatra": "Uttara Ashadha",
-    "moon_nakshatra_pada": 1,
-    "tithi_number": 3,
-    "tithi_name": "Tritiya",
+    "moon_nakshatra_pada": 4,
+    "tithi_number": 4,
+    "tithi_name": "Chaturthi",
     "paksha": "Shukla (waxing)",
-    "sun_moon_elongation": 32.36
+    "sun_moon_elongation": 43.14
   },
   "sky": {
     "planets": [
@@ -24,19 +24,19 @@
         "planet": "Sun",
         "sign": "Vrishchik",
         "sign_number": 8,
-        "degree": 25.74,
+        "degree": 26.76,
         "nakshatra": "Jyeshtha",
-        "nakshatra_pada": 3,
+        "nakshatra_pada": 4,
         "retrograde": false,
         "stationary": false
       },
       {
         "planet": "Moon",
-        "sign": "Dhanu",
-        "sign_number": 9,
-        "degree": 28.1,
+        "sign": "Makar",
+        "sign_number": 10,
+        "degree": 9.9,
         "nakshatra": "Uttara Ashadha",
-        "nakshatra_pada": 1,
+        "nakshatra_pada": 4,
         "retrograde": false,
         "stationary": false
       },
@@ -44,7 +44,7 @@
         "planet": "Mars",
         "sign": "Simha",
         "sign_number": 5,
-        "degree": 11.4,
+        "degree": 11.69,
         "nakshatra": "Magha",
         "nakshatra_pada": 4,
         "retrograde": false,
@@ -54,7 +54,7 @@
         "planet": "Mercury",
         "sign": "Vrishchik",
         "sign_number": 8,
-        "degree": 14.4,
+        "degree": 15.94,
         "nakshatra": "Anuradha",
         "nakshatra_pada": 4,
         "retrograde": false,
@@ -74,7 +74,7 @@
         "planet": "Venus",
         "sign": "Tula",
         "sign_number": 7,
-        "degree": 11.22,
+        "degree": 12.01,
         "nakshatra": "Swati",
         "nakshatra_pada": 2,
         "retrograde": false,
@@ -94,7 +94,7 @@
         "planet": "Rahu",
         "sign": "Makar",
         "sign_number": 10,
-        "degree": 29.67,
+        "degree": 29.61,
         "nakshatra": "Dhanishta",
         "nakshatra_pada": 2,
         "retrograde": true,
@@ -104,7 +104,7 @@
         "planet": "Ketu",
         "sign": "Kark",
         "sign_number": 4,
-        "degree": 29.67,
+        "degree": 29.61,
         "nakshatra": "Ashlesha",
         "nakshatra_pada": 4,
         "retrograde": true,
@@ -127,16 +127,18 @@
           "Sun",
           "Mercury"
         ]
+      },
+      {
+        "sign": "Makar",
+        "sign_index": 9,
+        "planets": [
+          "Moon",
+          "Rahu"
+        ]
       }
     ]
   },
-  "moon_sign_changes_today": [
-    {
-      "at": "2026-12-12T09:52+05:30",
-      "from_sign_index": 8,
-      "to_sign_index": 9
-    }
-  ],
+  "moon_sign_changes_today": [],
   "rashis": [
     {
       "rashi_id": "mesh",
@@ -149,7 +151,7 @@
         "house_from_rashi": 5,
         "house_theme": "children, studies, creativity, romance",
         "sign": "Simha",
-        "degree": 11.4,
+        "degree": 11.69,
         "nakshatra": "Magha",
         "retrograde": false,
         "stationary": false,
@@ -162,7 +164,7 @@
           "house_from_rashi": 4,
           "house_theme": "home, mother, property, vehicles, peace of mind",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -174,7 +176,7 @@
           "house_from_rashi": 5,
           "house_theme": "children, studies, creativity, romance",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -198,7 +200,7 @@
           "house_from_rashi": 7,
           "house_theme": "partnership, marriage, business dealings, the public",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -210,7 +212,7 @@
           "house_from_rashi": 8,
           "house_theme": "sudden turns, obstacles, delays, hidden matters",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -222,7 +224,7 @@
           "house_from_rashi": 8,
           "house_theme": "sudden turns, obstacles, delays, hidden matters",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -231,22 +233,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 9,
-          "house_theme": "luck, father, long journeys, faith, higher learning",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 10,
+          "house_theme": "career, work status, reputation, authority",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "unfavourable",
-          "rule": "Moon transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "favourable",
+          "rule": "Moon transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 10,
           "house_theme": "career, work status, reputation, authority",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -283,12 +285,13 @@
       "special_conditions": [
         "Sade Sati, first phase (rising) — Saturn in the 12th from this rashi",
         "Guru Bal — Jupiter favourably placed in the 5th from this rashi",
-        "Chandra Bal is weak — the Moon is in the 9th from this rashi today"
+        "Chandra Bal — the Moon is in the 10th from this rashi today"
       ],
       "themes": {
         "supported": [
           "children, studies, creativity, romance (Jupiter in the 5th)",
           "sudden turns, obstacles, delays, hidden matters (Mercury in the 8th)",
+          "career, work status, reputation, authority (Moon in the 10th)",
           "career, work status, reputation, authority (Rahu in the 10th)"
         ],
         "caution": [
@@ -296,15 +299,14 @@
           "children, studies, creativity, romance (Mars in the 5th)",
           "partnership, marriage, business dealings, the public (Venus in the 7th)",
           "sudden turns, obstacles, delays, hidden matters (Sun in the 8th)",
-          "luck, father, long journeys, faith, higher learning (Moon in the 9th)",
           "expenses, loss, travel abroad, rest, letting go (Saturn in the 12th)"
         ]
       },
-      "favourable_planets": 3,
-      "unfavourable_planets": 6,
-      "overall_tone": "mixed",
-      "day_rank": 5,
-      "day_rank_note": "5 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "favourable_planets": 4,
+      "unfavourable_planets": 5,
+      "overall_tone": "mostly supportive",
+      "day_rank": 3,
+      "day_rank_note": "3 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "vrishabh",
@@ -317,7 +319,7 @@
         "house_from_rashi": 6,
         "house_theme": "competition, debts, health niggles, daily work, rivals",
         "sign": "Tula",
-        "degree": 11.22,
+        "degree": 12.01,
         "nakshatra": "Swati",
         "retrograde": false,
         "stationary": false,
@@ -330,7 +332,7 @@
           "house_from_rashi": 3,
           "house_theme": "courage, effort, siblings, short trips, communication",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -342,7 +344,7 @@
           "house_from_rashi": 4,
           "house_theme": "home, mother, property, vehicles, peace of mind",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -366,7 +368,7 @@
           "house_from_rashi": 6,
           "house_theme": "competition, debts, health niggles, daily work, rivals",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -378,7 +380,7 @@
           "house_from_rashi": 7,
           "house_theme": "partnership, marriage, business dealings, the public",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -390,7 +392,7 @@
           "house_from_rashi": 7,
           "house_theme": "partnership, marriage, business dealings, the public",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -399,22 +401,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 8,
-          "house_theme": "sudden turns, obstacles, delays, hidden matters",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 9,
+          "house_theme": "luck, father, long journeys, faith, higher learning",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
           "verdict": "unfavourable",
-          "rule": "Moon transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "rule": "Moon transiting the 9th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 9,
           "house_theme": "luck, father, long journeys, faith, higher learning",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -461,7 +463,7 @@
         }
       ],
       "special_conditions": [
-        "Chandra Bal is weak — the Moon is in the 8th from this rashi today"
+        "Chandra Bal is weak — the Moon is in the 9th from this rashi today"
       ],
       "themes": {
         "supported": [
@@ -474,7 +476,7 @@
           "competition, debts, health niggles, daily work, rivals (Venus in the 6th)",
           "partnership, marriage, business dealings, the public (Sun in the 7th)",
           "partnership, marriage, business dealings, the public (Mercury in the 7th)",
-          "sudden turns, obstacles, delays, hidden matters (Moon in the 8th)",
+          "luck, father, long journeys, faith, higher learning (Moon in the 9th)",
           "luck, father, long journeys, faith, higher learning (Rahu in the 9th)"
         ]
       },
@@ -495,7 +497,7 @@
         "house_from_rashi": 6,
         "house_theme": "competition, debts, health niggles, daily work, rivals",
         "sign": "Vrishchik",
-        "degree": 14.4,
+        "degree": 15.94,
         "nakshatra": "Anuradha",
         "retrograde": false,
         "stationary": false,
@@ -508,7 +510,7 @@
           "house_from_rashi": 2,
           "house_theme": "money in hand, savings, family, speech",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -520,7 +522,7 @@
           "house_from_rashi": 3,
           "house_theme": "courage, effort, siblings, short trips, communication",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -544,7 +546,7 @@
           "house_from_rashi": 5,
           "house_theme": "children, studies, creativity, romance",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -556,7 +558,7 @@
           "house_from_rashi": 6,
           "house_theme": "competition, debts, health niggles, daily work, rivals",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -568,7 +570,7 @@
           "house_from_rashi": 6,
           "house_theme": "competition, debts, health niggles, daily work, rivals",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -577,22 +579,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 7,
-          "house_theme": "partnership, marriage, business dealings, the public",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 8,
+          "house_theme": "sudden turns, obstacles, delays, hidden matters",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "favourable",
-          "rule": "Moon transiting the 7th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 8th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 8,
           "house_theme": "sudden turns, obstacles, delays, hidden matters",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -612,37 +614,30 @@
           "rule": "Saturn transiting the 10th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Saturn: 3, 6, 11)"
         }
       ],
-      "aspects_on_rashi": [
-        {
-          "planet": "Moon",
-          "from_house": 7,
-          "nature": "benefic",
-          "rule": "Moon in the 7th casts its 7th aspect onto Mithun itself"
-        }
-      ],
+      "aspects_on_rashi": [],
       "special_conditions": [
-        "Chandra Bal — the Moon is in the 7th from this rashi today"
+        "Chandra Bal is weak — the Moon is in the 8th from this rashi today"
       ],
       "themes": {
         "supported": [
           "courage, effort, siblings, short trips, communication (Mars in the 3th)",
           "children, studies, creativity, romance (Venus in the 5th)",
           "competition, debts, health niggles, daily work, rivals (Sun in the 6th)",
-          "competition, debts, health niggles, daily work, rivals (Mercury in the 6th)",
-          "partnership, marriage, business dealings, the public (Moon in the 7th)"
+          "competition, debts, health niggles, daily work, rivals (Mercury in the 6th)"
         ],
         "caution": [
           "money in hand, savings, family, speech (Ketu in the 2th)",
           "courage, effort, siblings, short trips, communication (Jupiter in the 3th)",
+          "sudden turns, obstacles, delays, hidden matters (Moon in the 8th)",
           "sudden turns, obstacles, delays, hidden matters (Rahu in the 8th)",
           "career, work status, reputation, authority (Saturn in the 10th)"
         ]
       },
-      "favourable_planets": 5,
-      "unfavourable_planets": 4,
+      "favourable_planets": 4,
+      "unfavourable_planets": 5,
       "overall_tone": "mostly supportive",
-      "day_rank": 3,
-      "day_rank_note": "3 of 12 by favourable placements today (5 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank": 4,
+      "day_rank_note": "4 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "kark",
@@ -652,15 +647,15 @@
       "rashi_lord": "Moon",
       "lord_placement": {
         "planet": "Moon",
-        "house_from_rashi": 6,
-        "house_theme": "competition, debts, health niggles, daily work, rivals",
-        "sign": "Dhanu",
-        "degree": 28.1,
+        "house_from_rashi": 7,
+        "house_theme": "partnership, marriage, business dealings, the public",
+        "sign": "Makar",
+        "degree": 9.9,
         "nakshatra": "Uttara Ashadha",
         "retrograde": false,
         "stationary": false,
         "verdict": "favourable",
-        "rule": "Moon transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        "rule": "Moon transiting the 7th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
       },
       "placements": [
         {
@@ -668,7 +663,7 @@
           "house_from_rashi": 1,
           "house_theme": "yourself, health, mood, how you come across",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -680,7 +675,7 @@
           "house_from_rashi": 2,
           "house_theme": "money in hand, savings, family, speech",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -704,7 +699,7 @@
           "house_from_rashi": 4,
           "house_theme": "home, mother, property, vehicles, peace of mind",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -716,7 +711,7 @@
           "house_from_rashi": 5,
           "house_theme": "children, studies, creativity, romance",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -728,7 +723,7 @@
           "house_from_rashi": 5,
           "house_theme": "children, studies, creativity, romance",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -737,22 +732,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 6,
-          "house_theme": "competition, debts, health niggles, daily work, rivals",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 7,
+          "house_theme": "partnership, marriage, business dealings, the public",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
           "verdict": "favourable",
-          "rule": "Moon transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "rule": "Moon transiting the 7th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 7,
           "house_theme": "partnership, marriage, business dealings, the public",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -774,6 +769,12 @@
       ],
       "aspects_on_rashi": [
         {
+          "planet": "Moon",
+          "from_house": 7,
+          "nature": "benefic",
+          "rule": "Moon in the 7th casts its 7th aspect onto Kark itself"
+        },
+        {
           "planet": "Rahu",
           "from_house": 7,
           "nature": "malefic",
@@ -782,13 +783,13 @@
       ],
       "special_conditions": [
         "Guru Bal — Jupiter favourably placed in the 2th from this rashi",
-        "Chandra Bal — the Moon is in the 6th from this rashi today"
+        "Chandra Bal — the Moon is in the 7th from this rashi today"
       ],
       "themes": {
         "supported": [
           "money in hand, savings, family, speech (Jupiter in the 2th)",
           "home, mother, property, vehicles, peace of mind (Venus in the 4th)",
-          "competition, debts, health niggles, daily work, rivals (Moon in the 6th)"
+          "partnership, marriage, business dealings, the public (Moon in the 7th)"
         ],
         "caution": [
           "yourself, health, mood, how you come across (Ketu in the 1th)",
@@ -802,8 +803,8 @@
       "favourable_planets": 3,
       "unfavourable_planets": 6,
       "overall_tone": "mixed",
-      "day_rank": 6,
-      "day_rank_note": "6 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank": 8,
+      "day_rank_note": "8 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "simha",
@@ -816,7 +817,7 @@
         "house_from_rashi": 4,
         "house_theme": "home, mother, property, vehicles, peace of mind",
         "sign": "Vrishchik",
-        "degree": 25.74,
+        "degree": 26.76,
         "nakshatra": "Jyeshtha",
         "retrograde": false,
         "stationary": false,
@@ -829,7 +830,7 @@
           "house_from_rashi": 1,
           "house_theme": "yourself, health, mood, how you come across",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -853,7 +854,7 @@
           "house_from_rashi": 3,
           "house_theme": "courage, effort, siblings, short trips, communication",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -865,7 +866,7 @@
           "house_from_rashi": 4,
           "house_theme": "home, mother, property, vehicles, peace of mind",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -877,7 +878,7 @@
           "house_from_rashi": 4,
           "house_theme": "home, mother, property, vehicles, peace of mind",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -886,22 +887,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 5,
-          "house_theme": "children, studies, creativity, romance",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 6,
+          "house_theme": "competition, debts, health niggles, daily work, rivals",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "unfavourable",
-          "rule": "Moon transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "favourable",
+          "rule": "Moon transiting the 6th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 6,
           "house_theme": "competition, debts, health niggles, daily work, rivals",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -925,7 +926,7 @@
           "house_from_rashi": 12,
           "house_theme": "expenses, loss, travel abroad, rest, letting go",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -936,28 +937,28 @@
       "aspects_on_rashi": [],
       "special_conditions": [
         "Ashtama Shani — Saturn in the 8th from this rashi",
-        "Chandra Bal is weak — the Moon is in the 5th from this rashi today"
+        "Chandra Bal — the Moon is in the 6th from this rashi today"
       ],
       "themes": {
         "supported": [
           "courage, effort, siblings, short trips, communication (Venus in the 3th)",
           "home, mother, property, vehicles, peace of mind (Mercury in the 4th)",
+          "competition, debts, health niggles, daily work, rivals (Moon in the 6th)",
           "competition, debts, health niggles, daily work, rivals (Rahu in the 6th)"
         ],
         "caution": [
           "yourself, health, mood, how you come across (Mars in the 1th)",
           "yourself, health, mood, how you come across (Jupiter in the 1th)",
           "home, mother, property, vehicles, peace of mind (Sun in the 4th)",
-          "children, studies, creativity, romance (Moon in the 5th)",
           "sudden turns, obstacles, delays, hidden matters (Saturn in the 8th)",
           "expenses, loss, travel abroad, rest, letting go (Ketu in the 12th)"
         ]
       },
-      "favourable_planets": 3,
-      "unfavourable_planets": 6,
+      "favourable_planets": 4,
+      "unfavourable_planets": 5,
       "overall_tone": "mixed",
-      "day_rank": 7,
-      "day_rank_note": "7 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank": 5,
+      "day_rank_note": "5 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "kanya",
@@ -970,7 +971,7 @@
         "house_from_rashi": 3,
         "house_theme": "courage, effort, siblings, short trips, communication",
         "sign": "Vrishchik",
-        "degree": 14.4,
+        "degree": 15.94,
         "nakshatra": "Anuradha",
         "retrograde": false,
         "stationary": false,
@@ -983,7 +984,7 @@
           "house_from_rashi": 2,
           "house_theme": "money in hand, savings, family, speech",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -995,7 +996,7 @@
           "house_from_rashi": 3,
           "house_theme": "courage, effort, siblings, short trips, communication",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -1007,7 +1008,7 @@
           "house_from_rashi": 3,
           "house_theme": "courage, effort, siblings, short trips, communication",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -1016,22 +1017,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 4,
-          "house_theme": "home, mother, property, vehicles, peace of mind",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 5,
+          "house_theme": "children, studies, creativity, romance",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
           "verdict": "unfavourable",
-          "rule": "Moon transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "rule": "Moon transiting the 5th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 5,
           "house_theme": "children, studies, creativity, romance",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -1055,7 +1056,7 @@
           "house_from_rashi": 11,
           "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1067,7 +1068,7 @@
           "house_from_rashi": 12,
           "house_theme": "expenses, loss, travel abroad, rest, letting go",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -1102,7 +1103,7 @@
         }
       ],
       "special_conditions": [
-        "Chandra Bal is weak — the Moon is in the 4th from this rashi today"
+        "Chandra Bal is weak — the Moon is in the 5th from this rashi today"
       ],
       "themes": {
         "supported": [
@@ -1112,7 +1113,7 @@
         ],
         "caution": [
           "courage, effort, siblings, short trips, communication (Mercury in the 3th)",
-          "home, mother, property, vehicles, peace of mind (Moon in the 4th)",
+          "children, studies, creativity, romance (Moon in the 5th)",
           "children, studies, creativity, romance (Rahu in the 5th)",
           "partnership, marriage, business dealings, the public (Saturn in the 7th)",
           "expenses, loss, travel abroad, rest, letting go (Mars in the 12th)",
@@ -1121,9 +1122,9 @@
       },
       "favourable_planets": 3,
       "unfavourable_planets": 6,
-      "overall_tone": "mixed",
-      "day_rank": 8,
-      "day_rank_note": "8 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "overall_tone": "needs care",
+      "day_rank": 9,
+      "day_rank_note": "9 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "tula",
@@ -1136,7 +1137,7 @@
         "house_from_rashi": 1,
         "house_theme": "yourself, health, mood, how you come across",
         "sign": "Tula",
-        "degree": 11.22,
+        "degree": 12.01,
         "nakshatra": "Swati",
         "retrograde": false,
         "stationary": false,
@@ -1149,7 +1150,7 @@
           "house_from_rashi": 1,
           "house_theme": "yourself, health, mood, how you come across",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -1161,7 +1162,7 @@
           "house_from_rashi": 2,
           "house_theme": "money in hand, savings, family, speech",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -1173,7 +1174,7 @@
           "house_from_rashi": 2,
           "house_theme": "money in hand, savings, family, speech",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -1182,22 +1183,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 3,
-          "house_theme": "courage, effort, siblings, short trips, communication",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 4,
+          "house_theme": "home, mother, property, vehicles, peace of mind",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "favourable",
-          "rule": "Moon transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 4th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 4,
           "house_theme": "home, mother, property, vehicles, peace of mind",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -1221,7 +1222,7 @@
           "house_from_rashi": 10,
           "house_theme": "career, work status, reputation, authority",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1233,7 +1234,7 @@
           "house_from_rashi": 11,
           "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -1256,13 +1257,12 @@
       "aspects_on_rashi": [],
       "special_conditions": [
         "Guru Bal — Jupiter favourably placed in the 11th from this rashi",
-        "Chandra Bal — the Moon is in the 3th from this rashi today"
+        "Chandra Bal is weak — the Moon is in the 4th from this rashi today"
       ],
       "themes": {
         "supported": [
           "yourself, health, mood, how you come across (Venus in the 1th)",
           "money in hand, savings, family, speech (Mercury in the 2th)",
-          "courage, effort, siblings, short trips, communication (Moon in the 3th)",
           "competition, debts, health niggles, daily work, rivals (Saturn in the 6th)",
           "career, work status, reputation, authority (Ketu in the 10th)",
           "income, gains, friends, elder siblings, wishes fulfilled (Mars in the 11th)",
@@ -1270,14 +1270,15 @@
         ],
         "caution": [
           "money in hand, savings, family, speech (Sun in the 2th)",
+          "home, mother, property, vehicles, peace of mind (Moon in the 4th)",
           "home, mother, property, vehicles, peace of mind (Rahu in the 4th)"
         ]
       },
-      "favourable_planets": 7,
-      "unfavourable_planets": 2,
+      "favourable_planets": 6,
+      "unfavourable_planets": 3,
       "overall_tone": "mostly supportive",
       "day_rank": 1,
-      "day_rank_note": "1 of 12 by favourable placements today (7 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank_note": "1 of 12 by favourable placements today (6 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "vrishchik",
@@ -1290,7 +1291,7 @@
         "house_from_rashi": 10,
         "house_theme": "career, work status, reputation, authority",
         "sign": "Simha",
-        "degree": 11.4,
+        "degree": 11.69,
         "nakshatra": "Magha",
         "retrograde": false,
         "stationary": false,
@@ -1303,7 +1304,7 @@
           "house_from_rashi": 1,
           "house_theme": "yourself, health, mood, how you come across",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -1315,7 +1316,7 @@
           "house_from_rashi": 1,
           "house_theme": "yourself, health, mood, how you come across",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -1324,22 +1325,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 2,
-          "house_theme": "money in hand, savings, family, speech",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 3,
+          "house_theme": "courage, effort, siblings, short trips, communication",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "unfavourable",
-          "rule": "Moon transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "favourable",
+          "rule": "Moon transiting the 3th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 3,
           "house_theme": "courage, effort, siblings, short trips, communication",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -1363,7 +1364,7 @@
           "house_from_rashi": 9,
           "house_theme": "luck, father, long journeys, faith, higher learning",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1375,7 +1376,7 @@
           "house_from_rashi": 10,
           "house_theme": "career, work status, reputation, authority",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -1399,7 +1400,7 @@
           "house_from_rashi": 12,
           "house_theme": "expenses, loss, travel abroad, rest, letting go",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -1422,28 +1423,28 @@
         }
       ],
       "special_conditions": [
-        "Chandra Bal is weak — the Moon is in the 2th from this rashi today"
+        "Chandra Bal — the Moon is in the 3th from this rashi today"
       ],
       "themes": {
         "supported": [
+          "courage, effort, siblings, short trips, communication (Moon in the 3th)",
           "courage, effort, siblings, short trips, communication (Rahu in the 3th)",
           "expenses, loss, travel abroad, rest, letting go (Venus in the 12th)"
         ],
         "caution": [
           "yourself, health, mood, how you come across (Sun in the 1th)",
           "yourself, health, mood, how you come across (Mercury in the 1th)",
-          "money in hand, savings, family, speech (Moon in the 2th)",
           "children, studies, creativity, romance (Saturn in the 5th)",
           "luck, father, long journeys, faith, higher learning (Ketu in the 9th)",
           "career, work status, reputation, authority (Mars in the 10th)",
           "career, work status, reputation, authority (Jupiter in the 10th)"
         ]
       },
-      "favourable_planets": 2,
-      "unfavourable_planets": 7,
+      "favourable_planets": 3,
+      "unfavourable_planets": 6,
       "overall_tone": "needs care",
-      "day_rank": 12,
-      "day_rank_note": "12 of 12 by favourable placements today (2 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank": 10,
+      "day_rank_note": "10 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "dhanu",
@@ -1466,22 +1467,22 @@
       "placements": [
         {
           "planet": "Moon",
-          "house_from_rashi": 1,
-          "house_theme": "yourself, health, mood, how you come across",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 2,
+          "house_theme": "money in hand, savings, family, speech",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "favourable",
-          "rule": "Moon transiting the 1th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 2th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 2,
           "house_theme": "money in hand, savings, family, speech",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -1505,7 +1506,7 @@
           "house_from_rashi": 8,
           "house_theme": "sudden turns, obstacles, delays, hidden matters",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1517,7 +1518,7 @@
           "house_from_rashi": 9,
           "house_theme": "luck, father, long journeys, faith, higher learning",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -1541,7 +1542,7 @@
           "house_from_rashi": 11,
           "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -1553,7 +1554,7 @@
           "house_from_rashi": 12,
           "house_theme": "expenses, loss, travel abroad, rest, letting go",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -1565,7 +1566,7 @@
           "house_from_rashi": 12,
           "house_theme": "expenses, loss, travel abroad, rest, letting go",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -1590,15 +1591,15 @@
       "special_conditions": [
         "Kantaka Shani — Saturn in the 4th from this rashi",
         "Guru Bal — Jupiter favourably placed in the 9th from this rashi",
-        "Chandra Bal — the Moon is in the 1th from this rashi today"
+        "Chandra Bal is weak — the Moon is in the 2th from this rashi today"
       ],
       "themes": {
         "supported": [
-          "yourself, health, mood, how you come across (Moon in the 1th)",
           "luck, father, long journeys, faith, higher learning (Jupiter in the 9th)",
           "income, gains, friends, elder siblings, wishes fulfilled (Venus in the 11th)"
         ],
         "caution": [
+          "money in hand, savings, family, speech (Moon in the 2th)",
           "money in hand, savings, family, speech (Rahu in the 2th)",
           "home, mother, property, vehicles, peace of mind (Saturn in the 4th)",
           "sudden turns, obstacles, delays, hidden matters (Ketu in the 8th)",
@@ -1607,11 +1608,11 @@
           "expenses, loss, travel abroad, rest, letting go (Mercury in the 12th)"
         ]
       },
-      "favourable_planets": 3,
-      "unfavourable_planets": 6,
+      "favourable_planets": 2,
+      "unfavourable_planets": 7,
       "overall_tone": "needs care",
-      "day_rank": 9,
-      "day_rank_note": "9 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank": 12,
+      "day_rank_note": "12 of 12 by favourable placements today (2 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "makar",
@@ -1633,11 +1634,23 @@
       },
       "placements": [
         {
+          "planet": "Moon",
+          "house_from_rashi": 1,
+          "house_theme": "yourself, health, mood, how you come across",
+          "sign": "Makar",
+          "degree": 9.9,
+          "nakshatra": "Uttara Ashadha",
+          "retrograde": false,
+          "stationary": false,
+          "verdict": "favourable",
+          "rule": "Moon transiting the 1th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+        },
+        {
           "planet": "Rahu",
           "house_from_rashi": 1,
           "house_theme": "yourself, health, mood, how you come across",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -1661,7 +1674,7 @@
           "house_from_rashi": 7,
           "house_theme": "partnership, marriage, business dealings, the public",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1673,7 +1686,7 @@
           "house_from_rashi": 8,
           "house_theme": "sudden turns, obstacles, delays, hidden matters",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -1697,7 +1710,7 @@
           "house_from_rashi": 10,
           "house_theme": "career, work status, reputation, authority",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -1709,7 +1722,7 @@
           "house_from_rashi": 11,
           "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -1721,24 +1734,12 @@
           "house_from_rashi": 11,
           "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
           "verdict": "favourable",
           "rule": "Mercury transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Mercury: 2, 4, 6, 8, 10, 11)"
-        },
-        {
-          "planet": "Moon",
-          "house_from_rashi": 12,
-          "house_theme": "expenses, loss, travel abroad, rest, letting go",
-          "sign": "Dhanu",
-          "degree": 28.1,
-          "nakshatra": "Uttara Ashadha",
-          "retrograde": false,
-          "stationary": false,
-          "verdict": "unfavourable",
-          "rule": "Moon transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         }
       ],
       "aspects_on_rashi": [
@@ -1750,10 +1751,11 @@
         }
       ],
       "special_conditions": [
-        "Chandra Bal is weak — the Moon is in the 12th from this rashi today"
+        "Chandra Bal — the Moon is in the 1th from this rashi today"
       ],
       "themes": {
         "supported": [
+          "yourself, health, mood, how you come across (Moon in the 1th)",
           "courage, effort, siblings, short trips, communication (Saturn in the 3th)",
           "income, gains, friends, elder siblings, wishes fulfilled (Sun in the 11th)",
           "income, gains, friends, elder siblings, wishes fulfilled (Mercury in the 11th)"
@@ -1763,15 +1765,14 @@
           "partnership, marriage, business dealings, the public (Ketu in the 7th)",
           "sudden turns, obstacles, delays, hidden matters (Mars in the 8th)",
           "sudden turns, obstacles, delays, hidden matters (Jupiter in the 8th)",
-          "career, work status, reputation, authority (Venus in the 10th)",
-          "expenses, loss, travel abroad, rest, letting go (Moon in the 12th)"
+          "career, work status, reputation, authority (Venus in the 10th)"
         ]
       },
-      "favourable_planets": 3,
-      "unfavourable_planets": 6,
-      "overall_tone": "needs care",
-      "day_rank": 10,
-      "day_rank_note": "10 of 12 by favourable placements today (3 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "favourable_planets": 4,
+      "unfavourable_planets": 5,
+      "overall_tone": "mixed",
+      "day_rank": 6,
+      "day_rank_note": "6 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "kumbh",
@@ -1809,7 +1810,7 @@
           "house_from_rashi": 6,
           "house_theme": "competition, debts, health niggles, daily work, rivals",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1821,7 +1822,7 @@
           "house_from_rashi": 7,
           "house_theme": "partnership, marriage, business dealings, the public",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -1845,7 +1846,7 @@
           "house_from_rashi": 9,
           "house_theme": "luck, father, long journeys, faith, higher learning",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -1857,7 +1858,7 @@
           "house_from_rashi": 10,
           "house_theme": "career, work status, reputation, authority",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -1869,7 +1870,7 @@
           "house_from_rashi": 10,
           "house_theme": "career, work status, reputation, authority",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -1878,22 +1879,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 11,
-          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 12,
+          "house_theme": "expenses, loss, travel abroad, rest, letting go",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
-          "verdict": "favourable",
-          "rule": "Moon transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "verdict": "unfavourable",
+          "rule": "Moon transiting the 12th from the moon sign is unfavourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 12,
           "house_theme": "expenses, loss, travel abroad, rest, letting go",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -1918,7 +1919,7 @@
       "special_conditions": [
         "Sade Sati, final phase (setting) — Saturn in the 2nd from this rashi",
         "Guru Bal — Jupiter favourably placed in the 7th from this rashi",
-        "Chandra Bal — the Moon is in the 11th from this rashi today"
+        "Chandra Bal is weak — the Moon is in the 12th from this rashi today"
       ],
       "themes": {
         "supported": [
@@ -1926,20 +1927,20 @@
           "partnership, marriage, business dealings, the public (Jupiter in the 7th)",
           "luck, father, long journeys, faith, higher learning (Venus in the 9th)",
           "career, work status, reputation, authority (Sun in the 10th)",
-          "career, work status, reputation, authority (Mercury in the 10th)",
-          "income, gains, friends, elder siblings, wishes fulfilled (Moon in the 11th)"
+          "career, work status, reputation, authority (Mercury in the 10th)"
         ],
         "caution": [
           "money in hand, savings, family, speech (Saturn in the 2th)",
           "partnership, marriage, business dealings, the public (Mars in the 7th)",
+          "expenses, loss, travel abroad, rest, letting go (Moon in the 12th)",
           "expenses, loss, travel abroad, rest, letting go (Rahu in the 12th)"
         ]
       },
-      "favourable_planets": 6,
-      "unfavourable_planets": 3,
+      "favourable_planets": 5,
+      "unfavourable_planets": 4,
       "overall_tone": "mostly supportive",
       "day_rank": 2,
-      "day_rank_note": "2 of 12 by favourable placements today (6 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "day_rank_note": "2 of 12 by favourable placements today (5 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     },
     {
       "rashi_id": "meen",
@@ -1977,7 +1978,7 @@
           "house_from_rashi": 5,
           "house_theme": "children, studies, creativity, romance",
           "sign": "Kark",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Ashlesha",
           "retrograde": true,
           "stationary": false,
@@ -1989,7 +1990,7 @@
           "house_from_rashi": 6,
           "house_theme": "competition, debts, health niggles, daily work, rivals",
           "sign": "Simha",
-          "degree": 11.4,
+          "degree": 11.69,
           "nakshatra": "Magha",
           "retrograde": false,
           "stationary": false,
@@ -2013,7 +2014,7 @@
           "house_from_rashi": 8,
           "house_theme": "sudden turns, obstacles, delays, hidden matters",
           "sign": "Tula",
-          "degree": 11.22,
+          "degree": 12.01,
           "nakshatra": "Swati",
           "retrograde": false,
           "stationary": false,
@@ -2025,7 +2026,7 @@
           "house_from_rashi": 9,
           "house_theme": "luck, father, long journeys, faith, higher learning",
           "sign": "Vrishchik",
-          "degree": 25.74,
+          "degree": 26.76,
           "nakshatra": "Jyeshtha",
           "retrograde": false,
           "stationary": false,
@@ -2037,7 +2038,7 @@
           "house_from_rashi": 9,
           "house_theme": "luck, father, long journeys, faith, higher learning",
           "sign": "Vrishchik",
-          "degree": 14.4,
+          "degree": 15.94,
           "nakshatra": "Anuradha",
           "retrograde": false,
           "stationary": false,
@@ -2046,22 +2047,22 @@
         },
         {
           "planet": "Moon",
-          "house_from_rashi": 10,
-          "house_theme": "career, work status, reputation, authority",
-          "sign": "Dhanu",
-          "degree": 28.1,
+          "house_from_rashi": 11,
+          "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
+          "sign": "Makar",
+          "degree": 9.9,
           "nakshatra": "Uttara Ashadha",
           "retrograde": false,
           "stationary": false,
           "verdict": "favourable",
-          "rule": "Moon transiting the 10th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
+          "rule": "Moon transiting the 11th from the moon sign is favourable by classical Gochara Phala (favourable houses for Moon: 1, 3, 6, 7, 10, 11)"
         },
         {
           "planet": "Rahu",
           "house_from_rashi": 11,
           "house_theme": "income, gains, friends, elder siblings, wishes fulfilled",
           "sign": "Makar",
-          "degree": 29.67,
+          "degree": 29.61,
           "nakshatra": "Dhanishta",
           "retrograde": true,
           "stationary": false,
@@ -2085,13 +2086,13 @@
       ],
       "special_conditions": [
         "Sade Sati, peak phase — Saturn over this rashi itself",
-        "Chandra Bal — the Moon is in the 10th from this rashi today"
+        "Chandra Bal — the Moon is in the 11th from this rashi today"
       ],
       "themes": {
         "supported": [
           "competition, debts, health niggles, daily work, rivals (Mars in the 6th)",
           "sudden turns, obstacles, delays, hidden matters (Venus in the 8th)",
-          "career, work status, reputation, authority (Moon in the 10th)",
+          "income, gains, friends, elder siblings, wishes fulfilled (Moon in the 11th)",
           "income, gains, friends, elder siblings, wishes fulfilled (Rahu in the 11th)"
         ],
         "caution": [
@@ -2104,9 +2105,9 @@
       },
       "favourable_planets": 4,
       "unfavourable_planets": 5,
-      "overall_tone": "mostly supportive",
-      "day_rank": 4,
-      "day_rank_note": "4 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
+      "overall_tone": "mixed",
+      "day_rank": 7,
+      "day_rank_note": "7 of 12 by favourable placements today (4 of 9 grahas favourably placed). This is a comparison with the other eleven rashis for this date, not an absolute score."
     }
   ]
 }
