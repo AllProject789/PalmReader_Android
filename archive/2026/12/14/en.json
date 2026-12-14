@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-14",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "en",
+  "language_name": "English",
+  "rtl": false,
+  "translated_from": null,
+  "generated_at": "2026-12-14T00:31:42Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Aries",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Career brings strong momentum and visible progress today, backed by steady professional focus. Studies and creative pursuits find helpful direction. However, keep a patient approach at home and in partnerships, while managing expenses carefully. Unexpected matters at work need a calm hand to navigate smoothly."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Taurus",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "Monday calls for a steady pace at home and in partnerships, where patience is your best tool. Channel your energy into personal initiatives and rely on steady gains through friends to keep things moving forward smoothly. Keep communications clear and take small decisions one at a time today."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "Gemini",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Your everyday work and daily tasks see smooth progress, and creative projects bring satisfaction. Guard your speech and keep a careful eye on expenses today. Handle workplace matters with patience as unexpected delays can arise. Rely on your drive to manage short tasks effectively while maintaining steady focus."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Cancer",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "Today brings a steady focus on your finances and family, supported by Jupiter's steady hand, even as Mars urges careful speech. Venus brings calm at home and peace of mind. Partnership matters call for balance, so handle public and business dealings with patience. Keep your personal well-being gentle today."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Leo",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "A mixed day invites a steady approach. While communication and daily tasks flow well with supportive energies in your routine, keep your mood even and pace yourself against unexpected delays. Focus on routine work, handle home matters with patience, and take time to rest rather than rushing important decisions."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Virgo",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Today brings steady support for your savings, family matters, and financial gains, alongside active short communication. However, partnerships, creative projects involving children, and managing expenses require careful attention. Keep your approach steady in business dealings, and balance your daily efforts with mindful spending as the day unfolds."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Libra",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "Your personal charm and daily work run smoothly today, with strong gains and income supported by Mars and Jupiter. Career matters hold steady. However, watch your speech and family finances, and keep domestic matters calm as household peace needs a little extra patience and care this Monday."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Scorpio",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "A steady day to rely on your own effort and communication. Short trips and siblings bring good support. Work and studies need careful handling today, and personal mood requires patience. Keep expenses in check and allow time for rest. Focus on practical tasks rather than major new steps."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Sagittarius",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "Mind your words and handle family savings carefully today. Home matters and unexpected expenses require patience. However, Jupiter brings support for higher learning and long journeys, while Venus aids your income and friendships. Keep a steady pace, rely on your faith, and let good company lift your spirits."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Capricorn",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "Your mood and personal presentation receive a helpful lift today, while Saturn boosts your personal courage and effort for short tasks. Income and gains look promising through friends or older siblings. However, keep a steady pace in partnerships, handle sudden workplace obstacles patiently, and pace your career decisions carefully."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Aquarius",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "Career and professional reputation look exceptionally strong today, backed by favourable work conditions and good fortune in long-term goals. While daily routines and rivals are well-managed, take extra care with family finances and curb unnecessary expenses. Keep partnerships steady and measured, allowing thoughtful patience to guide your interactions."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Pisces",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "Income and gains see a strong boost today, and daily workplace challenges are handled well. However, keep a steady pace with personal matters and studies, as your mood and focus need care. Unexpected turns may require patience, and it is best to rely on practical steps rather than luck."
+    }
+  ]
+}
