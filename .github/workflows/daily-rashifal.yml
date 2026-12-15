@@ -13,21 +13,28 @@
 name: Daily Rashifal
 
 on:
+  # PRIMARY TRIGGER: an external scheduler (cron-job.org) calls the
+  # workflow_dispatch API at these IST times. GitHub's own `schedule` is
+  # best-effort and was observed starting runs hours late or not at all.
+  #   00:02 IST  first attempt for the new IST day
+  #   04:30 IST  retry 1 (after the per-minute rate limit clears)
+  # See README "Scheduling" for the job settings and the token.
+  #
+  # GITHUB SCHEDULE: a backup 1 hour after each external slot, so a full
+  # first generation (~30 min) has finished before it starts, plus the final
+  # retry of the day.
+  # Duplicates are harmless: every run builds the CURRENT IST date and reuses
+  # any language already built for it, so a run after a successful one makes
+  # no API calls and changes no files. If an earlier run is still going, a
+  # later one waits in the concurrency queue and starts only after it.
   schedule:
-    # 18:30 UTC = 00:00 IST — main run at midnight IST so the full day is
-    # available for retries before users open the app in the morning.
-    - cron: "30 18 * * *"
-    # Three retries of the SAME IST day. A language already built for the
-    # date is reused with no calls, so a retry only fills gaps.
-    #   23:00 UTC = 04:30 IST: after the per-minute rate limit clears.
-    #   00:30 UTC = 06:00 IST: second early-morning retry.
-    #   09:00 UTC = 14:30 IST: after Gemini's free daily quota resets at
-    #   midnight US Pacific (13:30 IST in winter, 12:30 IST in summer).
-    - cron: "0 23 * * *"
-    - cron: "30 0 * * *"
-    - cron: "0 9 * * *"
-  # Lets anyone with write access run it by hand from the Actions tab —
-  # needed to seed the first files and to recover from a failed night.
+    - cron: "32 19 * * *" # 01:02 IST  backup for the 00:02 first attempt
+    - cron: "0 0 * * *"   # 05:30 IST  backup for the 04:30 retry
+    # Final retry, after Gemini's free daily quota resets at midnight US
+    # Pacific (13:30 IST in winter, 12:30 IST in summer).
+    - cron: "0 9 * * *"   # 14:30 IST
+  # The external scheduler uses this, and anyone with write access can run
+  # it by hand from the Actions tab to recover a failed day.
   workflow_dispatch:
     inputs:
       languages:
@@ -46,9 +53,14 @@ on:
 
 # Never two builds at once: both would push to the same branch and the second
 # would fail on a stale ref, or worse, overwrite the first.
+# cancel-in-progress: false — a running build is never cancelled.
+# queue: max — every trigger waits its turn (up to 100 pending) instead of the
+# default, where a new pending run cancels the older pending one. A run that
+# finds every language already built makes no API calls and ends in seconds.
 concurrency:
   group: daily-rashifal
   cancel-in-progress: false
+  queue: max
 
 permissions:
   contents: write # the job commits its output back to this repo
@@ -59,7 +71,14 @@ jobs:
     timeout-minutes: 90 # 216 calls, paced to stay inside a free tier
 
     steps:
+      # Check out the branch TIP, not the commit that triggered the run.
+      # Without `ref`, a run queued behind another (concurrency group above)
+      # or a late scheduled run starts from a commit that predates the
+      # previous run's push: it cannot see the languages just built,
+      # regenerates them (duplicate API calls) and then fails to rebase.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -75,10 +94,10 @@ jobs:
           if [ -n "${{ inputs.date }}" ]; then
             echo "date=${{ inputs.date }}" >> "$GITHUB_OUTPUT"
           else
-            # The current IST date. For the 23:00 UTC run that is already the
-            # next day (04:30 IST), the day about to begin in India; the
-            # 06:30 and 14:00 IST retries land on that same date. A manual
-            # run in the daytime therefore builds today, not tomorrow.
+            # Always the CURRENT date in Asia/Kolkata (UTC+05:30, no DST),
+            # never the UTC date. The 00:02 IST run is 18:32 UTC of the
+            # previous UTC day, yet builds the new IST day; all retries
+            # that day build the same date.
             echo "date=$(date -u -d '+5 hours 30 minutes' +%Y-%m-%d)" >> "$GITHUB_OUTPUT"
           fi
 

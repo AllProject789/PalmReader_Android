@@ -20,8 +20,9 @@ Rashifal is generated.
 ## How it works
 
 ```
-  GitHub Actions (04:30 IST daily; retries at 06:30 and 14:00 IST
-                 fill in any language that failed)
+  GitHub Actions (started by cron-job.org at 00:02 IST; retries at
+                 04:30 and 14:30 IST fill in any language that failed)
+                 [00:02, 04:30: cron-job.org · 01:02, 05:30, 14:30: GitHub]
         │
         ├─ Swiss Ephemeris: where the nine grahas actually are
         ├─ classical rules: what that means from each of the 12 rashis
@@ -32,8 +33,49 @@ Rashifal is generated.
           app fetches latest/<lang>.json once a day
 ```
 
-Nothing needs to stay running. GitHub schedules it, generates it, and commits
-it. There is no server and no API for the app to call.
+Nothing needs to stay running. An external scheduler starts it, GitHub
+generates it and commits it. There is no server and no API for the app to call.
+
+### Scheduling
+
+GitHub's own `schedule` trigger is best-effort: runs were observed starting
+hours late, and on some nights not at all. So the two early runs are started
+by **cron-job.org** calling GitHub's `workflow_dispatch` API, and GitHub's own
+schedule backs them up and makes the final retry.
+
+| IST | Trigger | Purpose |
+|---|---|---|
+| 00:02 | cron-job.org | first attempt for the new IST day |
+| 01:02 | GitHub `schedule` | backup for the 00:02 attempt |
+| 04:30 | cron-job.org | retry 1 |
+| 05:30 | GitHub `schedule` | backup for the 04:30 retry |
+| 14:30 | GitHub `schedule` | final retry, after Gemini's daily quota reset |
+
+Every run builds the **current date in Asia/Kolkata** and reuses any language
+already built for that date, so a retry calls the model only for missing or
+failed languages, and a duplicate run makes no calls at all. Runs never
+overlap (`concurrency: daily-rashifal`), and each one checks out the branch tip
+so it sees what the previous run committed.
+
+**cron-job.org job settings** (two jobs, 00:02 and 04:30 IST; the GitHub
+`schedule` runs need no setup):
+
+| Field | Value |
+|---|---|
+| URL | `https://api.github.com/repos/AllProject789/PalmReader_Android/actions/workflows/daily-rashifal.yml/dispatches` |
+| Method | `POST` |
+| Schedule | daily at 00:02 (job 1) or 04:30 (job 2), timezone `Asia/Kolkata` |
+| Headers | `Authorization: Bearer <token>`<br>`Accept: application/vnd.github+json`<br>`X-GitHub-Api-Version: 2022-11-28`<br>`Content-Type: application/json` |
+| Body | `{"ref":"main"}` |
+| Success | HTTP `204` (turn on failure notifications) |
+
+**The token** is a fine-grained personal access token limited to this one
+repository with only **Actions: Read and write**. It can start and cancel
+workflow runs, and nothing else: no code, no secrets. It lives only in
+cron-job.org's job headers. Never commit it, paste it in an issue, or put it
+in a workflow file. It expires (at most a year): renew it before then, or the
+triggers start failing (cron-job.org emails you, and the GitHub schedule
+keeps running). If it ever leaks, revoke it on GitHub and make a new one.
 
 **If a night's generation fails, the previous day's file stays in place.** A
 language file is all-or-nothing: either the complete new day or the previous
@@ -191,8 +233,9 @@ outside your machine may reach it.
 What it shows:
 
 - **A date picker.** Opens on whatever date is published in `latest/`, not on
-  today — the scheduled job builds the *next* IST day, so today would usually
-  show an empty panel beside a full `latest/`.
+  your computer's date. The job builds the current IST date, which differs
+  from a non-IST computer's date for part of the day, and before the 00:02 IST
+  run today has nothing built yet.
 - **All eighteen languages as chips**, each with a green dot when that language
   is already built for the chosen date.
 - **All twelve rashis**, each showing the prediction in the selected language,

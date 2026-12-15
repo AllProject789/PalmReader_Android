@@ -117,11 +117,11 @@ the hint, the way a newspaper does. Save their choice by `id`.
 
 ## 4. When to fetch and caching
 
-- Files update **once a day**. The job starts at 04:30 IST and files are
-  normally live by **05:00–05:30 IST** (GitHub occasionally starts it late).
-  If a language misses that run, automatic retries at **06:30 IST** and
-  **14:00 IST** fill it in, so a language can occasionally arrive later in
-  the day. The rule below picks that up by itself.
+- Files update **once a day**. The job starts at 00:02 IST and files are
+  normally live by about **00:30–01:00 IST**. If a language misses that run,
+  automatic retries at **04:30** and **14:30 IST** fill it in, so a
+  language can occasionally arrive later in the day. The rule below picks
+  that up by itself.
 - **On app open / screen open:** if there is no cached copy for the user's
   language, or the cached `date` is earlier than **today's date in
   Asia/Kolkata**, fetch. Otherwise use the cache.

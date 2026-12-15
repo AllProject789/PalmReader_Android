@@ -51,7 +51,7 @@ from generate.client import HoroscopeClient, ProviderConfig
 from generate.languages import ALL_CODES, LANGUAGES, UNVERIFIABLE, script_ratio
 from generate.rashi_display import display_name, name_letters
 from generate.settings import ARCHIVE, LATEST, PROMPTS, ConfigError, Provider
-from generate.vedic.ephemeris import (AYANAMSA_NAME, REFERENCE_TIME_LABEL, ayanamsa_value,
+from generate.vedic.ephemeris import (AYANAMSA_NAME, IST, REFERENCE_TIME_LABEL, ayanamsa_value,
                                       moon_sign_changes, panchang, planet_positions,
                                       reference_moment)
 from generate.vedic.gochar import evidence_for_all_rashis, sky_snapshot
@@ -108,8 +108,9 @@ def parse_args() -> argparse.Namespace:
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--languages", default=",".join(ALL_CODES),
                         help=f"comma-separated codes (default: all {len(ALL_CODES)})")
-    parser.add_argument("--date", default=date.today().isoformat(),
-                        help="rashifal date, YYYY-MM-DD (default: today, UTC)")
+    parser.add_argument("--date", default=datetime.now(IST).date().isoformat(),
+                        help="rashifal date, YYYY-MM-DD (default: today in "
+                             "Asia/Kolkata, whatever the machine's timezone)")
     parser.add_argument("--dry-run", action="store_true",
                         help="print the plan and the prompt; make no API calls")
     parser.add_argument("--evidence-only", action="store_true",
