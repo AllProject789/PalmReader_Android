@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "system": "vedic-moon-sign",
   "zodiac": "sidereal",
   "ayanamsa": "Lahiri (Chitrapaksha)",
@@ -9,7 +9,7 @@
   "language_name": "Hausa",
   "rtl": false,
   "translated_from": "en",
-  "generated_at": "2026-12-15T18:37:21Z",
+  "generated_at": "2026-12-16T18:37:07Z",
   "rashis": [
     {
       "id": "mesh",
@@ -22,7 +22,7 @@
         "L",
         "E"
       ],
-      "prediction": "Samun kuɗi da jama'a na kawo babban goyon baya a yau, tare da ci gaba a fannin sana'a. Yara da abubuwan fasaha na samun amfani daga kyakkyawan jagora, duk da cewa lamuran gida da abokan tarayya na buƙatar haƙuri. Riƙe daidaito wajen kashe kuɗi da matsalolin da ba a zato ba, kana mai amincewa da ci gaban da kake samu."
+      "prediction": "Samun riba mai dorewa da kuma matsayi mai kyau a wurin aiki na haskaka ranar ku, tare the kawo albishir game da kudin shiga da cigaban aiki. Yara da karatu ma suna samun jagorancin da ke taimakawa. Duk da haka, ku yi hankali da al'amuran gida, da abokan tarayya, da kuma kashe kudi. Tsarin rayuwa mai natsuwa da sassauci zai sa komai ya cigaba da tafiya cikin sauki."
     },
     {
       "id": "vrishabh",
@@ -35,7 +35,7 @@
         "V",
         "U"
       ],
-      "prediction": "Wata rana ce ta hadewa da ke kawo cikakken goyon baya ga kokarin sana'a, matsayin aiki, da samun kudi ta hanyar ingantacciyar hanya. Tabbatar da kwarin gwiwar ka domin gajerun tafiye-tafiye da sadarwa. Duk da haka, ka kiyaye al'amuran gida, shawarwarin dukiya, da hadin gwiwar kasuwanci, tare da guje wa gaggawa a mu'amalar jama'a ko aikin yau da kullum yayin da kake da hakuri."
+      "prediction": "Aikin ka da darajar ka za su yi haske sosai a yau, tare da samun kudin shiga mai kyau da kokari a cikin ayyukan ka na yau da kullum. Amma lamuran gida da zaman lafiya na iyayya suna buƙatar haƙuri, kuma yana da kyau a guji yanke shawara cikin gaggawa game da dukiya ko haɗin gwiwa. Ka kiyaye sadarwa a fili tare da tafiya a hankali ta cikin kananan matsalolin wurin aiki."
     },
     {
       "id": "mithun",
@@ -48,7 +48,7 @@
         "Chh",
         "Gh"
       ],
-      "prediction": "Aikin yau da kullum da kokarinka za su samu kyakkyawan goyon baya a yau, wanda zai taimaka maka gudanar da gasa da kuma ayyukan yau da kullum cikin sauki. Abubuwan kirkire-kirkire, karatu, da mu'amalar iyali za su kawo lokuta masu dadi. Sai dai a kula da kashe kudi sosai, a yi magana da hankali, tare da kiyaye hakuri a al'amuran sana'a da kuma kananan matsalolin da suka taso ba zato ba tsammani."
+      "prediction": "Kokarin ku na yau da kullum da kuma abubuwan kirkire-kirkire suna samun cikakken goyon baya a yau, wanda ke taimaka muku gudanar da ayyukan yau da kullum da kalubale cikin nasara. Duk da haka, ku yi hankali da maganganunku da kuma batutuwan kudi, ku kiyaye harkokin hadin gwiwa a fili, sannan ku ba wa al'amuran sana'a karin lokaci tونکہ manyan shirye-shirye suna tafiya a hankali."
     },
     {
       "id": "kark",
@@ -60,7 +60,7 @@
         "D",
         "H"
       ],
-      "prediction": "Yau tana bukatar hakuri da yanayin zuciyarka da kuma shirye-shiryenka na kanka. Yayin da lamuran iyali da tanadi ke samun cikakken goyon baya ta wurin Jupiter, ka kiyaye laushi a cikin harkar abokan tarayya da kuma kirkire-kirkire. Gida da zaman lafiya na gida na ba da mafaka mai dadi, wanda ke taimaka maka shawo kan dan jinkiri cikin sauki."
+      "prediction": "Rayuwar gida da iyali tana kawo natsuwa a yau, tare da taimakon Venus don samun kwanciyar hankali da kuma Jupiter wajen kula da tanadi da magana. Sai dai ka kula da lafiyar kanka, abokan hulda, da jinkiri cikin hakuri. Ayyukan yau da kullum na tafiya da kyau karkashin hasken rana."
     },
     {
       "id": "simha",
@@ -72,7 +72,7 @@
         "M",
         "T"
       ],
-      "prediction": "Huldar tsakanin abokan aiki da harkokin jama'a na tafiya da kyau tare da kasancewar Wata a gida na bakwai. Ayyukanka na yau da kullum da sadarwa suna nan daram, tare da goyon baya daga wurare masu kyau don ƙoƙari da ayyukan yau da kullum. Duk da haka, ka sarrafa fushinka kuma ka tsara tafiyarka da kyau a yau, domin matsaloli da suka taso ba zato da tsammani da matakan ƙarfin jiki suna buƙatar kulawa ta musamman."
+      "prediction": "Hadin gwiwa da aikin yau da kullum na kawo cigaba a yau, tare da goyon bayan ingantacciyar sadarwa da kwanciyar hankali a gida. Duk da haka, ka kiyaye karfin jikinka, lamuran iyali, da kashe kudade. Jinkiri ko abubuwan da ba a zata ba na bukatar hakuri, yayin da mai da hankali zai taimake ka."
     },
     {
       "id": "kanya",
@@ -85,7 +85,7 @@
         "Th",
         "N"
       ],
-      "prediction": "Tarawa da tanadi da tattaunawa ta iyali na kawo sauƙi a yau, tare da samun riba mai inganci da gudanar da ayyukan yau da kullum cikin nasara. Duk da haka, ka kiyaye nutsuwa a cikin kasuwanci da hulɗa. Yi hankali da hauhawar kashe kuɗi kuma kiyaye daidaito a harkokin karatu."
+      "prediction": "A yau, tanadin iyali da kudaden shiga suna ba da goyon baya mai dorewa, wanda ke taimaka maka gudanar da harkokin aikinka na yau da kullum yadda ya kamata. Duk da haka, ka tabbatar maganganunka sun fito fil পর্যবেক্ষ daidaita kokarinka. Ka ba da kulawa ta musamman ga zaman lafiyar gidanka, da harkokin hadin gwiwa, da kashe kudi, tare da lura sosai da kasafin kudinka da shawarwarin da suka shafi dangantaka ta kusa."
     },
     {
       "id": "tula",
@@ -97,7 +97,7 @@
         "R",
         "T"
       ],
-      "prediction": "Wata rana ce mai cike da tallafi wacce ke kawo amincewa da kai da kuma samun riba mai kyau ta hanyar abokai da shigar da kuɗi. Aikin yi yana tsaye sosai kuma aikin yau da kullum yana tafiya cikin santsi. Yi hankali da kalaman ka a lamuran iyali kuma ka sa zaman lafiya na gida ya zama abin da ya fi muhimmanci. Ba wa harkokin fasaha da karatu ɗan ƙarin lokaci a yau."
+      "prediction": "Wannan rana ce ta samun kudi da ci gaba a fannin aiki, tare da taimakon Mars da Jupiter wajen bunkasa ribar ku. Zance da kuma harkokin yau da kullum na tafiya da kyau, amma ku kiyaye al'amuran gidaje su kasance masu sauki kuma ku ba wa ayyukan fasaha karin hakuri a yau."
     },
     {
       "id": "vrishchik",
@@ -109,7 +109,7 @@
         "N",
         "Y"
       ],
-      "prediction": "Tafiyar aiki a hankali tana sa matsin lamba ya zama mai sauƙi a yau. Yi matuƙar kula da lafiyar jikinka kuma kiyaye zaman lafiya a gidanka. Ƙwazo da jajircewa suna kawo sakamako a fannin sadarwa, yayin da kulawa da kuɗi ke taimakawa wajen daidaita kashe-kuɗi. Ba wa karatunka da ayyukan fasaha haƙuri yayin da al'amura ke tafiya a hankali."
+      "prediction": "Wannan rana ce da ke buƙatar haƙuri a wurin aiki, kuɗi, da al'amuran gida. Jarumtarka da sadarwarka na nan daram don gajerun ayyuka, yayin da hutawa ko sarrafa kashe kuɗi ke kawo sauƙi. Ka kasance mai natsuwa tare da iyali, shawarwarin sana'a, da lafiyarka, tare da guje wa yanke shawara cikin gaggawa."
     },
     {
       "id": "dhanu",
@@ -122,7 +122,7 @@
         "Dh",
         "F"
       ],
-      "prediction": "Jarumtakarka da sadarwarka za su kawo babban goyon baya ga gajerun tafiye-tafiye da kokari a yau, tare da taimakon Jupiter kan manyan ilimi da dogayen tafiye-tafiye. Samun kudi zai yi kyau ta hanyar Venus. Duk da haka, kula da maganarka kuma ka sarrafa kashe kudi da kyau. Rayuwar gida da lamuran dukiya na bukatar karin hakuri yayin da kake fuskantar kananan jinkiri."
+      "prediction": "Tsare-tsare masu kyau na taimakawa wajen daidaita buƙatu masu cin karo da juna a yau. Duk da cewa kuzarin kanka da al'amuran gida na buƙatar haƙuri, amma jarumtakarka tana nan daram don gajerun ayyuka da sadarwa. Ana ba da shawarar kulawa da kuɗi a cikin tanadi, duk da haka samun riba ta wurin abokai da shiriya daga nesa na kawo kwanciyar hankali da yamma."
     },
     {
       "id": "makar",
@@ -134,7 +134,7 @@
         "Kh",
         "J"
       ],
-      "prediction": "Yau tana buƙatar nutsuwa a al'amuran kanka da magana. Ka yi hankali da yadda kake tattaunawa da iyalanka da abokan kasuwanci. Yayin da ake buƙatar hankali wajen fuskantar matsalolin aiki, jarumtakarka tana da ƙarfi kuma samun kuɗi zai yi kyau ta hanyar ƙoƙari. Mayar da hankali ga ayyuka masu amfani kuma ka dogara da ƙudirinka."
+      "prediction": "Ka yi tafiyar natsuwa a yau domin samun jinkiri a wajen aiki da kuma bukatar kula da kashe kudade da hankali. Yi amfani da jaruntakarka da basirar magana don gudanar da al'amura yadda ya kamata, yayin da kokari ke kawo goyon baya ta hanyar abokan hulɗarka. Ka huta ka kula da lafiyarka."
     },
     {
       "id": "kumbh",
@@ -147,7 +147,7 @@
         "S",
         "Sh"
       ],
-      "prediction": "Yanayin rayuwarka da kuzarinka na da haske a yau, suna kawo waɗatar goyon baya a cikin aikinka da kuma harkokinka na yau da kullum. Al'amuran sana'a da tafiye-tafiye masu nisa na da alamar alheri. Duk da haka, ka riƙe kuɗadanka da kyau kuma ka kula da maganarka. Hulɗar kasuwanci da abokan tarayya na buƙatar haƙuri, sannan yana da kyau ka kula da kashe kuɗi marasa amfani."
+      "prediction": "Wani rana mai cike da tallafi yana kawo kyakkyawan kuzari ga aikinka, da ayyukan yau da kullum, da kuma kwarin gwiwarka yayin da yanayin tunaninka yake da haske. Batutuwan kuɗi da magana suna buƙatar ƙarin kulawa, kuma haɗin gwiwa na buƙatar haƙuri domin daidaita ra'ayoyi daban-daban. Riba da alaƙa masu taimako na nan da ƙarfi, suna taimaka maka wucewa cikin yanke shawara na yau da kullum da sauƙi."
     },
     {
       "id": "meen",
@@ -161,7 +161,7 @@
         "Z",
         "Th"
       ],
-      "prediction": "Yau tana buƙatar haƙuri da kuzarinka da yanayin ranka yayin da Saturn ke tasiri a kanka. Ayyukan yau da kullum da lamuran da suka shafi sabawa suna samun cikakken goyon baya, wanda ke taimaka maka fuskantar gasar wurin aiki sosai. Yi taka-tsantsan da kashe kuɗi kuma ka mai da hankali kan samun riba ta hanyar abokan hulɗarka. Ka huta sosai kuma ka yi ayyukanka a hankali."
+      "prediction": "Ci gaba mai ɗorewa a wurin aiki da kudaden shiga masu ƙarfi na sa ranar ku ta ci gaba duk da ƙananan rikice-rikice. Mayar da hankalin ku kan ayyukan yau da kullun yayin da kuke kula da kashe kuɗi. Ba da fifiko ga hutawa don daidaita ƙarfin ku yayin da kuke fuskantar abubuwan yau."
     }
   ]
 }

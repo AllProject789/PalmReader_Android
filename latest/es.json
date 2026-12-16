@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "system": "vedic-moon-sign",
   "zodiac": "sidereal",
   "ayanamsa": "Lahiri (Chitrapaksha)",
@@ -9,7 +9,7 @@
   "language_name": "Spanish",
   "rtl": false,
   "translated_from": "en",
-  "generated_at": "2026-12-15T18:57:51Z",
+  "generated_at": "2026-12-16T18:54:28Z",
   "rashis": [
     {
       "id": "mesh",
@@ -22,7 +22,7 @@
         "L",
         "E"
       ],
-      "prediction": "Los beneficios financieros y el círculo social brindan un gran apoyo hoy, junto con un progreso constante en el ámbito laboral. Los hijos y las actividades creativas se benefician de una sabia orientación, aunque los asuntos domésticos y las asociaciones requieren paciencia. Mantén un ritmo constante con los gastos y los imprevistos, confiando en tu progreso firme."
+      "prediction": "Las ganancias constantes y una sólida posición laboral iluminan tu día, trayendo noticias favorables sobre ingresos y progreso profesional. Los hijos y los estudios también reciben orientación útil. Sin embargo, mantén un enfoque medurado con los asuntos domésticos, las asociaciones compartidas y los gastos. Una rutina tranquila y flexible mantiene todo avanzando sin problemas."
     },
     {
       "id": "vrishabh",
@@ -35,7 +35,7 @@
         "V",
         "U"
       ],
-      "prediction": "Un día mixto trae un fuerte apoyo para tus esfuerzos profesionales, tu estatus y tus ganancias financieras mediante ingresos constantes. Confía en tu valor para los viajes cortos y la comunicación. Sin embargo, mantén los asuntos familiares, las decisiones inmobiliarias y las sociedades comerciales con los pies en la tierra, evitando movimientos apresurados."
+      "prediction": "Tu carrera y reputación profesional brillan intensamente hoy, respaldadas por ingresos sólidos y un esfuerzo constante en tus tareas diarias. Sin embargo, los asuntos domésticos y la paz familiar requieren paciencia, y es mejor evitar decisiones apresuradas sobre propiedades o asociaciones. Mantén una comunicación clara y un ritmo constante ante pequeños obstáculos laborales."
     },
     {
       "id": "mithun",
@@ -48,7 +48,7 @@
         "Chh",
         "Gh"
       ],
-      "prediction": "Tu trabajo diario y tus esfuerzos cotidianos reciben un sólido apoyo hoy, ayudándote a manejar tareas competitivas y deberes rutinarios sin problemas. Las actividades creativas, los estudios y las interacciones familiares traen momentos agradables. Sin embargo, vigila bien tus gastos, habla con prudencia y mantén la paciencia en asuntos profesionales y ante pequeños obstáculos repentinos."
+      "prediction": "Tus esfuerzos cotidianos y proyectos creativos reciben un apoyo constante hoy, ayudándote a gestionar las tareas diarias y los desafíos rutinarios con eficacia. Sin embargo, ten cuidado con tus palabras y decisiones financieras, mantén los tratos conjuntos claros y reserva más tiempo para asuntos profesionales, ya que los planes más grandes avanzan a un ritmo más lento."
     },
     {
       "id": "kark",
@@ -60,7 +60,7 @@
         "D",
         "H"
       ],
-      "prediction": "Hoy se requiere paciencia con tu estado de ánimo y planes personales. Si bien los asuntos familiares y los ahorros encuentran un apoyo firme gracias a Júpiter, mantén un enfoque suave en las asociaciones y empresas creativas. El hogar y la paz doméstica ofrecen un refugio acogedor, ayudándote a superar pequeños retrasos sin problemas."
+      "prediction": "El hogar y la vida familiar traen comodidad hoy, con Venus apoyando tu tranquilidad y Júpiter ayudando en tus ahorros y expresión. Sin embargo, maneja la salud personal, las asociaciones y los retrasos repentinos con paciencia. El trabajo diario y las tareas rutinarias marchan bien bajo la influencia constante del Sol, a pesar de las distracciones dispersas."
     },
     {
       "id": "simha",
@@ -72,7 +72,7 @@
         "M",
         "T"
       ],
-      "prediction": "Las asociaciones y los tratos públicos fluyen sin problemas con la Luna en la casa 7. Su trabajo diario y su comunicación se mantienen sólidos, respaldados por posiciones favorables para el esfuerzo y las tareas rutinarias. Sin embargo, controle su temperamento y regule su ritmo con cuidado hoy, ya que los obstáculos repentinos y los niveles de energía personal requieren atención constante."
+      "prediction": "Las asociaciones y el trabajo diario traen un impulso positivo hoy, respaldados por una comunicación fluida y un ambiente hogareño tranquilo. Sin embargo, modera tu energía personal, los asuntos familiares y los gastos financieros. Los retrasos o giros inesperados requieren paciencia, mientras que la concentración constante te ayuda a superar las tareas rutinarias con éxito y sin tensiones innecesarias."
     },
     {
       "id": "kanya",
@@ -85,7 +85,7 @@
         "Th",
         "N"
       ],
-      "prediction": "Los ahorros constantes y las conversaciones familiares traen consuelo hoy, junto con ganancias confiables y un manejo exitoso de las tareas diarias. Sin embargo, mantenga un enfoque tranquilo en las asociaciones comerciales y la comunicación. Cuidado con el aumento de gastos y cuide los proyectos creativos o planes de estudio, manteniendo un ritmo equilibrado en su rutina."
+      "prediction": "Los ahorros familiares y los ingresos brindan un apoyo constante hoy, ayudándote a manejar bien los asuntos laborales diarios. Sin embargo, mantén una comunicación clara y dosifica tus esfuerzos. Presta especial atención a la paz en el hogar, las asociaciones y los gastos, vigilando de cerca tu presupuesto y las decisiones que involucran a tus relaciones cercanas."
     },
     {
       "id": "tula",
@@ -97,7 +97,7 @@
         "R",
         "T"
       ],
-      "prediction": "Un día mayormente favorable trae confianza personal y buenos beneficios a través de amigos y de los ingresos. La carrera se mantiene estable y el trabajo diario marcha sin contratiempos. Cuida tus palabras en los asuntos familiares y mantén la paz en el hogar como prioridad. Dedica un poco más de tiempo hoy a las actividades creativas y de estudio."
+      "prediction": "Un día fuerte para los ingresos y el progreso profesional, con Marte y Júpiter apoyando tus ganancias. Tu comunicación y trabajo diario fluyen sin problemas, pero mantén los asuntos domésticos simples y ten un poco más de paciencia con los proyectos creativos hoy."
     },
     {
       "id": "vrishchik",
@@ -109,7 +109,7 @@
         "N",
         "Y"
       ],
-      "prediction": "Un ritmo constante en el trabajo mantiene la presión manejable hoy. Cuida especialmente tu bienestar personal y mantén la paz en casa. El esfuerzo valiente trae resultados en las comunicaciones, mientras que una gestión cuidadosa ayuda a equilibrar los gastos. Dale paciencia a los estudios y tareas creativas mientras los asuntos se desarrollan lentamente."
+      "prediction": "Un día que pide paciencia en el trabajo, las finanzas y los asuntos del hogar. Tu valor y comunicación se mantienen firmes en tareas breves, y el descanso tranquilo o el control de gastos traen alivio. Mantén la calma con la familia, las decisiones de carrera y tu bienestar personal."
     },
     {
       "id": "dhanu",
@@ -122,7 +122,7 @@
         "Dh",
         "F"
       ],
-      "prediction": "Tu valor y comunicación traen un fuerte apoyo para viajes cortos y esfuerzos hoy, ayudados por la mano firme de Júpiter en estudios superiores y viajes largos. Las ganancias financieras se ven brillantes gracias a Venus. Sin embargo, cuida tus palabras y administra los gastos con cuidado. La vida hogareña y los asuntos de propiedad necesitan paciencia extra mientras navegas pequeños retrasos."
+      "prediction": "Un enfoque constante ayuda a equilibrar demandas hoy. Aunque la energía personal y los asuntos del hogar exigen paciencia, tu valor sigue firme para tareas breves y comunicación. Se aconseja prudencia financiera con los ahorros, pero las ganancias por amigos y la guía solidaria desde lejos brindan un alivio útil al atardecer."
     },
     {
       "id": "makar",
@@ -134,7 +134,7 @@
         "Kh",
         "J"
       ],
-      "prediction": "Hoy se requiere un ritmo constante en los asuntos personales y en el habla. Mantén la comunicación medida con la familia y los socios comerciales. Aunque la carrera y los obstáculos repentinos necesitan una navegación cuidadosa, tu valor es fuerte y las perspectivas de ingresos siguen siendo brillantes mediante el esfuerzo constante."
+      "prediction": "Mantén un ritmo constante hoy, ya que pueden surgir retrasos inesperados en tu trabajo y los gastos requieren una gestión consciente. Apóyate en tu valor personal y en la comunicación para manejar las tareas sin contratiempos, mientras que los esfuerzos constantes atraen apoyo a través de tu red. Tómate un tiempo para descansar y cuidar de tu bienestar."
     },
     {
       "id": "kumbh",
@@ -147,7 +147,7 @@
         "S",
         "Sh"
       ],
-      "prediction": "Tu estado de ánimo y tu energía personal están radiantes hoy, lo que brinda un fuerte apoyo en tu carrera y trabajo diario. Los asuntos profesionales y los viajes largos se ven prometedores. Sin embargo, mantén un firme control sobre tus ahorros y vigila tus palabras. Las asociaciones requieren paciencia y es prudente controlar los gastos innecesarios."
+      "prediction": "Un día mayormente favorable trae buena energía a tu carrera, tareas diarias y confianza personal mientras tu ánimo se mantiene brillante. Los asuntos financieros y la palabra exigen cuidado extra, y las asociaciones compartidas requieren paciencia para equilibrar puntos de vista distintos. Las ganancias y conexiones de apoyo siguen firmes, ayudándote a tomar decisiones rutinarias sin tropiezos."
     },
     {
       "id": "meen",
@@ -161,7 +161,7 @@
         "Z",
         "Th"
       ],
-      "prediction": "Hoy se requiere paciencia con tu energía y estado de ánimo debido a la influencia de Saturno en tu signo. El trabajo diario y los asuntos rutinarios cuentan con un fuerte apoyo, lo que te ayuda a manejar bien la competencia laboral. Vigila de cerca los gastos y céntrate en ganancias constantes a través de tu red de contactos. Descansa adecuadamente y avanza con calma en tus tareas cotidianas."
+      "prediction": "El progreso constante en el trabajo y las ganancias sólidas hacen que tu día avance a pesar de pequeños roces. Centra tu atención en las tareas diarias y los deberes profesionales sin perder de vista los gastos. Prioriza el cuidado personal suave y el descanso para mantener tu energía equilibrada mientras navegas por los ritmos variados de hoy."
     }
   ]
 }

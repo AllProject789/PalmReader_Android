@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-17",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "af",
+  "language_name": "Afrikaans",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-16T18:56:09Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Ram",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Stabiele winste en sterk werkverrigting verhelder jou dag, en bring ondersteunende nuus oor inkomste en loopbaanvooruitgang. Kinders en studies sien ook nuttige leiding. Handhaaf egter 'n gemete benadering tot huishoudelike aangeleenthede, gedeelde vennootskappe en uitgawes. 'n Kalm, buigsame roetine laat alles glad vorentoe beweeg."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Bul",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "Jou loopbaan en professionele reputasie skyn vandag helder, gesteun deur soliede inkomste en volgehoue poging in jou daaglikse take. Binnelandse aangeleenthede en gesinsvrede vereis egter geduld, en dit is die beste om haastige besluite oor eiendom of vennootskappe te vermy. Hou kommunikasie duidelik en handhaaf 'n vasberade tempo deur geringe werkplek-hindernisse."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "Tweeling",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Jou daaglikse pogings en kreatiewe strewes ontvang vandag bestendige steun, wat jou help om roetinetake en -uitdagings doeltreffend te hanteer. Pas egter versigtigheid toe met jou woorde en finansiële besluite, hou gesamentlike transaksies eenvoudig, en gun ekstra tyd vir loopbaansake aangesien groter planne teen 'n stadiger tempo vorder."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Kreef",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "Tuis en gesinslewe bring vandag troos, terwyl Venus jou gemoedsrus ondersteun en Jupiter jou spaargeld en spraak bystaan. Hanteer egter persoonlike gesondheid, vennootskappe en skielike vertragings met geduld. Daaglikse werk en roetinetake verloop goed onder die Son se stande invloed, ten spyte van verspreide afleidings."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Leeu",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "Vennootskappe en daaglikse werk bring vandag positiewe momentum, gesteun deur gladde kommunikasie en 'n vreedsame tuisomgewing. Pas imiddels jou pas aan wat persoonlike energie, gesinsaangeleenthede en finansiële uitgawes betref. Vertragings of onverwagte wendinge vereis geduld, terwyl bestendige fokus jou help om roetinetake suksesvol te navigeer sonder onnodige spanning."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Maagd",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Gesinsbesparings en inkomste bied vandag stewige steun, wat jou help om daaglikse werkgoed goed te hanteer. Hou egter kommunikasie duidelik en pas jou tempo aan. Gee ekstra aandag aan huislike vrede, vennootskappe en uitgawes, en hou jou begroting en besluite oor nou verhoudings dophou."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Weegskaal",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "'n Sterk dag vir inkomste en loopbaanvooruitgang, met Mars en Jupiter wat jou winste steun. Jou kommunikasie en daaglikse werk verloop glad, maar hou huishoudelike aangeleenthede eenvoudig en gee kreatiewe projekte vandag 'n bietjie ekstra geduld."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Skerpioen",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "’n Dag wat geduld vra met werk, finansies en tuisake. Jou moed en kommunikasie bly sterk vir kort take, en stil rus of bestuurde uitgawes bring verligting. Handhaaf ’n kalm benadering met familie, loopbaanbesluite en jou persoonlike welstand, en vermy haastige keuses te midde van bestendige sorg."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Boogskutter",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "’n Gelymatige benadering help vandag om mededingende eise te balanseer. Terwyl persoonlike energie en huishoudelike aangeleenthede geduld verg, bly jou moed sterk vir kort take en kommunikasie. Finansiële omsigtigheid word met spaargeld aanbeveel, maar winste deur vriende en ondersteunende leiding van ver af bring teen die aand nuttige gerusstelling."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Steenbok",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "Handhaaf vandag 'n vasbeslote tempo aangesien onverwagte vertragings in jou werk kan ontstaan en uitgawes bedagsame bestuur vereis. Steun op jou persoonlike moed en kommunikasie om take glad te hanteer, terwyl bestendige pogings steun deur jou netwerk bring. Neem tyd om te rus en te sorg vir jou welstand."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Waterdraer",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "’n Hoofsaaklik ondersteunende dag bring goeie energie vir jou loopbaan, daaglikse take en persoonlijke selfvertroue soos jou gemoed helder bly. Finansiële aangeleenthede en spraak benodig ekstra sorg, en gedeelde vennootskappe vereis geduld om verskillende sienings te balanseer. Winste en ondersteunende konneksies bly sterk, wat jou help om roetinebesluite glad te navigeer."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Visse",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "Stabiele vordering by die werk en soliede winste laat jou dag voortgaan ondanks geringe wrywing. Rig jou fokus op daaglikse take en professionele pligte terwyl jy 'n oog op uitgawes hou. Prioritiseer sagte selfversorging en rus om jou energie gebalanseerd te hou terwyl jy vandag se wisselende ritmes navigeer."
+    }
+  ]
+}
