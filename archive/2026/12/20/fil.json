@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-20",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "fil",
+  "language_name": "Filipino",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-19T18:39:52Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Aries",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Ang iyong mood at personal na enerhiya ay lubos na suportado ngayon, na nagdadala ng matatag na pokus sa iyong karera at mga pag-aaral. Habang magandang umuusad ang mga bagay na propesyonal, panatilihin ang matiyagang diskarte sa mga usapan sa pamilya, mga sosyohan, at pamamahala ng mga gastusin. Balansehin ang mga malikhaing proyekto sa maingat na paghawak sa tahanan at mga paglalakbay."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Taurus",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "Iukol ang iyong tapang sa mga maikling gawain at umasa sa mga kaibigan para sa tuloy-tuloy na kita ngayon, dahil ang mga usapin sa pamilya at sosyohan sa negosyo ay nangangailangan ng labis na pasensya. Bantayan ang iyong mga gastusin at panatilihing kalmado ang takbo sa bahay, na nagbibigay sa iyong sarili ng oras para magpahinga sa gitna ng mga hindi inaasahang pagkaantala."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "Gemini",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Ang suportadong kita at tuloy-tuloy na pakinabang ay nagpapasigla sa iyo ngayon, na sinusuportahan ng maayos na komunikasyon at kaelle-ellem na malikhaing gawain. Bantayang mabuti ang iyong mga ipon, pakikipagsosyo, at komunikasyon sa trabaho. Ang pasensya sa mga pang-araw-araw na gawain at matatag na paghawak sa negosyo ang pinakamainam sa maliliit na pagkaantala."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Cancer",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "Nagbibigay ng tuloy-tuloy na gantimpala ang karera at trabaho ngayon, habang tinutulungan ni Venus na matiyak ang kapayapaan ng isip sa tahanan. Tumutulong si Jupiter sa iyong ipon, bagama't kailangan ng banayad na paghawak sa pananalita ng pamilya. Bantayan ang iyong mood at maingat na hawakan ang mga sosyohan."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Leo",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "Panatilihin ang matatag na takbo ngayon at alagaan ang iyong kalusugan. Ituon ang iyong enerhiya sa mga praktikal na gawain sa bahay at malinaw na pakikipag-usap sa mga nakapaligid sa iyo. Ang mga pagkaantala o hindi inaasahang hadlang ay maaaring mangailangan ng pasensya, ngunit ang tuloy-tuloy na pagsisikap sa araw-araw ay magdadala ng maaasahang pag-unlad."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Virgo",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Kailangan ngayon ang pasensya sa mga pakikipagtulungan, usaping pampamilya, at komunikasyon. Bantayan nang mabuti ang mga gastusin at kapayapaan sa bahay, at iwasan ang padalos-dalos na desisyon sa ari-arian o paglalakbay. Nananatiling matatag ang pasok ng pera at ipon sa pamilya, at nagdadala ng suporta ang mga kaibigan sa kabila ng mga pang-araw-araw na pagkaantala."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Libra",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "Isang maliwanag at matulunging Linggo para sa iyong personal na kalooban at araw-araw na gawain, na may malakas na kita at magandang balita mula sa mga sosyohan. Ang iyong pag-iimpon at pagsisikap sa karera ay maayos na magkakaugnay. Ang mga usapin sa bahay ay maaaring mangailangan ng kaunting dagdag na pasensya, ngunit ang pangkalahatang pagsisikap sa komunikasyon at kita ay magdudulot ng mga kasiya-siyang resulta."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Scorpio",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "Ang iyong tapang at pang-araw-araw na gawain ay makakatanggap ng magandang suporta ngayon, na tumutulong sa iyong pamahalaan ang trabaho at komunikasyon nang epektibo. Gayunpaman, mag-ingat sa iyong personal na mood, pananalita tungkol sa ipon, at mga desisyon sa karera. Panatilihing katamtaman ang mga inaasahan at bigyan ang sarili ng oras para magpahinga."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Sagittarius",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "Ang isang halo-mixed na Linggo ay nangangailangan ng banayad na takbo. Bagama't nagdadala ang Jupiter ng matatag na suporta sa iyong mas mataas na pag-aaral at mga pangmatagalang plano, panatilihing matatag ang iyong kalooban at bantayan ang iyong paggastos. Kailangan ng maingat na paghawak sa mga usapin sa bahay at personal na gastos ngayon, kaya tumuon sa mga tahimik na gawain at pahinga kaysa ipilit ang mabilis na pakinabang."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Capricorn",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "Kailangan ngayon ang pasensya at maingat na pagkilos. Bagama't nagbibigay ng tuloy-tuloy na kita ang iyong mga pagsisikap, nangangailangan ng dagdag na pansin ang iyong mood, mga usapin sa pamilya, at pakikipagsosyo. Panatilihing malinaw ang komunikasyon sa mga kapatid, iwasang magmadali sa mga desisyong propesyonal, at mag-ingat sa mga hindi inaasahang gastusin."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Aquarius",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "Malakas ang iyong enerhiya at komunikasyon ngayon, na nagdudulot ng kapaki-pakinabang na suporta sa karera at araw-araw na gawain. May paborableng galaw sa kita at mga pakinabang, at maganda ang takbo ng paglalakbay o mataas na pag-aaral. Gayunpaman, magingat sa pananalita, pamahalaan nang matalino ang mga gastusin, at lapitan ang mga sosyohan nang may pasensya upang mapanatili ang tuloy-tuloy na pag-unlad."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Pisces",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "Nagdadala ng matatag na suporta ang iyong estado sa karera at mga kita ngayon, na tumutulong upang epektibong pamahalaan ang mga pang-araw-araw na tungkulin sa trabaho. Gayunpaman, bantayan ang iyong pananalita at personal na mood dahil hinihingi ng Saturn at ng Buwan ang pasensya. Maging maingat sa mga transaksyong pinansyal, at umasa sa iyong malakas na pokus sa propesyon upang maayos na malampasan ang mga karaniwang gawain."
+    }
+  ]
+}

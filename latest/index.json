@@ -1,8 +1,8 @@
 {
   "schema_version": 3,
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "system": "vedic-moon-sign",
-  "generated_at": "2026-12-19T14:52:07Z",
+  "generated_at": "2026-12-19T18:50:51Z",
   "base_language": "en",
   "rashis": [
     {
@@ -196,8 +196,8 @@
       "name": "Afrikaans",
       "rtl": false,
       "file": "af.json",
-      "current": true,
-      "updated": true
+      "current": false,
+      "updated": false
     },
     {
       "code": "th",
