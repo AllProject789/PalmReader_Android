@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "system": "vedic-moon-sign",
   "zodiac": "sidereal",
   "ayanamsa": "Lahiri (Chitrapaksha)",
@@ -9,7 +9,7 @@
   "language_name": "Filipino",
   "rtl": false,
   "translated_from": "en",
-  "generated_at": "2026-12-22T18:45:39Z",
+  "generated_at": "2026-12-23T18:43:59Z",
   "rashis": [
     {
       "id": "mesh",
@@ -22,7 +22,7 @@
         "L",
         "E"
       ],
-      "prediction": "Bantayan nang maigi ang iyong mga ipon at kapayapaan sa tahanan ngayon, dahil nangangailangan ng labis na atensyon ang mga gastusin at usaping pampamilya. Nagdudulot ang propesyon ng inaabangang suporta at tuloy-tuloy na pag-unlad. Nakikinabang ang iyong mga malikhaing proyekto at pag-aaral sa magandang gabay, bagamat dapat mong harapin ang mga sosyohan at komunikasyon nang may pasensya."
+      "prediction": "Malakas ang iyong tapang at komunikasyon ngayon, na nagdudulot ng kapaki-pakinabang na suporta sa mga usaping pang-karera. Gayunpaman, panatilihin ang katatagan sa tahanan at maingat na pamahalaan ang mga gastusin. Magbigay ng labis na pansin sa mga sosyohan at malikhaing proyekto, at umasa sa malinaw na komunikasyon upang maayos na malampasan ang anumang pagkakaiba."
     },
     {
       "id": "vrishabh",
@@ -35,7 +35,7 @@
         "V",
         "U"
       ],
-      "prediction": "Matatag ang iyong mood at personal na enerhiya ngayon, na sinusuportahan ng malinaw na komunikasyon at mabuting pagsisikap sa mga pang-araw-araw na gawain. May pangako ang mga kita sa pananalapi at tuloy-tuloy na pasok ng pera. Gayunpaman, panatilihing kalmado ang mga bagay sa tahanan at mga usapin sa ari-arian dahil kailangan ng pasensya sa pamilya. Magbigay ng maingat na atensyon sa mga gawain sa trabaho at mga hindi inaasahang pagkaantala."
+      "prediction": "Mag-ingat sa mga salita ngayon at bantayan ang ipon ng pamilya. Kailangan ng dagdag na pasensya sa mga usaping pantahanan at kapayapaan, habang ang kumpetisyon sa trabaho ay nangangailangan ng mahinahong paghawak. Sa magandang banda, mataas ang iyong tapang para sa mga maikling biyahe, ang matalinong paglutas ng problema ay nagdudulot ng ginhawa, at nananatiling matatag ang kita mula sa mga kaibigan."
     },
     {
       "id": "mithun",
@@ -48,7 +48,7 @@
         "Chh",
         "Gh"
       ],
-      "prediction": "I-kanal ang iyong tapang sa mga kapatid at maikling komunikasyon, kung saan nag-aalok ang Mars ng matatag na suporta kasama ang mga malikhaing gawain at pag-aaral na sinusuportahan ng Venus. Bantayan nang mabuti ang mga ipon, sosyohan sa negosyo, estado sa trabaho, at tumataas na gastusin ngayon. Ang isang may sukat at tahimik na takbo ay tutulong sa iyong harapin ang mga usaping propesyonal at pinansyal nang mas madali."
+      "prediction": "Mananatiling masaya ang iyong personal na mood at pisikal na kalusugan ngayon, na sinusuportahan ng malakas na enerhiya para sa mga maikling biyahe at komunikasyon. Gayunpaman, bantayan ang pananalita at ipon. Magpakita ng pasensya sa mga sosyohan, negosyo, at trabaho, habang ang malikhaing gawain at pag-aaral ay magdudulot ng kapanatagan."
     },
     {
       "id": "kark",
@@ -60,7 +60,7 @@
         "D",
         "H"
       ],
-      "prediction": "Ang suportang planetaryo ay nagdudulot ng mga pakinabang sa pamamagitan ng mga kaibigan at kita ngayon. Maayos ang takbo ng mga usapin sa bahay at pang-araw-araw na trabaho, na may matatag na suporta para sa pananalapi ng pamilya. Gayunpaman, panatilihing matatag ang iyong emosyon, harapin ang mga sosyohan nang may pasensya, at maging maingat sa paglalakbay at mga pangmatagalang plano para sa isang kalmado at balanseng araw."
+      "prediction": "Ang malakas na suporta ni Jupiter ay nagdudulot ng katatagan sa pananalapi ng pamilya at pananalita, habang tinitiyak ni Venus sa tahanan ang kapayapaan ng isip. Maayos na tatakbo ang kompetisyon sa trabaho at araw-araw na gawain dahil sa paborableng posisyon ng araw at mga planeta. Gayunpaman, bantayan ang iyong emosyon at mag-ingat sa mga maliliit na gastusin ngayong araw sa pamamagitan ng pagiging sukat sa mga pasya at pag-iwas sa hindi kinakailangang pakikipagsosyo."
     },
     {
       "id": "simha",
@@ -72,7 +72,7 @@
         "M",
         "T"
       ],
-      "prediction": "Nagdadala ng positibong sigla ang iyong karera at araw-araw na gawain, na sinusuportahan ng malakas na komunikasyon at mga kapaki-pakinabang na maikling biyahe. Gayunpaman, nangangailangan ng mahinahong pag-aalaga ang iyong personal na enerhiya at mood ngayon. Panatilihin ang kalmadong diskarte sa pag-aaral at mga malikhaing gawain, at mag-ingat sa mga mumunting balakid o biglaang pagkaantala sa trabaho."
+      "prediction": "Panatilihin ang matatag na takbo ngayon dahil kailangan ng maingat na pangangasiwa ang iyong mood at pisikal na lakas. Tumuon sa pang-araw-araw na gawain, komunikasyon, at maliliit na pagsisikap kung saan malakas ang suporta. Nagdudulot ng saya ang mga kita at pagkakaibigan, ngunit bantayan ang iyong mga gastusin at iwasan ang padalos-dalos na desisyon."
     },
     {
       "id": "kanya",
@@ -85,7 +85,7 @@
         "Th",
         "N"
       ],
-      "prediction": "Nananatiling matatag ang ipon at pananalita ng pamilya, at nagdadala ng saya ang mga dumarating na kita. Gayunpaman, nangangailangan ng maingat na paghawak ang mga usaping pantahanan at sosyohan sa negosyo ngayon. Bantayan ang tumataas na gastos at bigyang-pansin ang pag-aaral o malikhaing gawain ng mga bata. Tutulong ang pasensya na malampasan nang maayos ang nagbabagong mga pangyayari."
+      "prediction": "Ang isang magkahalong araw ay nagdudulot ng malakas na suporta para sa paglago ng karera at matatag na pananalapi, na tinutulungan ng paborableng kita at pag-iimpok. Gayunpaman, ang mga usapin sa bahay at pakikipagsosyo ay nangangailangan ng pasensya ngayon. Panatilihing kontrolado ang paggastos at maging mahinahon sa mga usapan ng pamilya."
     },
     {
       "id": "tula",
@@ -97,7 +97,7 @@
         "R",
         "T"
       ],
-      "prediction": "Isang araw na lubos na sumusuporta ang nagdadala ng malakas na suporta para sa iyong pang-araw-araw na gawain, estado sa karera, at mga pakinabang sa pananalapi, na tinutulungan ng Jupiter at Mars. Magniningning ang iyong personal na kalooban at itsura. Gayunpaman, mag-ingat sa mga mumunting sagabal sa komunikasyon, mga pampawala ng pokus sa pamilya, at mga biglaang pagkaantala ngayon, kaya panatilihing flexible ang iyong iskedyul at maghinay-hinay."
+      "prediction": "Nananatiling mataas ang kumpiyansa at nagniningning ang iyong presensya ngayon. Darating ang mga pakinabang sa pamamagitan ng masigasig na gawain at matatag na suporta mula sa mga kaibigan, habang maayos na umuusad ang mga propesyonal na usapin. Panatilihing malinaw ang komunikasyon, dahil maaaring mangailangan ng dagdag na pansin ang mga papeles o mensahe. Nangangailangan ng pasensya ang mga usapin sa bahay, at nakikinabang sa matatag at maingat na takbo ang mga gawain sa trabaho."
     },
     {
       "id": "vrishchik",
@@ -109,7 +109,7 @@
         "N",
         "Y"
       ],
-      "prediction": "Ang isang halo-halong araw ay nagdudulot ng kapaki-pakinabang na suporta para sa mga pakikipagtulungan at pang-araw-araw na komunikasyon, habang ang iyong pananalapi at mga usaping pampamilya ay nangangailangan ng maingat na paghawak. Ang mga proyekto sa trabaho at propesyonal na mga desisyon ay nangangailangan ng pasensya habang dumarating ang mabibigat na responsibilidad, ngunit ang mahusay na pamamahala sa mga gastusin at matatag na pagsisikap ay tutulong sa iyo na malampasan ang mga pagbabago nang maayos."
+      "prediction": "Kailangan ngayon ng matatag na hakbang sa iyong karera at pampamilyang usapin dahil maaaring may lumitaw na hindi inaasahang pagkaantala o pagbabago. Panatilihing malinaw ang komunikasyon at bantayan nang mabuti ang iyong mga gastusin. Habang nangangailangan ng pansin ang propesyonal na larawan at ipon, magdadala naman ng positibong galaw ang iyong personal na pagsusika at maiikling paglalakbay. Isa-isahin ang mga hakbang."
     },
     {
       "id": "dhanu",
@@ -122,7 +122,7 @@
         "Dh",
         "F"
       ],
-      "prediction": "Kailangan ng dagdag na atensiyon ang iyong mood at itsura ngayon. Panatilihin ang kalmadong pananaw sa pananalapi ng pamilya at mga usapin sa bahay. May magandang suporta para sa araw-araw na gawain at trabaho, at pabor ang mga kita sa pamamagitan ng mga kaibigan. Magtiwala sa tuloy-tuloy na pag-usad habang hinaharap ang mga biglaang balakid nang may pasensya."
+      "prediction": "Maayos ang takbo ng mga sosyohan at transaksyon sa publiko, na sinusuportahan ng magandang kita at pakinabang. Gayunpaman, maghinay-hinay sa personal na enerhiya, pananalita ng pamilya, at kapayapaan sa tahanan. Panatilihing kalmado ang mga ugnayan sa bahay at mag-ingat sa iyong araw-araw na gawain ngayong araw."
     },
     {
       "id": "makar",
@@ -134,7 +134,7 @@
         "Kh",
         "J"
       ],
-      "prediction": "Nagbibigay si Saturn ng matatag na lakas ng loob at maayos na komunikasyon ngayon, na tumutulong sa iyong hawakan nang mahusay ang maiikling gawain. Gayunpaman, panatilihin ang mahinahong takbo sa mga tungkulin sa propesyon at personal na pakikipagtulungan, dahil ang mga hindi inaasahang balakid at tumataas na gastusin ay nangangailangan ng pasensya. Bigyan ang iyong sarili ng sapat na pahinga, bantayan ang iyong mood, at iwasang magmadali sa mga importanteng desisyon."
+      "prediction": "Ang araw na ito ay nangangailangan ng pasensya at tuloy-tuloy na kilos. Sinusuportahan ng Saturn ang iyong komunikasyon at mga maikling biyahe, habang ang mga pang-araw-araw na gawain ay maayos na nahaharap. Panatilihin ang kalmado tungkol sa mga sosyohan, gastusin, at biglaang pagkaantala sa trabaho. Unahin ang pahinga at iwasang magmadali sa mga desisyon sa karera."
     },
     {
       "id": "kumbh",
@@ -147,7 +147,7 @@
         "S",
         "Sh"
       ],
-      "prediction": "Nagdadala ng saya ang kita at ugnayang panlipunan ngayon, na sinusuportahan ng mga paborableng biyaya ng planeta. Kailangan ng maingat na paghawak sa mga pakikipagsosyo at pang-araw-araw na gawain kasama ang mga usaping pantahanan. Bantayan ang mga gastusin at mag-ingat sa mga salita sa pamilya, dahil tinitiyak ng balanseng diskarte ang maayos na araw."
+      "prediction": "Kailangan ngayon ng pasensya sa usaping pinansyal at pananalita ng pamilya, pati na rin ng pag-iingat sa malikhaing gawain at personal na desisyon. Nakikinabang ang mga propesyonal na pakikipagtulungan sa matatag na impluwensya ni Jupiter. May darating na kita mula sa lipunan at mga gawain sa trabaho, bagama't nakatutulong ang pagbabantay sa mga gastusin upang mapanatili ang balanse."
     },
     {
       "id": "meen",
@@ -161,7 +161,7 @@
         "Z",
         "Th"
       ],
-      "prediction": "Ang malakas na pagsulong sa karera ay sinusuportahan ng Araw at Mercury, habang ang mga tagumpay sa pananalapi ay nakatatanggap ng tulong. Ang iyong araw-araw na trabaho at gawain ay maayos na tumatakbo sa kabila ng pangangailangang mag-pasyensya sa kalusugan at emosyon. Ang komunikasyon at maikling pagsisikap ay nagdudulot ng positibong resulta, bagama't ang mga malikhaing gawain ay nangangailangan ng pasensya ngayon."
+      "prediction": "Nagdadala ang karera ng malakas na suporta na may pagkilala at magandang katayuan sa trabaho, kasama ang tuloy-tuloy na kita. Panatilihin ang matatag na takbo sa tahanan at alagaan ang personal na kalusugan, dahil kailangan ang pasensya ngayon. Madaling mapangasiwaan ang mga pang-araw-araw na gawain sa pamamagitan ng pokus."
     }
   ]
 }

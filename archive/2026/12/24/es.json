@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-24",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "es",
+  "language_name": "Spanish",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-23T18:55:05Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Aries",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Tu valor y comunicación son fuertes hoy, trayendo un apoyo útil en asuntos profesionales. Sin embargo, mantén la estabilidad en el hogar y administra los gastos con cuidado. Presta atención adicional a las asociaciones y proyectos creativos, confiando en una comunicación clara para superar cualquier diferencia mediante un enfoque equilibrado y paciente."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Tauro",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "Cuida tus palabras hoy y vigila bien los ahorros familiares. Los asuntos domésticos y la paz en el hogar exigen paciencia adicional, y la competencia laboral requiere un manejo firme. Por el lado positivo, tu valentía es alta para viajes cortos, la resolución inteligente de problemas trae alivio y los ingresos del círculo social se mantienen fuertes."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "Géminis",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Tu estado de ánimo personal y bienestar físico se mantienen radiantes hoy, respaldados por una gran energía para viajes cortos y comunicación. Sin embargo, vigila de cerca tus palabras y tus ahorros. Ejercita la paciencia en las asociaciones, los negocios y el ámbito laboral, mientras que las actividades creativas y los estudios traen un consuelo bienvenido."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Cáncer",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "El fuerte apoyo de Júpiter trae estabilidad a las finanzas familiares y a la expresión, mientras que Venus en el hogar asegura paz mental. La competencia laboral y las rutinas diarias marchan sin problemas gracias a alineaciones favorables. Sin embargo, cuida tu ánimo y vigila los gastos menores hoy tomando decisiones medidas."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Leo",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "Mantén un ritmo constante hoy, ya que tu estado de ánimo y tu energía física necesitan un manejo cuidadoso. Céntrate en las tareas diarias, la comunicación y los pequeños esfuerzos donde el apoyo es fuerte. Las ganancias y las amistades traen alegría, pero vigila tus gastos y evita decisiones apresuradas en asuntos creativos o personales."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Virgo",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Un día mixto trae un fuerte apoyo para el crecimiento profesional y finanzas estables, ayudado por ganancias y ahorros favorables. Sin embargo, los asuntos familiares y las asociaciones requieren paciencia hoy. Mantén los gastos bajo control y guía las conversaciones familiares con calma para mantener la tranquilidad en medio de horarios cambiantes."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Libra",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "La confianza se mantiene alta y tu presencia personal brilla hoy. Llegan ganancias mediante el trabajo constante y el apoyo sólido de amigos, mientras los asuntos profesionales avanzan bien. Mantén la comunicación clara, ya que el papeleo o los mensajes pueden requerir atención extra. Los asuntos del hogar piden paciencia y las rutinas laborales se benefician de un ritmo constante y cuidadoso."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Escorpio",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "Hoy se requiere un ritmo constante en tu carrera y asuntos familiares, ya que pueden surgir retrasos o cambios inesperados. Mantén la comunicación clara y vigila de cerca tus gastos. Si bien el ámbito profesional y los ahorros exigen atención cuidadosa, tus esfuerzos personales y los viajes cortos traen movimiento positivo. Ve paso a paso."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Sagitario",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "Las asociaciones y los tratos públicos fluyen sin problemas, respaldados por un apoyo favorable para los ingresos y las ganancias. Sin embargo, modera tu energía personal, las palabras en la familia y la paz doméstica. Mantén las interacciones estables en casa y cuida tu rutina hoy."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Capricornio",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "Hoy se requiere paciencia y un ritmo constante. Saturno favorece tu comunicación y los viajes cortos, mientras que las tareas diarias y los desafíos rutinarios se manejan bien. Mantén la calma ante las asociaciones, los gastos y los retrasos imprevistos en el trabajo. Prioriza el descanso, cuida tu bienestar personal y evita apresurar decisiones importantes de carrera o negocios hoy."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Acuario",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "Los asuntos financieros y el tono familiar exigen paciencia hoy, junto con cuidado en las actividades creativas y decisiones personales. Las asociaciones profesionales se benefician de la influencia estabilizadora de Júpiter. Las ganancias llegan a través del círculo social y las tareas laborales, aunque vigilar los gastos ayuda a mantener el equilibrio en la rutina diaria."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Piscis",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "La carrera profesional trae un fuerte apoyo con reconocimiento y buena posición en el trabajo, junto con ganancias e ingresos estables. Mantén un ritmo constante en el hogar y cuida tu bienestar personal, ya que hoy se necesita paciencia. Las tareas diarias y los desafíos prácticos se manejan con concentración, dejando espacio para una solución tranquila."
+    }
+  ]
+}
