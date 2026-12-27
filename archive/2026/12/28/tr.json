@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2026-12-28",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "tr",
+  "language_name": "Turkish",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2026-12-27T18:56:19Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "Koç",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "Bugün Jüpiter'in olumlu konumu sayesinde kariyer ve yaratıcı projeler için istikrarlı bir destek var. Ancak ev meselelerine, seyahat planlarına, ortaklıklara ve harcamalara fazladan özen gösterin. Rutinlerinizi basit tutun, aile içindeki huzuru sabırla yönetin ve gün boyunca kararlarınızı dikkatli bir tempoda alın."
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "Boğa",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "Evde sakin bir yaklaşım sergileyin ve ufak iş yeri engellerine veya günlük gecikmelere karşı dikkatli olun. Cesaretiniz ve iletişiminiz kısa işler için güçlü kalıyor ve istikrarlı gelir beklentileri elverişli olmaya devam ediyor. Çabalarınızı günlük meselelere odaklayın, bugün ev alanlarına ve kişisel sağlığa biraz daha fazla özen gösterin."
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "İkizler",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "Cesaretiniz ve iletişim becerileriniz bugün güçlü; çabalarınız ile yaratıcı uğraşlarınız uygun bir enerjiyle destekleniyor. Ancak birikimleriniz ve konuşmalarınız konusunda temkinli olun. Rutin kararlar alırken iş ortaklıkları, günlük iş durumu ve beklenmedik gecikmelerle başa çıkmak ekstra özen ve sabır gerektiriyor."
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "Yengeç",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "Jüpiter istikrarlı finansal destek ve birikim rehberliği sunarken, Venüs evde huzuru ve mülk rahatlığını güvence altına alıyor. Günlük işler rakiplere karşı sorunsuz ilerliyor, ancak ruh halinizi kontrol altında tutun ve ortaklıkları dikkatli yönetin. Dürtüsel harcamalardan kaçının ve sakin aile anlarının bugün kişisel dengenizi yeniden kurmasına izin verin."
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "Aslan",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "Ay burcunuzdayken kişisel duruşunuz güçlü ancak Mars ve duran bir Jüpiter enerjinizi ölçülü kullanmanızı ve ruh halinizi dengede tutmanızı istiyor. Venüs kısa iletişimleri ve çabayı desteklerken, Rahu günlük işlerin sorunsuzca yürütülmesine yardım ediyor; yaratıcı projeler ise ekstra sabır gerektiriyor."
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "Başak",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "Bugün adımlarınızı dikkatli atmanız gerekiyor. Venüs birikimleri ve aile uyumunu desteklerken, Merkür ev işlerine ve Ketu sayesinde elde edilen kazançlara yardımcı oluyor; ancak artan masraflara ve seyahat baskılarına karşı dikkatli olmalısınız. İş ortaklıklarını dengede tutun ve dinlenmek için kendinize yeterli zaman ayırın."
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "Terazi",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "Çoğunlukla destekleyici bir gün, istikrarlı bir özgüven ve güçlü kazançlar getiriyor. Kişisel enerjiniz parlak ve kariyer meseleleri sağlam bir temelde duruyor. Gelir ve dostluklar faydalı bir ivme kazanıyor. İletişimi net tutun ve evrakları iki kez kontrol edin, günlük işleri yönetirken evle ilgili konular sakin ve sabırlı bir yaklaşımdan fayda görür."
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "Akrep",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "Pazartesi günü iş ve finans konularında karışık bir odaklanma getiriyor. Ay, aktif görevlerin yanı sıra kariyer çabalarını da destekliyor, ancak profesyonel sorumluluklarda temkinli olmak önem taşıyor. Aile bütçesine ve birikim konuşmalarına dikkatle yaklaşın. Kısa iletişimler sorunsuz ilerlerken, yaratıcı projeler ve uzun vadeli planlar istikrarlı ve acele etmeyen bir yaklaşımdan fayda sağlıyor."
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "Yay",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "Bugün ruh halinize ve dış görünümünüze ekstra özen göstermelisiniz; finans ve aile konularında konuşmalarınızı ölçülü tutmanız en iyisidir. Ev yaşamı sabır gerektiriyor. Bununla birlikte, arkadaşlardan veya gelir kaynaklarından elde edilecek kazançlar umut vadediyor; Jüpiter ise yüksek öğrenim, uzun yolculuklar ve inanç konularında istikrarlı bir destek sağlıyor."
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "Oğlak",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "Beklenmeyen gecikmeler ve dalgalı ruh halleri ekstra sabır gerektirdiğinden bugün istikrarlı bir tempo tutturun; özellikle ortaklıklarda ve iş konularında. Satürn'ün sağlam konumu; kendi pratik çabalarınız, kısa seyahatleriniz ve net iletişiminiz aracılığıyla güçlü bir destek sağlıyor. Masraflarınızı ve kişisel sağlığınızı kontrol altında tutarken günlük işleri metodik bir şekilde ele almaya odaklanın."
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "Kova",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "Ortaklıklarda ve iş ilişkilerinde bugün iyi destek, kazançlar ve yerine gelen dileklerle birlikte geliyor. Ev masraflarına dikkat edin ve aile konularında sözlerinize özen gösterin. Günlük işler istikrarlı bir çabayla sorunsuzca ilerliyor; şans, uzun yolculukları ve yüksek öğrenimi destekliyor."
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "Balık",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "Kariyeriniz güçlü bir destekle tanınma ve işte istikrarlı bir ilerleme getiriyor. Maddi kazançlar sorunsuzca akarken günlük işler ve rutin zorluklar başarıyla yönetiliyor. Ancak bugün kişisel sağlığınız ve ruh haliniz konusunda istikrarlı bir tempoyu koruyun, eğitim ve yaratıcı uğraşlarla ilgili konulara özen gösterin."
+    }
+  ]
+}
