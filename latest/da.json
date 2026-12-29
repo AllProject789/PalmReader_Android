@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "system": "vedic-moon-sign",
   "zodiac": "sidereal",
   "ayanamsa": "Lahiri (Chitrapaksha)",
@@ -9,7 +9,7 @@
   "language_name": "Danish",
   "rtl": false,
   "translated_from": "en",
-  "generated_at": "2026-12-28T18:53:23Z",
+  "generated_at": "2026-12-29T18:55:59Z",
   "rashis": [
     {
       "id": "mesh",
@@ -22,7 +22,7 @@
         "L",
         "E"
       ],
-      "prediction": "Karrieren bringer et positivt fokus i dag med en stabil professionel position. Personlige beslutninger omkring hjem, partnerskaber og kreative projekter kræver dog omhyggelig opmærksomhed for at bevare roen i sindet. Hold økonomien afmålt, og undgå at haste ind i langdistanceplaner."
+      "prediction": "Håndter arbejdspladsens opgaver med fast fokus og klar hverdagens pligter godt i dag. Karrierespørgsmål viser stabilitet, og du kan med succes navigere i den daglige konkurrence. Hold dog øje husfreden og giv ekstra opmærksomhed på økonomisk tilbageholdenhed med udgifterne. Partnerskaber drager fordel af en tålmodig og afmålt tilgang."
     },
     {
       "id": "vrishabh",
@@ -35,7 +35,7 @@
         "V",
         "U"
       ],
-      "prediction": "Hjemlige forhold og ro i sindet kræver ekstra tålmodighed i dag, da tunge planetariske påvirkninger hviler på din hjemmesektor. Hold din daglige rutine stabil på arbejdet. Heldigvis forbliver dit personlige mod stærkt, kort kommunikation er effektiv, og en stabil indkomst via venner eller ældre forbindelser holder din økonomi stabil."
+      "prediction": "Dit mod og din kommunikation giver stærke resultater i dag sammen med stabil indkomst og gevinster gennem venner. Huslige anliggender og husfred kræver dog ekstra omhu, og uventede forsinkelser kan opstå. Hold kreative opgaver fleksible, og støt dig til din beslutsomheid for at klare det rutinerede arbejde uden at forhaste vigtige beslutninger."
     },
     {
       "id": "mithun",
@@ -48,7 +48,7 @@
         "Chh",
         "Gh"
       ],
-      "prediction": "Dit mod og din kommunikation giver stærke resultater i daglige gøremål og kortere rejser. Kreative projekter og studier får også et godt skub fremad. Udvis dog forsigtighed med din tale og opsparing. Hold partnerskaber stabile, vær opmærksom på forsinkelser, og håndter professionelle anliggender med tålmodighed, mens du navigerer gennem dagens blandede tempo."
+      "prediction": "I dag kræves der omhu med økonomi, huslige anliggender ogビジネスparter. Hold tonen dæmpet i familien, og afsæt ekstra tid til arbejdsopgaver. På den positive side bringer din personlige indsats, kreative projekter og forbindelser med søskende positiv energi og støtte gennem dagens rutine."
     },
     {
       "id": "kark",
@@ -60,7 +60,7 @@
         "D",
         "H"
       ],
-      "prediction": "Hold godt øje med dit humør og din opsparing i dag, da familiedrøftelser og økonomiske anliggender kræver en fast hånd. På den positive side er husfreden derhjemme godt støttet af Venus, og arbejdsopgaver eller konkurrenceprægede rutiner vil forløbe glat. Tag partnerskaber langsomt og giv dig selv tid til at hvile."
+      "prediction": "En støttende dag opmuntrer til faste bestræbelser og klar kommunikation. Jupiter hjælper med dine opsparinger og familieanliggender, mens husfreden derhjemme forbliver stærk. Dagligt arbejde og professionel konkurrence håndteres godt. Bevar en rolig tilgang til partnerskaber, og giv dig selv tid til at hvile sindet."
     },
     {
       "id": "simha",
@@ -72,7 +72,7 @@
         "M",
         "T"
       ],
-      "prediction": "Din dag bringer en blandet start. Da din personlige energi er høj, føles dit humør og din tilstedeværelse stærk, men hold et jævnt tempo for at undgå gniderier. Korte rejser og daglige opgaver forløber glat, mens kreative projekter og børns anliggender kræver ekstra tålmodighed i dag. Håndter papirarbejde omhyggeligt, hold øje med udgifterne, og bevar en stabil tilgang ved uventede forsinkelser."
+      "prediction": "Pas på dit humør og energiniveau i dag, og hold kommunikation med familien klar og afmålt. Rutineopgaver og dagligt arbejde forløber glat med støttende indsats, men tag dig god tid med økonomiske anliggender og kreative projekter. Hold tingene stabile og undgå at forhaste dig gennem uventede forsinkelser."
     },
     {
       "id": "kanya",
@@ -85,7 +85,7 @@
         "Th",
         "N"
       ],
-      "prediction": "Hold øje met udgifterne og bevar en rolig tilgang derhjemme i dag, da stærke planetariske påvirkninger kalder på hvile og omhyggelig budgettering. På den positive side forbliver familieopsparingerne stabile, og stabil kommunikation bringer støtte. Udvis ekstra tålmodighed i partnerskaber, mens du stoler på, at venner hjælper din støt fremgang."
+      "prediction": "En blandet dag bringer god personlig energi og stabile opsparinger samt støttende gevinster og huslige anliggender. Hold dog godt fast i husfreden, partnerskaber og opmærksomt forbrug. Giv børns anliggender og kreative sysler ekstra tålmodighed i dag, så din naturlige ro kan guide dig igennem de daglige valg."
     },
     {
       "id": "tula",
@@ -97,7 +97,7 @@
         "R",
         "T"
       ],
-      "prediction": "Din personlige udstråling og daglige arbejde forløber glat i dag, med stærk støtte til indkomst, gevinster og karriereomdømme. Fokusér din energi på faglige opgaver og sociale forbindelser. Hold kommunikation klar og stabil, og giv dit hjem og din sjælefred lidt ekstra tålmodighed og omsorg, mens du navigerer gennem dagen."
+      "prediction": "Du starter dagen med stærk personlig udstråling og jævn energi til karriere og daglige opgaver. Jupiter og Mars bringer gevinster og økonomisk støtte, mens Saturn hjælper dig med at håndtere konkurrence på arbejdspladsen godt. Hold kommunikationen klar og pas på huslige afledningers eller uventede udgifter, som dagen skrider frem."
     },
     {
       "id": "vrishchik",
@@ -109,7 +109,7 @@
         "N",
         "Y"
       ],
-      "prediction": "En blandet dag venter, hvor opmærksomheden rettes mod karriere og økonomi. Professionelle bestræbelser kræver omhu side om side med arbejdsopgaver, mens klog kommunikation hjælper i pengesager og opsparing. Hold samtaler med familien afmålte. Korte rejser og daglige opgaver forløber glat, og bevidst planlægning hjælper med at styre udgifterne langt ind i aftenen."
+      "prediction": "En blandet dag bringer gevinster fra dit netværk og nyttige opsparinger, bakket op af stabil kommunikation og formålstjenlige korte rejser. Sæt dog tempoet ned på arbejdspladsen og håndter familieøkonomien med omhu, så du undgår forhastede beslutninger om investeringer. Hold forventningerne jordnære i kreative og langsigtede anliggender, mens du hviler dig tilstrækkeligt."
     },
     {
       "id": "dhanu",
@@ -122,7 +122,7 @@
         "Dh",
         "F"
       ],
-      "prediction": "I dag bringer en blanding af støtte og tålmodighed. Indkomst og gevinster tilgodeses af Jupiters stærke opbakning til læring og tro, men dit humør, hjemlige forhold og tale kræver ekstra omhu. Hold samtaler milde, og undgå at forhaste beslutninger om ejendom eller økonomi, mens du navigerer gennem dagen."
+      "prediction": "I dag bringer en blanding af stærk professionel støtte og behov for personlig omsorg. Karriere og indkomst ser positiv fremgang med gunstig opbakning, og dine langsigtede planer finder støtte. Tag dog personlige anliggender, familiedrøgsmål og derhjemme i dit eget tempo. Hold en fast rutine og fokuser på klar kommunikation dagen igennem."
     },
     {
       "id": "makar",
@@ -134,7 +134,7 @@
         "Kh",
         "J"
       ],
-      "prediction": "I dag kræves tålmodighed og et stabilt tempo. Saturn støtter din kommunikation og korte indsats, så du kan klare rutineopgaver. Der kan dog opstå pludselige forhindringer, og udgifter kræver omhyggelig håndtering. Giv partnerskaber og personligt velvære ekstra opmærksomhed, og bevar en rolig tilgang ved mindre forsinkelser på arbejdet og i daglige gøremål."
+      "prediction": "En dag der kræver tålmodighed og omhyggeligt tempo. Selvom din personlige energi og dine partnerskaber har brug for nænsom håndtering, styrker Saturns stabile støtte dit mod til daglige opgaver og kommunikation. Hold udgifterne i skak, undgå forhastede beslutninger på arbejdet, og fokuser på stabil indsats frem for at skynde på resultaterne i dag."
     },
     {
       "id": "kumbh",
@@ -147,7 +147,7 @@
         "S",
         "Sh"
       ],
-      "prediction": "En overvejende støttende dag bringer gevinster fra venskaber og støt fremgang i det daglige arbejde samt held i større foretagender. Partnerskaber kræver en afmålt tilgang for at holde tingene glatte, og økonomien kalder på omhyggelig håndtering af opsparing og tale. Hold øje med udgifterne, når aftenen nærmer sig."
+      "prediction": "Økonomiske anliggender og familieinteraktioner kræver forsigtig håndtering i dag, og du kan opleve mindre forsinkelser eller pludselige skift. Stærke gevinster fra indtægtskilder og gunstig held støtter dog dine bestræbelser. Partnerskaber og daglige rutiner har gavn af stabil omhu, hvilket hjælper dig med at håndtere konkurrence på arbejdspladsen og sociale forbindelser produktivt."
     },
     {
       "id": "meen",
@@ -161,7 +161,7 @@
         "Z",
         "Th"
       ],
-      "prediction": "Karrieren bringer stærk støtte med anerkendelse og jævn fremgang i dag. Daglige opgaver og konkurrence håndteres godt gennem aktiv indsats. Hold øje i med det personlige velbefindende og pas på dig selv ved humørsvingninger. Økonomiske gevinster flyder fint, selvom kreative projekter eller studier kræver tålmodighed og omhu."
+      "prediction": "Karrieren bringer stærk fremgang i dag med solid støtte på arbejdet samt gode gevinster og indtægter. Partnerskaber og samarbejder forløber glat. Tag det roligt med det personlige helbred og humør, mens du navigerer gennem dagen, og bevar fokus ved mindre tilbageslag i studier eller kreative projekter."
     }
   ]
 }
