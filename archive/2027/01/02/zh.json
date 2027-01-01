@@ -1,0 +1,167 @@
+{
+  "schema_version": 3,
+  "date": "2027-01-02",
+  "system": "vedic-moon-sign",
+  "zodiac": "sidereal",
+  "ayanamsa": "Lahiri (Chitrapaksha)",
+  "reference_time": "06:00 IST (Asia/Kolkata), approximately sunrise over India",
+  "language": "zh",
+  "language_name": "Chinese",
+  "rtl": false,
+  "translated_from": "en",
+  "generated_at": "2027-01-01T18:45:26Z",
+  "rashis": [
+    {
+      "id": "mesh",
+      "number": 1,
+      "name": "白羊座",
+      "name_en": "Mesh",
+      "western_equivalent": "Aries",
+      "letters": [
+        "A",
+        "L",
+        "E"
+      ],
+      "prediction": "今天合伙事务和公众交往进展顺利。创意项目和学业能得到稳定的支持，不过您应当留意家庭和谐并谨慎控制开支。事业方面保持平稳，专业地位稳固，这是平衡个人事务与公共责任的好日子。"
+    },
+    {
+      "id": "vrishabh",
+      "number": 2,
+      "name": "金牛座",
+      "name_en": "Vrishabh",
+      "western_equivalent": "Taurus",
+      "letters": [
+        "B",
+        "V",
+        "U"
+      ],
+      "prediction": "你日常的努力和勇气带来了好结果，职场竞争也处理得很好。今天的财务收益和收入看起来很有前景。然而，由于家里或交往中出现小摩擦，家庭事务和合作关系需要保持耐心。保持稳健的步伐，避免做出突然的决定，并依靠你强大的人脉来获得支持。"
+    },
+    {
+      "id": "mithun",
+      "number": 3,
+      "name": "双子座",
+      "name_en": "Mithun",
+      "western_equivalent": "Gemini",
+      "letters": [
+        "K",
+        "Chh",
+        "Gh"
+      ],
+      "prediction": "今天在工作、财务和亲密伙伴关系方面都需要耐心。与家人和同事保持稳定的沟通，并小心处理商业事务。虽然常规任务和决策需要深思熟虑的方法，但你个人的决心仍然是你顺利应对当天调整的最强大资产。"
+    },
+    {
+      "id": "kark",
+      "number": 4,
+      "name": "巨蟹座",
+      "name_en": "Kark",
+      "western_equivalent": "Cancer",
+      "letters": [
+        "D",
+        "H"
+      ],
+      "prediction": "今天节奏多样。在太阳和水星的有利影响下，你能够很好地处理日常工作和职场竞争，创意追求和学习也能找到良好的基础。不过，请留意你的情绪和家庭财务，并在处理家庭事务、合作伙伴关系以及长途旅行计划时保持耐心。"
+    },
+    {
+      "id": "simha",
+      "number": 5,
+      "name": "狮子座",
+      "name_en": "Simha",
+      "western_equivalent": "Leo",
+      "letters": [
+        "M",
+        "T"
+      ],
+      "prediction": "将你的勇气投入短期的任务中，并在家中依靠家庭的舒适感。日常工作依然可以应付，但要注意你的情绪和体力。今天对孩子和创意项目要多一些耐心，并以平静、稳健的步伐处理意料之外的耽搁。"
+    },
+    {
+      "id": "kanya",
+      "number": 6,
+      "name": "处女座",
+      "name_en": "Kanya",
+      "western_equivalent": "Virgo",
+      "letters": [
+        "P",
+        "Th",
+        "N"
+      ],
+      "prediction": "今天请密切关注积蓄和家庭交流。家务事可能需要额外的耐心，商业合作伙伴关系也需要小心处理。好在你的沟通和短途出行都很顺利，得到了兄弟姐妹的大力支持，并有稳定的收益向你走来。"
+    },
+    {
+      "id": "tula",
+      "number": 7,
+      "name": "天秤座",
+      "name_en": "Tula",
+      "western_equivalent": "Libra",
+      "letters": [
+        "R",
+        "T"
+      ],
+      "prediction": "你今天的状态和个人魅力都很强。财务和家庭事务进展顺利，有好消息和稳固的职业声誉做后盾。收入和收益得到了很好的支持，不过在日常生活中，家庭平静和沟通需要格外小心和耐心。"
+    },
+    {
+      "id": "vrishchik",
+      "number": 8,
+      "name": "天蝎座",
+      "name_en": "Vrishchik",
+      "western_equivalent": "Scorpio",
+      "letters": [
+        "N",
+        "Y"
+      ],
+      "prediction": "你今天的个人表现十分亮眼，沟通也充满积极能量。不过，在存款和家庭事务上要保持稳健，同时给予职业任务和学业格外的关注。防范意料之外的开支，并以耐心应对工作中的压力。"
+    },
+    {
+      "id": "dhanu",
+      "number": 9,
+      "name": "射手座",
+      "name_en": "Dhanu",
+      "western_equivalent": "Sagittarius",
+      "letters": [
+        "Bh",
+        "Dh",
+        "F"
+      ],
+      "prediction": "今天请放轻松，因为你的个人精力和情绪需要温和对待。家庭生活需要耐心，同时要注意开支。从好的方面来看，木星为高等追求带来稳固的支持，通过朋友获得的收入令人鼓舞，傍晚时分一段安静的休息时光将助你重新调整状态。"
+    },
+    {
+      "id": "makar",
+      "number": 10,
+      "name": "摩羯座",
+      "name_en": "Makar",
+      "western_equivalent": "Capricorn",
+      "letters": [
+        "Kh",
+        "J"
+      ],
+      "prediction": "今天踏实的努力与良好的沟通能带来成果，并得到稳固的职业地位和收入增长的支持。然而，在合作关系、共同事务以及意外延误方面，请保持耐心。注意个人健康并谨慎管理开支，在需要时适当休息以维持身心平衡。"
+    },
+    {
+      "id": "kumbh",
+      "number": 11,
+      "name": "水瓶座",
+      "name_en": "Kumbh",
+      "western_equivalent": "Aquarius",
+      "letters": [
+        "G",
+        "S",
+        "Sh"
+      ],
+      "prediction": "收入与收益获得稳固支持，日常工作进展顺利。然而，请注意你的言辞和家庭财务，在合作中保持稳健的态度，因为今天的商业交易需要耐心。避免仓促的出行选择，留意开支，并在工作中保持清晰的沟通，以应对复杂的结果。"
+    },
+    {
+      "id": "meen",
+      "number": 12,
+      "name": "双鱼座",
+      "name_en": "Meen",
+      "western_equivalent": "Pisces",
+      "letters": [
+        "D",
+        "Ch",
+        "Z",
+        "Th"
+      ],
+      "prediction": "随着太阳和水星落在第十宫，加之收入前景向好且运势顺遂，事业将获得强有力的支持。不过，在应对个人情绪、日常工作以及子女事务时宜稳妥行事，因为在度过这一天时可能会出现一些小阻碍和延误。"
+    }
+  ]
+}
